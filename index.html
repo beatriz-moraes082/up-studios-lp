@@ -1,0 +1,1274 @@
+<!doctype html>
+<html lang="pt-BR" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UP! Studios Smart Living · Jatiúca, Maceió</title>
+<meta name="description" content="Studios e coberturas de design numa esquina da Jatiúca, a 200 metros do mar, feitos para aluguel por temporada e com gestão da MME Hospitalidade.">
+<meta property="og:title" content="UP! Studios · Investir é uma arte">
+<meta property="og:description" content="Studios a 200 m da praia da Jatiúca, com gestão de locação MME Hospitalidade.">
+<meta property="og:image" content="img/fachada.webp">
+<link rel="icon" href="img/logo-up.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- NOTA DEV: rótulos e números usam Timun (fonte do folder, licenciada). Coloque os .woff2 em /fonts e acrescente
+     url("fonts/Timun-SemiBold.woff2") no @font-face abaixo. Sem o arquivo, cai na Michroma (Google Fonts). -->
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Timun";src:local("Timun SemiBold"),local("Timun-SemiBold");font-weight:600;font-display:swap}
+
+:root{
+  --amarelo:#F2E31A;
+  --azul:#1D2E9E;
+  --vermelho:#E2231A;
+  --tinta:#111111;
+  --texto:#2B2B2B;
+  --suave:#6E6E6E;
+  --linha:#E7E5E0;
+  --fundo:#FFFFFF;
+  --fundo-2:#F6F5F1;
+  --escuro:#101010;
+  --marca:"Timun","Michroma",system-ui,sans-serif;
+  --corpo:"Poppins",system-ui,sans-serif;
+  --max:1200px;
+  --raio:20px;
+  --raio-p:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--corpo);font-weight:300;color:var(--texto);background:var(--fundo);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+strong,b{font-weight:500;color:var(--tinta)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--corpo);font-weight:500;color:var(--tinta);letter-spacing:-.025em;line-height:1.1}
+h2{font-size:clamp(28px,3.6vw,46px);margin-bottom:18px;max-width:820px}
+h3{font-size:clamp(18px,1.8vw,22px);letter-spacing:-.015em;line-height:1.25}
+.lead{font-size:clamp(16px,1.4vw,18px);color:var(--suave);max-width:640px}
+section{position:relative}
+.pad{padding:clamp(80px,10vw,136px) 0}
+.bg2{background:var(--fundo-2)}
+.grid-min>*{min-width:0}
+
+/* rótulo pequeno de seção */
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--marca);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--tinta);margin-bottom:20px}
+.eyebrow::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--amarelo)}
+.eyebrow.azul::before{background:var(--azul)}
+.eyebrow.vermelho::before{background:var(--vermelho)}
+/* marca-texto amarelo em palavra-chave */
+.marca-texto{background:linear-gradient(transparent 58%,var(--amarelo) 58%,var(--amarelo) 92%,transparent 92%);padding:0 .06em}
+/* etiqueta sobre foto */
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);color:var(--tinta);font-size:12px;font-weight:500;padding:7px 14px;border-radius:999px}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--amarelo)}
+.pill.azul::before{background:var(--azul)}
+.pill.vermelho::before{background:var(--vermelho)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--corpo);font-weight:500;font-size:15px;text-decoration:none;border:0;cursor:pointer;padding:16px 28px;border-radius:999px;background:var(--tinta);color:#fff;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.14)}
+.btn:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
+.btn .seta{width:22px;height:22px;border-radius:50%;background:var(--amarelo);color:var(--tinta);display:inline-flex;align-items:center;justify-content:center;font-size:13px}
+.btn.claro{background:#fff;color:var(--tinta);border:1px solid var(--linha)}
+.btn.claro .seta{background:var(--tinta);color:#fff}
+.link{font-weight:500;color:var(--tinta);text-decoration:none;border-bottom:2px solid var(--amarelo);padding-bottom:2px}
+.link:hover{border-color:var(--tinta)}
+
+/* pendência a confirmar */
+.tbd{background:rgba(226,35,26,.08);outline:1px dashed var(--vermelho);padding:0 4px;border-radius:3px;font-weight:400}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== 1. HEADER ===== */
+.topo-apresenta{background:var(--fundo-2);color:var(--suave);font-size:12px;text-align:center;padding:8px 16px;letter-spacing:.02em}
+.topo-apresenta b{color:var(--tinta);font-weight:500}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--linha)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.nav .logo img{height:46px;width:auto}
+.nav ul{list-style:none;display:flex;gap:28px;align-items:center}
+.nav ul a{text-decoration:none;font-size:14px;font-weight:400;color:var(--texto)}
+.nav ul a:not(.btn):hover{color:var(--tinta);text-decoration:underline;text-decoration-color:var(--amarelo);text-decoration-thickness:2px;text-underline-offset:6px}
+.nav ul a.btn{padding:11px 20px;font-size:14px;color:#fff}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;position:relative}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{position:absolute;left:11px;width:22px;height:1.5px;background:var(--tinta);content:""}
+.menu-btn span{top:21px}.menu-btn span::before{top:-7px;left:0}.menu-btn span::after{top:7px;left:0}
+@media (max-width:1040px){
+  .menu-btn{display:block}
+  .nav ul{position:fixed;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:8px 24px 24px;transform:translateY(-140%);transition:transform .3s ease;box-shadow:0 24px 40px rgba(0,0,0,.08)}
+  .nav ul.aberto{transform:translateY(0)}
+  .nav ul li{border-bottom:1px solid var(--linha)}
+  .nav ul a{display:block;padding:14px 0;font-size:16px}
+  .nav ul li:last-child{border:0;padding-top:16px}
+}
+
+/* ===== 2. HERO ===== */
+.hero{padding:clamp(32px,5vw,64px) 0 clamp(64px,8vw,104px)}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero-local{display:inline-flex;align-items:center;gap:8px;background:var(--fundo-2);border:1px solid var(--linha);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:400;color:var(--tinta)}
+.hero h1{font-size:clamp(38px,5.2vw,68px);margin:24px 0 22px;letter-spacing:-.035em;line-height:1.03}
+.hero .sub{font-size:clamp(16px,1.4vw,18px);color:var(--suave);max-width:520px}
+.destaques{list-style:none;display:grid;gap:12px;margin:30px 0 26px;padding:22px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.destaques li{display:flex;gap:12px;align-items:flex-start;font-size:15px;font-weight:400;color:var(--tinta)}
+.destaques li svg{flex:0 0 20px;width:20px;height:20px;margin-top:2px}
+.hero .apoio{font-size:14px;color:var(--suave);font-style:italic;margin-bottom:28px}
+.hero-acoes{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.hero-foto{position:relative;border-radius:var(--raio);overflow:hidden;aspect-ratio:4/5;background:var(--fundo-2)}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.hero-foto .card-flutua{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-radius:var(--raio-p);padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.card-flutua small{display:block;font-size:12px;color:var(--suave)}
+.card-flutua b{font-size:15px}
+.card-flutua img{height:38px;width:auto}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-foto{aspect-ratio:4/3;order:-1}}
+@media (max-width:560px){.hero-foto .card-flutua{display:none}}
+
+/* ===== 3. SIMULADOR ===== */
+.sim-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.numero-card{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:32px;margin:30px 0 18px;position:relative;overflow:hidden}
+.numero-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--amarelo)}
+.numero-card .valor{font-family:var(--corpo);font-weight:500;font-size:clamp(44px,6vw,72px);color:var(--tinta);letter-spacing:-.04em;line-height:1}
+.numero-card .valor small{font-size:.32em;font-weight:400;color:var(--suave);letter-spacing:0;margin-left:4px}
+.numero-card p{margin-top:10px;font-size:14px;color:var(--suave)}
+.disclaimer{font-size:12.5px;color:var(--suave);max-width:560px}
+.passos{list-style:none;counter-reset:p;border-top:1px solid var(--linha)}
+.passos li{counter-increment:p;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid var(--linha);font-size:15px;color:var(--suave)}
+.passos li::before{content:counter(p);width:30px;height:30px;border-radius:50%;border:1px solid var(--linha);background:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;color:var(--tinta)}
+.passos li b{display:block;font-size:16px;margin-bottom:2px}
+.fluxo{margin:30px 0 6px}
+.fluxo-barra{display:flex;gap:4px;height:10px}
+.fluxo-barra span{border-radius:999px;background:#D9D7D1}
+.fluxo-barra .f-obra{background:var(--tinta)}
+.fluxo-barra .f-chaves{background:var(--amarelo)}
+.fluxo-legenda{display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-size:13px;color:var(--suave)}
+.fluxo-legenda b{font-weight:500}
+.pag4.duas{grid-template-columns:1fr 1fr;margin:22px 0 6px}
+.pos-chaves{font-size:15px;color:var(--suave);margin-top:18px}
+.frase-final{font-size:clamp(19px,2vw,24px);font-weight:500;color:var(--tinta);letter-spacing:-.02em;margin:30px 0 22px}
+@media (max-width:860px){.sim-grid{grid-template-columns:1fr}}
+
+/* ===== 4. GALERIA ===== */
+.galeria-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.gal-ctrl{display:flex;gap:10px;align-items:center}
+.gal-ctrl span{font-size:13px;color:var(--suave);margin-right:6px}
+.gal-ctrl button{width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:#fff;color:var(--tinta);font-size:18px;cursor:pointer;transition:.2s}
+.gal-ctrl button:hover{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.trilho{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(24px,calc((100vw - var(--max))/2 + 24px));padding:4px max(24px,calc((100vw - var(--max))/2 + 24px)) 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.trilho::-webkit-scrollbar{display:none}
+.trilho figure{flex:0 0 min(80vw,640px);scroll-snap-align:start;position:relative;aspect-ratio:4/3;border-radius:var(--raio);overflow:hidden;background:var(--fundo-2)}
+.trilho figure img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.trilho figure:hover img{transform:scale(1.03)}
+.trilho figcaption{position:absolute;left:16px;bottom:16px}
+
+/* ===== 5. VÍDEO ===== */
+.video-box{position:relative;aspect-ratio:16/9;border-radius:var(--raio);overflow:hidden;background:#000;cursor:pointer;margin-top:36px}
+.video-box img{width:100%;height:100%;object-fit:cover;opacity:.82;transition:opacity .3s,transform .7s}
+.video-box:hover img{opacity:.7;transform:scale(1.02)}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#fff}
+.play .circ{width:84px;height:84px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;transition:transform .2s}
+.video-box:hover .circ{transform:scale(1.06)}
+.play .circ::before{content:"";border-left:20px solid var(--tinta);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.play b{color:#fff;font-weight:500;font-size:15px}
+.video-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+
+/* ===== 6. MME ===== */
+.mme-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,88px);align-items:start}
+.mme-foto{position:sticky;top:100px;border-radius:var(--raio);overflow:hidden}
+.mme-foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.mme-logo{height:34px;width:auto;margin-bottom:26px}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);margin:34px 0 40px;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.numeros div{padding:22px 16px 20px 0}
+.numeros div+div{padding-left:20px;border-left:1px solid var(--linha)}
+.numeros b{display:block;font-size:clamp(28px,3vw,40px);font-weight:500;letter-spacing:-.035em;color:var(--azul);line-height:1.05;white-space:nowrap}
+.numeros span{font-size:13px;color:var(--suave)}
+.servicos{list-style:none;counter-reset:s}
+.servicos li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:18px 0;border-bottom:1px solid var(--linha);font-size:15px;color:var(--suave)}
+.servicos li:first-child{border-top:1px solid var(--linha)}
+.servicos li::before{content:"0" counter(s);font-family:var(--marca);font-size:12px;color:var(--suave);padding-top:3px}
+.servicos b{display:block;font-size:16px;font-weight:400}
+.meu-up{margin-top:clamp(56px,7vw,88px);display:grid;grid-template-columns:280px 1fr;gap:0;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden}
+.meu-up img{width:100%;height:100%;object-fit:cover;min-height:240px}
+.meu-up .txt{padding:clamp(26px,4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.meu-up h3{font-size:clamp(22px,2.4vw,30px);margin-bottom:10px}
+.meu-up p{color:var(--suave)}
+.meu-up small{display:block;margin-top:12px;font-size:12px;color:var(--suave)}
+@media (max-width:860px){.mme-grid,.meu-up{grid-template-columns:1fr}.mme-foto{position:relative;top:0}.mme-foto img{aspect-ratio:16/11}.numeros{grid-template-columns:1fr}.numeros div+div{padding-left:0;border-left:0;border-top:1px solid var(--linha)}.meu-up img{max-height:260px}}
+
+/* ===== 7. LOCALIZAÇÃO ===== */
+.local-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:start}
+.local-grid p{color:var(--suave)}
+.blocos4{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:30px 0}
+.blocos4 div{background:#fff;border:1px solid var(--linha);border-radius:var(--raio-p);padding:20px}
+.blocos4 b{display:block;font-size:22px;font-weight:500;letter-spacing:-.02em;margin-bottom:2px}
+.blocos4 span{font-size:14px;color:var(--suave)}
+.blocos4 i{display:block;width:8px;height:8px;border-radius:50%;margin-bottom:14px;background:var(--azul)}
+.blocos4 div:nth-child(2) i{background:var(--vermelho)}
+.blocos4 div:nth-child(3) i{background:var(--amarelo)}
+.blocos4 div:nth-child(4) i{background:var(--tinta)}
+.local-mapa{position:relative;border-radius:var(--raio);overflow:hidden}
+.local-mapa img{width:100%;aspect-ratio:1.35;object-fit:cover}
+.local-mapa .pill{position:absolute;left:16px;top:16px}
+.perto{list-style:none;margin-top:22px;font-size:15px}
+.perto li{display:grid;grid-template-columns:130px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--linha);color:var(--suave)}
+.perto li b{font-weight:500}
+@media (max-width:860px){.local-grid{grid-template-columns:1fr}.perto li{grid-template-columns:1fr;gap:0}}
+
+/* ===== 8. TÉRREO ===== */
+.terreo-card{position:relative;border-radius:var(--raio);overflow:hidden;min-height:560px;display:flex;align-items:flex-end}
+.terreo-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.terreo-card .txt{position:relative;margin:24px;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-radius:var(--raio-p);padding:clamp(24px,3vw,36px);max-width:520px}
+.terreo-card .txt p{color:var(--suave)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.chips span{font-size:12.5px;border:1px solid var(--linha);border-radius:999px;padding:5px 12px;color:var(--texto);background:#fff}
+@media (max-width:640px){.terreo-card{min-height:0;flex-direction:column;align-items:stretch}.terreo-card>img{position:relative;height:260px}.terreo-card .txt{margin:0;border-radius:0;max-width:none}}
+
+/* ===== 9. UNIDADES / PLANTAS ===== */
+.abas{display:flex;gap:8px;margin:36px 0 22px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;font-family:var(--corpo);text-align:left;cursor:pointer;background:#fff;border:1px solid var(--linha);border-radius:14px;padding:12px 18px;transition:background .25s,border-color .25s,color .25s,transform .25s}
+.aba b{display:block;font-size:14.5px;font-weight:500;color:inherit}
+.aba small{display:block;font-size:12px;color:var(--suave);transition:color .25s}
+.aba:hover{border-color:var(--tinta);transform:translateY(-2px)}
+.aba[aria-selected="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.aba[aria-selected="true"] small{color:rgba(255,255,255,.65)}
+.painel{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:stretch}
+.painel[hidden]{display:none}
+.painel.entrando .planta-box{animation:entra-esq .6s cubic-bezier(.2,.7,.2,1) both}
+.painel.entrando .info>*{animation:entra-cima .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*60ms + 80ms)}
+@keyframes entra-esq{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+@keyframes entra-cima{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.planta-box{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.planta-topo{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.pisos{display:inline-flex;background:var(--fundo-2);border-radius:999px;padding:4px}
+.pisos button{font-family:var(--corpo);font-size:13px;border:0;background:transparent;padding:7px 14px;border-radius:999px;cursor:pointer;color:var(--suave);transition:.2s}
+.pisos button[aria-pressed="true"]{background:#fff;color:var(--tinta);font-weight:500;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.planta-img{position:relative;flex:1;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:var(--raio-p);overflow:hidden;cursor:zoom-in;min-height:320px}
+.planta-img img{max-height:460px;width:auto;max-width:100%;object-fit:contain;transition:transform .5s ease,opacity .3s ease}
+.planta-img:hover img{transform:scale(1.03)}
+.planta-img .lupa{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:var(--tinta);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;opacity:.9;transition:transform .2s}
+.planta-img:hover .lupa{transform:scale(1.1)}
+.planta-rodape{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--suave)}
+.planta-rodape button{font-family:var(--corpo);font-size:13px;font-weight:500;background:none;border:0;border-bottom:2px solid var(--amarelo);cursor:pointer;color:var(--tinta);padding:0 0 2px}
+.info{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:14px;min-width:0}
+.info .tipo{font-size:13px;color:var(--suave)}
+.info .area{font-size:clamp(40px,4.4vw,56px);font-weight:500;letter-spacing:-.045em;color:var(--tinta);line-height:1}
+.info .area small{font-size:16px;font-weight:400;letter-spacing:0;color:var(--suave)}
+.info .desc{color:var(--suave);font-size:15px}
+.comodos{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 18px;font-size:14px;border-top:1px solid var(--linha)}
+.comodos li{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--linha);color:var(--suave)}
+.comodos li b{font-weight:500;color:var(--tinta);white-space:nowrap}
+.comodos .piso-titulo{grid-column:1/-1;font-family:var(--marca);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta);padding-top:14px;border-bottom:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12.5px;border:1px solid var(--linha);border-radius:999px;padding:5px 12px;background:var(--fundo-2)}
+.disp{border-radius:var(--raio-p);background:var(--fundo-2);padding:16px 18px}
+.disp-topo{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.disp-topo b{font-size:15px}
+.disp-topo b i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22a45d;margin-right:8px;vertical-align:middle;animation:pulsa 2s infinite}
+@keyframes pulsa{0%{box-shadow:0 0 0 0 rgba(34,164,93,.5)}70%{box-shadow:0 0 0 8px rgba(34,164,93,0)}100%{box-shadow:0 0 0 0 rgba(34,164,93,0)}}
+.disp-topo span{font-size:13px;color:var(--suave)}
+.disp-topo span strong{color:var(--azul);font-weight:500}
+.unid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.unid div{background:#fff;border:1px solid var(--linha);border-radius:10px;padding:8px 10px;font-size:12.5px;color:var(--suave);transition:border-color .2s,transform .2s}
+.unid div:hover{border-color:var(--tinta);transform:translateY(-2px)}
+.unid div b{display:block;font-size:13.5px;color:var(--tinta)}
+.unid div span{white-space:nowrap}
+.disp p{font-size:13.5px;color:var(--suave)}
+.info .btn{align-self:flex-start;margin-top:auto}
+.ficha{margin-top:40px;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:220px 1fr;gap:24px}
+.ficha dl{display:grid;grid-template-columns:200px 1fr;font-size:14.5px}
+.ficha dt,.ficha dd{padding:11px 0;border-bottom:1px solid var(--linha)}
+.ficha dt{font-weight:500;color:var(--tinta)}
+.ficha dd{color:var(--suave)}
+.nota{font-size:12.5px;color:var(--suave);margin:18px 0 30px}
+dialog.zoom{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:92vh;margin:auto}
+dialog.zoom::backdrop{background:rgba(10,10,10,.78);backdrop-filter:blur(4px)}
+dialog.zoom[open]{animation:zoom-in .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes zoom-in{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.zoom-box{background:#fff;border-radius:var(--raio);padding:18px;display:flex;flex-direction:column;gap:10px}
+.zoom-box img{max-height:78vh;width:auto;max-width:100%;margin:0 auto}
+.zoom-topo{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:500;color:var(--tinta)}
+.zoom-topo button{width:38px;height:38px;border-radius:50%;border:1px solid var(--linha);background:#fff;font-size:18px;cursor:pointer}
+@media (max-width:960px){.painel{grid-template-columns:1fr}.planta-img{min-height:240px}}
+@media (max-width:640px){.unid{grid-template-columns:1fr}.comodos{grid-template-columns:1fr}.ficha{grid-template-columns:1fr}.ficha dl{grid-template-columns:1fr}.ficha dt{border:0;padding-bottom:0}}
+
+/* ===== 10. INTERIORES ===== */
+.int-grid{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:16px;margin-top:40px}
+.int-grid figure{position:relative;border-radius:var(--raio);overflow:hidden;background:var(--fundo-2)}
+.int-grid img{width:100%;height:100%;object-fit:cover}
+.int-grid .a{grid-row:1/3;min-height:520px}
+.int-grid .b,.int-grid .c{aspect-ratio:16/10}
+.int-grid figcaption{position:absolute;left:16px;bottom:16px}
+.ilustrativas{font-size:12px;color:var(--suave);margin-top:14px}
+@media (max-width:760px){.int-grid{grid-template-columns:1fr}.int-grid .a{grid-row:auto;min-height:0;aspect-ratio:4/3}}
+
+/* ===== 11. ROOFTOP ===== */
+.rooftop-card{position:relative;border-radius:var(--raio);overflow:hidden;min-height:78vh;display:flex;align-items:flex-end;color:#fff}
+.rooftop-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rooftop-card::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.62),rgba(0,0,0,0) 55%);z-index:1}
+.rooftop-card .txt{position:relative;z-index:2;padding:clamp(28px,5vw,64px)}
+.rooftop-card h2{color:#fff;font-size:clamp(30px,4.4vw,58px);max-width:760px}
+.rooftop-card p{max-width:520px;font-size:17px;opacity:.92}
+.rooftop-card .eyebrow{color:#fff}
+
+/* ===== 12. LAZER ===== */
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0}
+.filtros button{font-family:var(--corpo);font-size:14px;font-weight:400;border:1px solid var(--linha);background:#fff;color:var(--texto);padding:9px 18px;border-radius:999px;cursor:pointer;transition:.15s}
+.filtros button:hover{border-color:var(--tinta)}
+.filtros button[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.itens{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.item{background:#fff;border:1px solid var(--linha);border-radius:var(--raio-p);padding:18px 20px;font-size:15px;font-weight:400;color:var(--tinta);display:flex;flex-direction:column;gap:10px;min-height:96px}
+.item small{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--suave);font-weight:400}
+.item small::before{content:"";width:7px;height:7px;border-radius:50%}
+.item[data-cat="lazer"] small::before{background:var(--azul)}
+.item[data-cat="bem-estar"] small::before{background:var(--vermelho)}
+.item[data-cat="trabalho"] small::before{background:var(--amarelo)}
+.item[data-cat="servicos"] small::before{background:var(--tinta)}
+.item[hidden]{display:none}
+.marquee{overflow:hidden;white-space:nowrap;padding:26px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);background:#fff}
+.marquee .trilha{display:inline-block;animation:rolar 45s linear infinite;font-size:clamp(22px,3vw,38px);font-weight:500;letter-spacing:-.02em;color:var(--tinta)}
+.marquee .trilha span{margin:0 .55em}
+.marquee .trilha i{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--amarelo);vertical-align:middle}
+@keyframes rolar{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee .trilha{animation:none}}
+
+/* ===== 13. SMART LIVING ===== */
+.smart{background:var(--escuro);color:#fff}
+.smart h2{color:#fff}
+.smart .lead{color:rgba(255,255,255,.68)}
+.smart .eyebrow{color:#fff}
+.smart-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:40px 0 30px}
+.smart-grid div{border:1px solid rgba(255,255,255,.12);border-radius:var(--raio);padding:28px 26px;background:rgba(255,255,255,.03)}
+.smart-grid svg{width:40px;height:40px;margin-bottom:22px;stroke:var(--amarelo);fill:none;stroke-width:1.6}
+.smart-grid b{display:block;font-size:17px;font-weight:400;color:#fff;line-height:1.4}
+.tambem{font-size:15px;color:rgba(255,255,255,.68);max-width:880px}
+.tambem b{color:#fff}
+@media (max-width:760px){.smart-grid{grid-template-columns:1fr}}
+
+/* ===== 14. PAGAMENTO ===== */
+.pag4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:40px 0}
+.pag4 div{background:#fff;border:1px solid var(--linha);border-radius:var(--raio-p);padding:24px 22px;position:relative;overflow:hidden}
+.pag4 div::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--linha)}
+.pag4 div:nth-child(1)::before{background:var(--vermelho)}
+.pag4 div:nth-child(2)::before{background:var(--azul)}
+.pag4 div:nth-child(3)::before{background:var(--tinta)}
+.pag4 div:nth-child(4)::before{background:var(--amarelo)}
+.pag4 small{display:block;font-size:12.5px;color:var(--suave);margin-bottom:6px}
+.pag4 b{display:block;font-size:clamp(24px,2.6vw,34px);letter-spacing:-.035em;line-height:1.05}
+.pag4 span{font-size:13.5px;color:var(--suave)}
+.etapas{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:40px}
+.etapas li{border-top:1px solid var(--tinta);padding-top:18px;color:var(--suave);font-size:15px}
+.etapas li span{display:block;font-family:var(--marca);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta);margin-bottom:8px}
+.exemplo{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:clamp(22px,3vw,36px);margin-bottom:32px}
+.exemplo h3{margin-bottom:18px}
+.exemplo table{width:100%;border-collapse:collapse;font-size:14.5px}
+.exemplo th,.exemplo td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--linha)}
+.exemplo th{font-weight:500;color:var(--suave);font-size:12.5px;text-transform:uppercase;letter-spacing:.08em}
+.exemplo td{color:var(--texto)}
+.exemplo td:last-child,.exemplo th:last-child{text-align:right;white-space:nowrap;color:var(--tinta);font-weight:400}
+.exemplo tfoot td{font-weight:500;color:var(--tinta);border-bottom:0}
+.exemplo p{font-size:12.5px;color:var(--suave);margin-top:14px}
+@media (max-width:860px){.pag4{grid-template-columns:1fr 1fr}.etapas{grid-template-columns:1fr;gap:18px}}
+@media (max-width:520px){.exemplo table{font-size:12.5px}.exemplo th,.exemplo td{padding:10px 5px}}
+
+/* ===== 15. INCORPORADORA ===== */
+.inc-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.inc-grid .logo-mk{width:190px;margin-bottom:30px}
+.inc-grid p{color:var(--suave)}
+.portfolio{list-style:none;margin-top:30px;border-top:1px solid var(--linha)}
+.portfolio li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:18px 0;border-bottom:1px solid var(--linha);align-items:center}
+.portfolio li b{font-size:17px}
+.portfolio li span{display:block;font-size:13px;color:var(--suave)}
+.portfolio .st{font-size:12px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--fundo-2);border:1px solid var(--linha);white-space:nowrap;color:var(--tinta)}
+.portfolio li.up .st{background:var(--amarelo);border-color:var(--amarelo)}
+.inc-foto{border-radius:var(--raio);overflow:hidden}
+.inc-foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+@media (max-width:860px){.inc-grid{grid-template-columns:1fr}.inc-foto{order:-1}.inc-foto img{aspect-ratio:16/11}}
+
+/* ===== 16. FAQ ===== */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,88px);align-items:start}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq details:first-child{border-top:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 52px 22px 0;font-weight:500;font-size:16.5px;color:var(--tinta);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:4px;top:50%;width:30px;height:30px;margin-top:-15px;border-radius:50%;border:1px solid var(--linha);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M6 1v10M1 6h10' stroke='%23111' stroke-width='1.4'/%3E%3C/svg%3E") center/11px no-repeat;transition:transform .25s,background-color .25s}
+.faq details[open] summary::after{transform:rotate(45deg);background-color:var(--amarelo);border-color:var(--amarelo)}
+.faq details p{padding:0 40px 22px 0;color:var(--suave)}
+@media (max-width:860px){.faq-grid{grid-template-columns:1fr}}
+
+/* ===== 17. FORMULÁRIO ===== */
+.form-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,88px);align-items:start}
+.form-lado .contato-rapido{margin-top:30px;padding-top:24px;border-top:1px solid var(--linha);font-size:14px;color:var(--suave)}
+.form-lado .contato-rapido a{display:inline-flex;margin-top:12px}
+form.lead-form{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:clamp(24px,3.5vw,40px);display:grid;gap:18px;box-shadow:0 24px 60px rgba(0,0,0,.05)}
+.campo label,.grupo legend{display:block;font-size:13px;font-weight:500;color:var(--tinta);margin-bottom:8px}
+.campo input{width:100%;font-family:var(--corpo);font-size:16px;padding:14px 16px;border:1px solid var(--linha);background:var(--fundo-2);border-radius:var(--raio-p);color:var(--tinta);transition:.15s}
+.campo input:focus{outline:0;border-color:var(--tinta);background:#fff}
+.grupo{border:0}
+.opcoes{display:flex;flex-wrap:wrap;gap:8px}
+.opcoes label{position:relative;cursor:pointer}
+.opcoes input{position:absolute;opacity:0;pointer-events:none}
+.opcoes span{display:inline-block;border:1px solid var(--linha);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:400;color:var(--texto);transition:.15s;background:#fff}
+.opcoes label:hover span{border-color:var(--tinta)}
+.opcoes input:checked+span{border-color:var(--tinta);background:var(--tinta);color:#fff}
+.opcoes input:focus-visible+span{outline:3px solid var(--amarelo);outline-offset:2px}
+.aceite{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--suave)}
+.aceite input{margin-top:3px;width:18px;height:18px;accent-color:var(--tinta)}
+.erro{color:var(--vermelho);font-size:13px;font-weight:500;min-height:1em}
+form .btn{width:100%;font-size:16px;padding:18px 28px}
+.sucesso{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:clamp(28px,4vw,48px)}
+.sucesso .ok{width:52px;height:52px;border-radius:50%;background:var(--amarelo);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.sucesso h3{font-size:26px;margin-bottom:8px}
+.sucesso p{color:var(--suave)}
+.sucesso .btn{margin-top:24px}
+.sucesso[hidden],form.lead-form[hidden]{display:none}
+@media (max-width:860px){.form-grid{grid-template-columns:1fr}}
+
+/* ===== 18. RODAPÉ ===== */
+footer{background:var(--escuro);color:rgba(255,255,255,.72);padding:72px 0 100px;font-size:14px}
+.rod-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
+.rod-grid img.up{width:96px;margin-bottom:20px}
+.rod-grid h4{font-family:var(--marca);font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:14px}
+.rod-grid ul{list-style:none;display:grid;gap:8px}
+.rod-grid a{text-decoration:none}
+.rod-grid a:hover{color:#fff}
+.creditos{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:36px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.creditos div{display:flex;flex-direction:column;gap:14px;font-size:12px}
+.creditos img{height:38px;width:auto;object-fit:contain;object-position:left;opacity:.9}
+.legal{font-size:12px;opacity:.6;padding-top:26px;max-width:960px}
+@media (max-width:760px){.rod-grid{grid-template-columns:1fr}.creditos{grid-template-columns:1fr 1fr}}
+
+
+/* ===== ANIMAÇÕES ===== */
+.barra-progresso{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--amarelo);transform-origin:0 50%;transform:scaleX(0);z-index:70}
+header.nav{transition:box-shadow .3s,background .3s}
+header.nav.rolou{box-shadow:0 8px 30px rgba(0,0,0,.06)}
+header.nav .wrap{transition:height .3s}
+header.nav.rolou .wrap{height:62px}
+.nav .logo img{transition:height .3s}
+header.nav.rolou .logo img{height:38px}
+.js [data-anim]{transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1),clip-path 1.2s cubic-bezier(.7,0,.2,1);transition-delay:calc(var(--i,0) * 90ms)}
+.js [data-anim="up"]{opacity:0;transform:translateY(44px)}
+.js [data-anim="left"]{opacity:0;transform:translateX(-36px)}
+.js [data-anim="right"]{opacity:0;transform:translateX(36px)}
+.js [data-anim="zoom"]{opacity:0;transform:scale(.92)}
+.js [data-anim="clip"]{clip-path:inset(12% 8% 12% 8% round var(--raio));opacity:.001}
+.js [data-anim="clip"] img{transform:scale(1.18);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.js [data-anim].on{opacity:1;transform:none}
+.js [data-anim="clip"].on{clip-path:inset(0 0 0 0 round var(--raio))}
+.js [data-anim="clip"].on img{transform:scale(1)}
+.js .eyebrow::before{width:0;transition:width .8s cubic-bezier(.2,.7,.2,1) .2s}
+.js .eyebrow.on::before{width:22px}
+.palavra{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.palavra>span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0) * 70ms + 150ms)}
+.hero.on .palavra>span{transform:none}
+.js .marca-texto{background-size:0% 100%;background-repeat:no-repeat;background-image:linear-gradient(transparent 58%,var(--amarelo) 58%,var(--amarelo) 92%,transparent 92%);background-color:transparent;transition:background-size 1s cubic-bezier(.7,0,.2,1) 1s}
+.js .hero.on .marca-texto{background-size:100% 100%}
+.js .hero-foto img{transform:scale(1.12);transition:transform 2.2s cubic-bezier(.2,.7,.2,1)}
+.js .hero.on .hero-foto img{transform:scale(1)}
+.js .hero-foto{clip-path:inset(0 0 100% 0 round var(--raio));transition:clip-path 1.3s cubic-bezier(.7,0,.2,1) .1s}
+.js .hero.on .hero-foto{clip-path:inset(0 0 0 0 round var(--raio))}
+.js .card-flutua{opacity:0;transform:translateY(20px);transition:opacity .8s ease 1.2s,transform .8s cubic-bezier(.2,.7,.2,1) 1.2s}
+.js .hero.on .card-flutua{opacity:1;transform:none}
+.js .fluxo-barra span{transform:scaleX(0);transform-origin:0 50%;transition:transform 1.2s cubic-bezier(.7,0,.2,1)}
+.js .fluxo-barra .f-chaves{transition-delay:.5s}
+.js .fluxo.on .fluxo-barra span{transform:scaleX(1)}
+.btn .seta{transition:transform .25s ease}
+.btn:hover .seta{transform:translateX(4px) rotate(-45deg)}
+.parallax{will-change:transform}
+[data-conta]{font-size:inherit!important;color:inherit!important;font-weight:inherit!important;letter-spacing:inherit!important}
+@media (prefers-reduced-motion:reduce){
+  .js [data-anim],.js [data-anim] img,.palavra>span,.js .hero-foto,.js .hero-foto img,.js .card-flutua,.js .fluxo-barra span,.js .marca-texto{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important;background-size:100% 100%!important}
+  .barra-progresso{display:none}
+}
+
+.zap{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.18);transition:transform .2s}
+.zap:hover{transform:scale(1.06)}
+.zap svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+<div class="barra-progresso" id="progresso" aria-hidden="true"></div>
+
+<!-- ===== 1. HEADER ===== -->
+<div class="topo-apresenta"><b>Markup Incorporações</b> apresenta</div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="UP! Studios Smart Living, início"><img src="img/logo-up.png" alt="UP! Studios Smart Living" width="100" height="93"></a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <ul id="menu">
+      <li><a href="#rentabilidade">Rentabilidade</a></li>
+      <li><a href="#gestao">Gestão MME</a></li>
+      <li><a href="#localizacao">Localização</a></li>
+      <li><a href="#unidades">Unidades</a></li>
+      <li><a href="#lazer">Lazer</a></li>
+      <li><a href="#pagamento">Pagamento</a></li>
+      <li><a class="btn" href="#contato">Fale com a gente</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ===== 2. HERO ===== -->
+<section class="hero" id="topo">
+  <div class="wrap hero-grid grid-min">
+    <div>
+      <span class="hero-local">📍 Jatiúca, Maceió · 200 m da praia</span>
+      <h1>Investir é uma arte. <span class="marca-texto">Dê um UP</span> no seu patrimônio.</h1>
+      <p class="sub">Studios e coberturas de design numa esquina da Jatiúca, a 200 metros do mar, feitos para aluguel por temporada e com gestão da MME Hospitalidade.</p>
+      <ul class="destaques">
+        <!-- Fonte: tabe.la/markup, tabela dos studios consultada em 28/11/2026. Menor sinal e menor mensal entre os studios DISPONÍVEIS (unidade 1110). -->
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F2E31A"/><path d="M6 10.2l2.6 2.6L14 7.4" fill="none" stroke="#111" stroke-width="1.6"/></svg>Sinal a partir de R$ 58 mil e mensais a partir de R$ 2.953</li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F2E31A"/><path d="M6 10.2l2.6 2.6L14 7.4" fill="none" stroke="#111" stroke-width="1.6"/></svg>Obra iniciada, memorial de incorporação registrado</li>
+      </ul>
+      <p class="apoio">Desejado por quem aluga, valorizado por quem investe.</p>
+      <div class="hero-acoes">
+        <a class="btn" href="#rentabilidade">Simule sua rentabilidade <span class="seta">→</span></a>
+        <a class="link" href="#unidades">Ver unidades</a>
+      </div>
+    </div>
+    <div class="hero-foto">
+      <img src="img/fachada.webp" alt="Fachada do UP! Studios na Jatiúca, com brises e jardins" fetchpriority="high">
+      <div class="card-flutua">
+        <div><small>Gestão de locação</small><b>MME Hospitalidade</b></div>
+        <div style="text-align:right"><small>Entrega prevista</small><b>Dezembro de 2029</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. RENTABILIDADE E PAGAMENTO (simulador + pagamento juntos) ===== -->
+<!-- Fonte da condição: tabe.la/markup (studios), 28/11/2026: sinal 12% + 36 mensais 22% + 6 semestrais 14% = 48% na obra; 52% nas chaves -->
+<section class="pad bg2" id="rentabilidade">
+  <div class="wrap sim-grid grid-min">
+    <div>
+      <span class="eyebrow">Rentabilidade</span>
+      <h2>Quanto rende um studio a 200 metros do mar?</h2>
+      <p class="lead">O estudo de rentabilidade da MME considera uma ocupação de 55%, uma premissa conservadora para a Jatiúca.</p>
+      <div class="numero-card">
+        <div class="valor">R$ 5.500<small>/mês</small></div>
+        <p>receita estimada por unidade, a partir da entrega das chaves</p>
+      </div>
+      <p class="disclaimer">Valores estimados pelo estudo de rentabilidade da MME Hospitalidade. Os resultados variam com ocupação, diária, sazonalidade e custos operacionais. Não há garantia de rentabilidade.</p>
+    </div>
+    <div id="pagamento">
+      <h3 style="margin-bottom:6px">Uma condição pensada para o imóvel ajudar a se pagar.</h3>
+      <div class="pag4 duas">
+        <div><small>Sinal a partir de</small><b>R$ 58 mil</b></div>
+        <div><small>Mensais a partir de</small><b>R$ 2.953</b></div>
+        <div><small>Durante a obra</small><b>48%</b></div>
+        <div><small>Nas chaves, com financiamento</small><b>52%</b></div>
+      </div>
+      <div class="fluxo" role="img" aria-label="Fluxo do studio: 48% durante a obra e 52% nas chaves">
+        <div class="fluxo-barra"><span class="f-obra" style="flex:48"></span><span class="f-chaves" style="flex:52"></span></div>
+        <div class="fluxo-legenda"><span><b>48%</b> durante a obra</span><span><b>52%</b> nas chaves, financiáveis</span></div>
+      </div>
+      <p class="pos-chaves">Depois da entrega, o aluguel ajuda a pagar a parcela do financiamento.</p>
+      <p class="frase-final">Você investe. A MME cuida do resto.</p>
+      <a class="btn" href="#contato">Quero ver a conta no meu caso <span class="seta">→</span></a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="exemplo" style="margin-top:clamp(40px,5vw,64px)">
+      <h3>Exemplo: studio 1110 · 22,57 m²</h3>
+      <table>
+        <thead><tr><th>Etapa</th><th>Condição</th><th>Valor</th></tr></thead>
+        <tbody>
+          <tr><td>Sinal</td><td>12%, na assinatura</td><td>R$ 58.000,50</td></tr>
+          <tr><td>Mensais</td><td>22%, em 36 parcelas</td><td>36 × R$ 2.953,73</td></tr>
+          <tr><td>Semestrais</td><td>14%, em 6 parcelas</td><td>6 × R$ 11.277,88</td></tr>
+          <tr><td>Chaves</td><td>52%, financiável</td><td>R$ 251.335,52</td></tr>
+        </tbody>
+        <tfoot><tr><td colspan="2">Valor da unidade</td><td>R$ 483.337,53</td></tr></tfoot>
+      </table>
+      <p>Tabela de vendas consultada em 28/11/2026. Valores sujeitos à disponibilidade e alteração sem aviso prévio. O quarto e sala e as coberturas têm fluxo próprio.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. GALERIA ===== -->
+<section class="pad" aria-labelledby="gal-t">
+  <div class="wrap galeria-head">
+    <div>
+      <span class="eyebrow">O projeto</span>
+      <h2 id="gal-t" style="margin-bottom:0">Um projeto que não se parece com nada em Maceió</h2>
+    </div>
+    <div class="gal-ctrl">
+      <span>Deslize para ver mais</span>
+      <button type="button" data-dir="-1" aria-label="Imagem anterior">←</button>
+      <button type="button" data-dir="1" aria-label="Próxima imagem">→</button>
+    </div>
+  </div>
+  <div class="trilho" id="trilho" tabindex="0" aria-label="Galeria de imagens do projeto">
+    <figure><img src="img/fachada-2.webp" alt="Fachada do UP! Studios com brises" loading="lazy"><figcaption><span class="pill">Fachada com brises</span></figcaption></figure>
+    <figure><img src="img/recepcao.webp" alt="Recepção colorida com arte pop" loading="lazy"><figcaption><span class="pill">Recepção</span></figcaption></figure>
+    <figure><img src="img/minimarket.webp" alt="Minimarket do térreo" loading="lazy"><figcaption><span class="pill">Minimarket</span></figcaption></figure>
+    <figure><img src="img/lavanderia.webp" alt="Lavanderia compartilhada" loading="lazy"><figcaption><span class="pill">Lavanderia</span></figcaption></figure>
+    <figure><img src="img/coworking.webp" alt="Coworking" loading="lazy"><figcaption><span class="pill">Coworking</span></figcaption></figure>
+    <figure><img src="img/piscina-aquecida.webp" alt="Piscina coberta aquecida com prainha" loading="lazy"><figcaption><span class="pill">Piscina aquecida</span></figcaption></figure>
+    <figure><img src="img/spa.webp" alt="Spa com banheiras e vista da cidade" loading="lazy"><figcaption><span class="pill">Spa</span></figcaption></figure>
+    <figure><img src="img/sport-bar.webp" alt="Home Sport Bar" loading="lazy"><figcaption><span class="pill">Home Sport Bar</span></figcaption></figure>
+    <figure><img src="img/game-room.webp" alt="Game Room com telão e pufes" loading="lazy"><figcaption><span class="pill">Game Room</span></figcaption></figure>
+    <figure><img src="img/rooftop.webp" alt="Piscina rooftop com borda infinita e vista para o mar" loading="lazy"><figcaption><span class="pill">Piscina rooftop</span></figcaption></figure>
+    <figure><img src="img/studio.webp" alt="Studio decorado com vista para o mar" loading="lazy"><figcaption><span class="pill">Studio</span></figcaption></figure>
+    <figure><img src="img/studio-2.webp" alt="Studio com cama, mesa e quadros pop art" loading="lazy"><figcaption><span class="pill">Studio</span></figcaption></figure>
+    <figure><img src="img/quarto-sala.webp" alt="Sala do apartamento quarto e sala" loading="lazy"><figcaption><span class="pill">Quarto e sala</span></figcaption></figure>
+    <figure><img src="img/corredor.webp" alt="Corredor dos andares" loading="lazy"><figcaption><span class="pill">Corredor</span></figcaption></figure>
+  </div>
+</section>
+
+<!-- ===== 5. VÍDEO ===== -->
+<section class="pad bg2">
+  <div class="wrap">
+    <div class="video-head">
+      <div>
+        <span class="eyebrow">Vídeo</span>
+        <h2 style="margin-bottom:6px">Conheça o UP! Studios</h2>
+        <p class="lead">Um tour pelo projeto em <span class="tbd">[X] minutos</span></p>
+      </div>
+    </div>
+    <!-- NOTA DEV: preencher CONFIG.videoYoutubeId no script do fim da página -->
+    <div class="video-box" id="videoBox" role="button" tabindex="0" aria-label="Assistir ao vídeo do UP! Studios">
+      <img src="img/rooftop.webp" alt="" loading="lazy">
+      <div class="play"><span class="circ"></span><b>Assistir</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. GESTÃO MME ===== -->
+<section class="pad" id="gestao">
+  <div class="wrap mme-grid grid-min">
+    <div class="mme-foto"><img src="img/mme.webp" alt="Profissional da MME Hospitalidade preparando a unidade" loading="lazy"></div>
+    <div >
+      <img class="mme-logo" src="img/logo-mme-preto.png" alt="MME Hospitalidade" loading="lazy">
+      <h2>Gerencie sua unidade com quem entende de cuidar, servir e rentabilizar.</h2>
+      <p class="lead">A MME Hospitalidade é uma das maiores gestoras de apartamentos de temporada de Alagoas, com mais de 40 anos de experiência em hotelaria. Ela cuida da operação inteira, e você recebe o resultado no fim do mês, more você em Maceió, em São Paulo ou fora do país.</p>
+      <div class="numeros">
+        <div><b>+40 anos</b><span>em hotelaria, serviços e gestão de unidades</span></div>
+        <div><b>200</b><span>canais de venda no digital</span></div>
+        <div><b>300 mil</b><span>diárias vendidas só em 2024</span></div>
+      </div>
+      <h3 style="margin-bottom:16px">O que a MME faz por você</h3>
+      <ol class="servicos">
+        <li><b>Adequação da unidade</b></li>
+        <li><b>Comercialização e marketing</b></li>
+        <li><b>Atendimento ao hóspede</b></li>
+        <li><b>Manutenção e operação</b></li>
+        <li><b>Repasse e transparência</b></li>
+      </ol>
+      <div style="margin-top:30px"><a class="btn" href="#contato">Quero investir sem ter trabalho <span class="seta">→</span></a></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="meu-up">
+      <img src="img/meu-up.webp" alt="Arte do programa MEU UP!" loading="lazy">
+      <div class="txt">
+        <span class="eyebrow vermelho">Parcerias exclusivas</span>
+        <h3>Programa MEU UP!</h3>
+        <p>Condições especiais e desconto exclusivo com a Finger Móveis Planejados para mobiliar sua unidade, com assistência completa e garantia de qualidade.</p>
+        <small>Negociação direta com fornecedores sob responsabilidade do cliente.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. LOCALIZAÇÃO ===== -->
+<section class="pad bg2" id="localizacao">
+  <div class="wrap local-grid grid-min">
+    <div >
+      <span class="eyebrow azul">200 m da praia</span>
+      <h2>Uma esquina na Jatiúca, perto de tudo que faz a estadia valer a pena.</h2>
+      <p>A poucos passos do mar e da Vera Arruda, o maior corredor de convivência de Maceió.</p>
+      <div class="blocos4">
+        <div><i></i><b>200 m</b><span>até a praia</span></div>
+        <div><i></i><b>Esquina</b><span>com fachada visível e acesso fácil</span></div>
+        <div><i></i><b>Vista mar</b><span>nas unidades frontais e no rooftop</span></div>
+        <div><i></i><b>Vera Arruda</b><span>a poucos minutos a pé</span></div>
+      </div>
+    </div>
+    <div >
+      <div class="local-mapa">
+        <img src="img/mapa.webp" alt="Mapa aéreo da Jatiúca com o UP! Studios, a orla, o corredor Vera Arruda e estabelecimentos próximos" loading="lazy">
+        <span class="pill azul">Por perto</span>
+      </div>
+      <ul class="perto">
+        <li><b>Praia</b><span>Orla da Jatiúca</span></li>
+        <!-- Nomes tirados do mapa do folder (pág. 5). Confirmar se a Markup quer citar marcas. -->
+        <li><b>Gastronomia</b><span>Massarela, Maria Antonieta, Armazém Guimarães, Quitandaria e Maikai</span></li>
+        <li><b>Conveniência</b><span>Supermercado G Barbosa e <span class="tbd">farmácia [confirmar nome]</span></span></li>
+        <li><b>Convivência</b><span>Corredor Vera Arruda</span></li>
+      </ul>
+      <p style="margin-top:20px"><a class="link" href="https://www.google.com/maps/search/?api=1&query=Rua+Desportista+Cl%C3%A1udio+da+Rocha+Lima%2C+Jati%C3%BAca%2C+Macei%C3%B3+AL" target="_blank" rel="noopener">Ver no mapa</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. UNIDADES / PLANTAS ===== -->
+<!-- Fontes: plantas = folder (págs. 33 a 35); disponibilidade e preços = tabe.la/markup consultado em 28/11/2026.
+     Coberturas sem disponibilidade/preço: as áreas da tabela (47–49 m² e 32–33 m²) não batem com as do folder. Confirmar com a Markup. -->
+<section class="pad bg2" id="unidades">
+  <div class="wrap">
+    <span class="eyebrow">Plantas</span>
+    <h2>A essência do Smart Living</h2>
+    <p class="lead">Unidades funcionais e arquitetura inteligente, pensadas para quem aluga e para quem se hospeda.</p>
+
+    <div class="abas" role="tablist" aria-label="Tipologias">
+      <button class="aba" role="tab" id="aba-studio" aria-controls="p-studio" aria-selected="true"><b>Studio</b><small>22 a 23 m²</small></button>
+      <button class="aba" role="tab" id="aba-qs" aria-controls="p-qs" aria-selected="false" tabindex="-1"><b>Quarto e sala</b><small>44 m²</small></button>
+      <button class="aba" role="tab" id="aba-jac" aria-controls="p-jac" aria-selected="false" tabindex="-1"><b>Cobertura com jacuzzi</b><small>65 a 83 m²</small></button>
+      <button class="aba" role="tab" id="aba-57" aria-controls="p-57" aria-selected="false" tabindex="-1"><b>Cobertura duplex</b><small>57 m²</small></button>
+      <button class="aba" role="tab" id="aba-2q" aria-controls="p-2q" aria-selected="false" tabindex="-1"><b>Cobertura 2 quartos</b><small>72 m²</small></button>
+    </div>
+
+    <!-- STUDIO -->
+    <div class="painel" id="p-studio" role="tabpanel" aria-labelledby="aba-studio">
+      <div class="planta-box">
+        <div class="planta-topo"><span class="pill">Planta do studio de 23 m²</span></div>
+        <div class="planta-img" data-zoom><img src="img/plantas/studio-23.webp" alt="Planta do studio de 23 m²: estar/quarto, cozinha e banheiro" loading="lazy"><span class="lupa">⤢</span></div>
+        <div class="planta-rodape"><span>Pavimento tipo · finais 08, 10 e 11</span><button type="button" data-pav="img/plantas/pav-tipo.webp" data-pav-nome="Pavimento tipo">Ver pavimento completo</button></div>
+      </div>
+      <div class="info">
+        <span class="tipo">Studio</span>
+        <div class="area">22 a 23 <small>m²</small></div>
+        <p class="desc">O mais procurado para temporada. Últimas unidades disponíveis.</p>
+        <ul class="comodos">
+          <li>Estar/quarto<b>10 m²</b></li><li>Cozinha<b>3 m²</b></li>
+          <li>Banheiro<b>2 m²</b></li><li>Laje técnica<b>5 m²</b></li>
+        </ul>
+        <div class="disp">
+          <div class="disp-topo"><b><i></i>4 studios disponíveis</b><span>a partir de <strong>R$ 483.337</strong></span></div>
+          <div class="unid">
+            <div><b>Unid. 1110</b><span>22,57 m² · R$ 483.337</span></div>
+            <div><b>Unid. 1111</b><span>23,00 m² · R$ 492.546</span></div>
+            <div><b>Unid. 1208</b><span>23,00 m² · R$ 504.859</span></div>
+            <div><b>Unid. 1211</b><span>23,00 m² · R$ 504.859</span></div>
+          </div>
+        </div>
+        <a class="btn" href="#contato" data-interesse="Studio">Quero esta planta <span class="seta">→</span></a>
+      </div>
+    </div>
+
+    <!-- QUARTO E SALA -->
+    <div class="painel" id="p-qs" role="tabpanel" aria-labelledby="aba-qs" hidden>
+      <div class="planta-box">
+        <div class="planta-topo"><span class="pill">Planta do quarto e sala</span></div>
+        <div class="planta-img" data-zoom><img src="img/plantas/quarto-sala-44.webp" alt="Planta do quarto e sala de 44 m²" loading="lazy"><span class="lupa">⤢</span></div>
+        <div class="planta-rodape"><span>Pavimento tipo · final 01</span><button type="button" data-pav="img/plantas/pav-tipo.webp" data-pav-nome="Pavimento tipo">Ver pavimento completo</button></div>
+      </div>
+      <div class="info">
+        <span class="tipo">Quarto e sala</span>
+        <div class="area">44 <small>m²</small></div>
+        <p class="desc">Mais espaço para famílias e estadias longas.</p>
+        <ul class="comodos">
+          <li>Quarto<b>12 m²</b></li><li>Estar/jantar<b>14 m²</b></li>
+          <li>Cozinha/serviço<b>7 m²</b></li><li>Banheiro<b>2 m²</b></li>
+        </ul>
+        <div class="tags"><span>Vaga fixa</span></div>
+        <div class="disp">
+          <div class="disp-topo"><b><i></i>4 unidades disponíveis</b><span>a partir de <strong>R$ 749.000</strong></span></div>
+          <div class="unid">
+            <div><b>Unid. 501</b><span>44,93 m² · R$ 749.000</span></div>
+            <div><b>Unid. 601</b><span>44,93 m² · R$ 763.980</span></div>
+            <div><b>Unid. 701</b><span>44,93 m² · R$ 779.259</span></div>
+            <div><b>Unid. 1001</b><span>44,93 m² · R$ 826.956</span></div>
+          </div>
+        </div>
+        <a class="btn" href="#contato" data-interesse="Quarto e sala">Quero esta planta <span class="seta">→</span></a>
+      </div>
+    </div>
+
+    <!-- COBERTURA COM JACUZZI -->
+    <div class="painel" id="p-jac" role="tabpanel" aria-labelledby="aba-jac" hidden>
+      <div class="planta-box">
+        <div class="planta-topo"><span class="pill">Cobertura duplex com jacuzzi</span>
+          <div class="pisos" role="group" aria-label="Piso"><button type="button" aria-pressed="true" data-src="img/plantas/cob-jacuzzi-inferior.webp">Piso inferior</button><button type="button" aria-pressed="false" data-src="img/plantas/cob-jacuzzi-superior.webp">Piso superior</button></div></div>
+        <div class="planta-img" data-zoom><img src="img/plantas/cob-jacuzzi-inferior.webp" alt="Planta da cobertura duplex com jacuzzi" loading="lazy"><span class="lupa">⤢</span></div>
+        <div class="planta-rodape"><span>Exemplo: final 03 · finais 02 a 06</span><button type="button" data-pav="img/plantas/pav-cobertura-inferior.webp" data-pav-nome="Pavimento cobertura">Ver pavimento completo</button></div>
+      </div>
+      <div class="info">
+        <span class="tipo">Cobertura duplex quarto/sala com jacuzzi</span>
+        <div class="area">65 a 83 <small>m²</small></div>
+        <p class="desc">A diária mais alta do prédio.</p>
+        <ul class="comodos">
+          <li class="piso-titulo">Piso inferior</li>
+          <li>Varanda gourmet com jacuzzi<b>14 a 15 m²</b></li><li>Cozinha<b>4 a 5 m²</b></li>
+          <li class="piso-titulo">Piso superior</li>
+          <li>Sala de estar<b>14 m²</b></li><li>Suíte<b>11 a 16 m²</b></li>
+        </ul>
+        <div class="tags"><span>Varanda gourmet</span><span>Jacuzzi</span><span>Vaga fixa</span></div>
+        <div class="disp"><p>Consulte a disponibilidade e os valores das coberturas com um especialista.</p></div>
+        <a class="btn" href="#contato" data-interesse="Cobertura com jacuzzi">Quero esta planta <span class="seta">→</span></a>
+      </div>
+    </div>
+
+    <!-- COBERTURA 57 -->
+    <div class="painel" id="p-57" role="tabpanel" aria-labelledby="aba-57" hidden>
+      <div class="planta-box">
+        <div class="planta-topo"><span class="pill">Cobertura duplex de 57 m²</span>
+          <div class="pisos" role="group" aria-label="Piso"><button type="button" aria-pressed="true" data-src="img/plantas/cob-57-inferior.webp">Piso inferior</button><button type="button" aria-pressed="false" data-src="img/plantas/cob-57-superior.webp">Piso superior</button></div></div>
+        <div class="planta-img" data-zoom><img src="img/plantas/cob-57-inferior.webp" alt="Planta da cobertura duplex de 57 m²" loading="lazy"><span class="lupa">⤢</span></div>
+        <div class="planta-rodape"><span>Exemplo: final 07 · finais 07 e 08</span><button type="button" data-pav="img/plantas/pav-cobertura-inferior.webp" data-pav-nome="Pavimento cobertura">Ver pavimento completo</button></div>
+      </div>
+      <div class="info">
+        <span class="tipo">Cobertura duplex quarto/sala</span>
+        <div class="area">57 <small>m²</small></div>
+        <p class="desc">Design autoral com varanda para receber.</p>
+        <ul class="comodos">
+          <li class="piso-titulo">Piso inferior</li>
+          <li>Sala de estar<b>10 m²</b></li><li>Varanda gourmet<b>8 a 9 m²</b></li>
+          <li>Cozinha<b>3 m²</b></li>
+          <li class="piso-titulo">Piso superior</li>
+          <li>Suíte<b>12 m²</b></li><li>Closet<b>9 m²</b></li>
+          <li>Banheiro<b>4 m²</b></li>
+        </ul>
+        <div class="tags"><span>Varanda gourmet</span><span>Closet</span><span>Vaga fixa</span></div>
+        <div class="disp"><p>Consulte a disponibilidade e os valores das coberturas com um especialista.</p></div>
+        <a class="btn" href="#contato" data-interesse="Cobertura duplex 57 m²">Quero esta planta <span class="seta">→</span></a>
+      </div>
+    </div>
+
+    <!-- COBERTURA 2 QUARTOS -->
+    <div class="painel" id="p-2q" role="tabpanel" aria-labelledby="aba-2q" hidden>
+      <div class="planta-box">
+        <div class="planta-topo"><span class="pill">Cobertura duplex 2 quartos</span>
+          <div class="pisos" role="group" aria-label="Piso"><button type="button" aria-pressed="true" data-src="img/plantas/cob-2q-inferior.webp">Piso inferior</button><button type="button" aria-pressed="false" data-src="img/plantas/cob-2q-superior.webp">Piso superior</button></div></div>
+        <div class="planta-img" data-zoom><img src="img/plantas/cob-2q-inferior.webp" alt="Planta da cobertura duplex de 2 quartos" loading="lazy"><span class="lupa">⤢</span></div>
+        <div class="planta-rodape"><span>Final 01</span><button type="button" data-pav="img/plantas/pav-cobertura-inferior.webp" data-pav-nome="Pavimento cobertura">Ver pavimento completo</button></div>
+      </div>
+      <div class="info">
+        <span class="tipo">Cobertura duplex 2 quartos</span>
+        <div class="area">72 <small>m²</small></div>
+        <p class="desc">Para grupos e famílias.</p>
+        <ul class="comodos">
+          <li class="piso-titulo">Piso inferior</li>
+          <li>Sala de jantar<b>15 m²</b></li><li>Sala de estar<b>7 m²</b></li>
+          <li>Varanda gourmet<b>6 m²</b></li><li>Cozinha<b>4 m²</b></li>
+          <li class="piso-titulo">Piso superior</li>
+          <li>Quarto<b>9 m²</b></li><li>Quarto<b>7 m²</b></li>
+          <li>Banheiros<b>2 e 3 m²</b></li>
+        </ul>
+        <div class="tags"><span>Varanda gourmet</span><span>Vaga fixa</span></div>
+        <div class="disp"><p>Consulte a disponibilidade e os valores das coberturas com um especialista.</p></div>
+        <a class="btn" href="#contato" data-interesse="Cobertura 2 quartos">Quero esta planta <span class="seta">→</span></a>
+      </div>
+    </div>
+
+    <div class="ficha">
+      <h3>Ficha técnica</h3>
+      <dl>
+        <dt>Endereço</dt><dd>Rua Desportista Cláudio da Rocha Lima, Jatiúca, Maceió/AL · CEP 57035-620</dd>
+        <dt>Estrutura</dt><dd>2 subsolos e pavimento de garagem, com vestiários, gerador full, pranchário e bicicletário</dd>
+        <dt>Previsão de entrega</dt><dd>Dezembro de 2029</dd>
+        <dt>Realização e incorporação</dt><dd>Markup</dd>
+        <dt>Gestão</dt><dd>MME Hospitalidade</dd>
+        <dt>Projeto arquitetônico</dt><dd>Tácio Rodrigues Arquitetos Associados</dd>
+        <dt>Construção</dt><dd>Plano A Construtora</dd>
+      </dl>
+    </div>
+    <p class="nota">Plantas ilustrativas, com medidas aproximadas. Valores sujeitos à disponibilidade e alteração sem aviso prévio. Tabela consultada em 28/11/2026.</p>
+    <a class="btn" href="#contato">Ver unidades disponíveis <span class="seta">→</span></a>
+  </div>
+</section>
+
+<dialog class="zoom" id="zoom" aria-label="Planta ampliada">
+  <div class="zoom-box">
+    <div class="zoom-topo"><span id="zoom-titulo">Planta</span><button type="button" id="zoom-fechar" aria-label="Fechar">×</button></div>
+    <img id="zoom-img" src="" alt="">
+  </div>
+</dialog>
+
+<!-- ===== 11. ROOFTOP ===== -->
+<section style="padding:clamp(80px,10vw,136px) 0">
+  <div class="wrap">
+    <div class="rooftop-card">
+      <img src="img/rooftop-mar.webp" alt="Piscina de borda infinita no rooftop com vista para o mar de Maceió" loading="lazy">
+      <div class="txt">
+        <span class="eyebrow">Piscina rooftop</span>
+        <h2>Piscina com vista infinita para o mar de Maceió.</h2>
+        <p>No topo do prédio, piscina com borda infinita, prainha e deck. É a foto que vende a diária.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 12. LAZER ===== -->
+<section class="pad bg2" id="lazer">
+  <div class="wrap">
+    <span class="eyebrow azul">Lazer e serviços</span>
+    <h2>O prédio funciona como um hotel.</h2>
+    <p class="lead">Espaços compartilhados criativos, com um toque de design, do térreo à cobertura.</p>
+    <div class="filtros" role="group" aria-label="Filtrar espaços">
+      <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-f="lazer" aria-pressed="false">Lazer</button>
+      <button type="button" data-f="bem-estar" aria-pressed="false">Bem-estar</button>
+      <button type="button" data-f="trabalho" aria-pressed="false">Trabalho</button>
+      <button type="button" data-f="servicos" aria-pressed="false">Serviços</button>
+    </div>
+    <div class="itens" id="itens">
+      <div class="item" data-cat="lazer"><small>Lazer</small>Piscina rooftop com vista infinita</div>
+      <div class="item" data-cat="lazer"><small>Lazer</small>Piscina coberta aquecida com prainha e deck molhado</div>
+      <div class="item" data-cat="lazer"><small>Lazer</small>Home Sport Bar</div>
+      <div class="item" data-cat="lazer"><small>Lazer</small>Game Room</div>
+      <div class="item" data-cat="lazer"><small>Lazer</small>Brinquedoteca</div>
+      <div class="item" data-cat="lazer"><small>Lazer</small>2 espaços gourmet com adega</div>
+      <div class="item" data-cat="lazer"><small>Lazer</small>Lounge</div>
+      <div class="item" data-cat="bem-estar"><small>Bem-estar</small>Spa com sala de massagem e sauna</div>
+      <div class="item" data-cat="bem-estar"><small>Bem-estar</small>Academia com vista mar</div>
+      <div class="item" data-cat="trabalho"><small>Trabalho</small>Coworking</div>
+      <div class="item" data-cat="trabalho"><small>Trabalho</small>Sala de reunião</div>
+      <div class="item" data-cat="servicos"><small>Serviços</small>Recepção com videomonitoramento</div>
+      <div class="item" data-cat="servicos"><small>Serviços</small>Porte-cochère</div>
+      <div class="item" data-cat="servicos"><small>Serviços</small>Minimarket</div>
+      <div class="item" data-cat="servicos"><small>Serviços</small>Lavanderia</div>
+      <div class="item" data-cat="servicos"><small>Serviços</small>Maleiro</div>
+      <div class="item" data-cat="servicos"><small>Serviços</small>Espaço delivery</div>
+      <div class="item" data-cat="servicos"><small>Serviços</small>Depósito para equipamentos de praia</div>
+      <div class="item" data-cat="servicos"><small>Serviços</small>Pranchário</div>
+      <div class="item" data-cat="servicos"><small>Serviços</small>Bicicletário</div>
+    </div>
+    <div style="margin-top:34px"><a class="btn" href="#contato">Quero conhecer o projeto <span class="seta">→</span></a></div>
+  </div>
+</section>
+<div class="marquee" aria-hidden="true">
+  <div class="trilha">
+    <span>Rooftop</span><i></i><span>Spa</span><i></i><span>Sport Bar</span><i></i><span>Game Room</span><i></i><span>Coworking</span><i></i><span>Piscina aquecida</span><i></i><span>Minimarket</span><i></i><span>Lavanderia</span><i></i>
+    <span>Rooftop</span><i></i><span>Spa</span><i></i><span>Sport Bar</span><i></i><span>Game Room</span><i></i><span>Coworking</span><i></i><span>Piscina aquecida</span><i></i><span>Minimarket</span><i></i><span>Lavanderia</span><i></i>
+  </div>
+</div>
+
+<!-- ===== 13. SMART LIVING ===== -->
+<section class="smart pad">
+  <div class="wrap">
+    <span class="eyebrow">Smart Living</span>
+    <h2>Tecnologia que facilita a vida de quem hospeda e de quem se hospeda.</h2>
+    <p class="lead">O check-in não precisa de chave, os serviços são pedidos pelo celular e a operação é acompanhada em tempo real.</p>
+    <div class="smart-grid">
+      <div ><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="6" width="24" height="36" rx="4"/><circle cx="24" cy="19" r="5"/><path d="M24 24v6"/></svg><b>Fechadura eletrônica na porta das unidades</b></div>
+      <div ><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M21 38h6M19 14h10M19 20h10M19 26h6"/></svg><b>Concierge digital com serviços pay per use</b></div>
+      <div ><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40h36M11 34V24M19 34V16M27 34V20M35 34V10"/></svg><b>Sistema digital de gestão das unidades (MME)</b></div>
+    </div>
+    <p class="tambem"><b>Também tem:</b> portaria com segurança 24h, gerador full, posto de recarga para carro elétrico, iluminação LED e torneiras com aeradores nas áreas comuns.</p>
+  </div>
+</section>
+
+<!-- ===== 15. INCORPORADORA ===== -->
+<section class="pad bg2">
+  <div class="wrap inc-grid grid-min">
+    <div >
+      <img class="logo-mk" src="img/logo-markup-preto.png" alt="Markup Incorporações" loading="lazy">
+      <h2>Markup Incorporações</h2>
+      <p>A Markup é uma incorporadora de Maceió que faz produtos com propósito claro, do residencial pé na areia ao empresarial a preço de custo. O UP! Studios é a aposta da empresa em investimento com design e gestão profissional.</p>
+      <ul class="portfolio">
+        <li><div><b>Salsa Home Resort</b><span>Guaxuma</span></div><span class="st tbd">[status]</span></li>
+        <li><div><b>Horizon Trade Center</b><span>Praia da Avenida</span></div><span class="st">Em comercialização</span></li>
+        <li class="up"><div><b>UP! Studios</b><span>Jatiúca</span></div><span class="st">Em obras</span></li>
+      </ul>
+    </div>
+    <div class="inc-foto"><img src="img/fachada-2.webp" alt="Fachada do UP! Studios" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- ===== 16. FAQ ===== -->
+<section class="pad faq" id="faq">
+  <div class="wrap faq-grid grid-min">
+    <div>
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+      <p class="lead" style="margin-bottom:24px">Não achou o que procurava? Fale direto com um especialista do UP!.</p>
+      <a class="btn claro js-zap" href="#" target="_blank" rel="noopener">Chamar no WhatsApp <span class="seta">→</span></a>
+    </div>
+    <div>
+      <details><summary>Posso usar a unidade?</summary><p><span class="tbd">[confirmar regra de uso próprio com a MME]</span></p></details>
+      <details><summary>A unidade é entregue mobiliada?</summary><p>As áreas comuns são entregues decoradas e equipadas. Para a unidade, a MME oferece consultoria de montagem, e o programa MEU UP! dá desconto na Finger Móveis Planejados. <span class="tbd">[confirmar o que vem na unidade]</span></p></details>
+      <details><summary>As unidades têm vaga?</summary><p>O quarto e sala e as coberturas têm vaga fixa. <span class="tbd">[confirmar vagas dos studios]</span></p></details>
+      <details><summary>Moro fora de Alagoas. Consigo comprar?</summary><p>Sim. A documentação está regularizada, com memorial de incorporação registrado, e a negociação pode ser feita a distância.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 17. FORMULÁRIO ===== -->
+<section class="pad bg2" id="contato">
+  <div class="wrap form-grid grid-min">
+    <div class="form-lado">
+      <span class="eyebrow">Fale com a gente</span>
+      <h2>Fale com um especialista do UP!</h2>
+      <p class="lead">Preencha os campos e receba a tabela e a simulação para o seu caso.</p>
+      <div class="contato-rapido">Prefere conversar agora?<br><a class="link js-zap" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+    </div>
+    <div>
+      <form class="lead-form" id="leadForm" novalidate>
+        <div class="campo"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+        <div class="campo"><label for="f-zap">WhatsApp</label><input id="f-zap" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(82) 90000-0000" required></div>
+        <div class="campo"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <fieldset class="grupo">
+          <legend>Qual seu objetivo?</legend>
+          <div class="opcoes">
+            <label><input type="radio" name="objetivo" value="Renda com aluguel por temporada" required><span>Renda com aluguel por temporada</span></label>
+            <label><input type="radio" name="objetivo" value="Valorização"><span>Valorização</span></label>
+            <label><input type="radio" name="objetivo" value="Uso próprio e renda"><span>Uso próprio e renda</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="grupo">
+          <legend>Já tem imóvel de aluguel por temporada?</legend>
+          <div class="opcoes">
+            <label><input type="radio" name="ja_tem_imovel" value="Sim" required><span>Sim</span></label>
+            <label><input type="radio" name="ja_tem_imovel" value="Não"><span>Não</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="grupo">
+          <!-- R$ 483 mil = studio disponível mais barato na tabela de 28/11/2026 -->
+          <legend>As unidades do UP! começam em R$ 483 mil. Esse investimento está no seu perfil?</legend>
+          <div class="opcoes">
+            <label><input type="radio" name="perfil_investimento" value="Sim" required><span>Sim</span></label>
+            <label><input type="radio" name="perfil_investimento" value="Quero entender as condições"><span>Quero entender as condições</span></label>
+            <label><input type="radio" name="perfil_investimento" value="Não no momento"><span>Não no momento</span></label>
+          </div>
+        </fieldset>
+        <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="fbclid"><input type="hidden" name="gclid"><input type="hidden" name="pagina"><input type="hidden" name="tipologia_interesse">
+        <label class="aceite"><input type="checkbox" name="privacidade" required><span>Concordo com a <a href="#" class="tbd">Política de Privacidade</a>.</span></label>
+        <p class="erro" id="erro" role="alert"></p>
+        <button class="btn" type="submit">Quero minha simulação <span class="seta">→</span></button>
+      </form>
+      <div class="sucesso" id="sucesso" hidden tabindex="-1">
+        <div class="ok"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.4l3.2 3.2L15 6.8" fill="none" stroke="#111" stroke-width="2"/></svg></div>
+        <h3>Recebemos seus dados!</h3>
+        <p>Um especialista do UP! vai falar com você pelo WhatsApp em breve.</p>
+        <a class="btn js-zap" href="#" target="_blank" rel="noopener">Chamar agora no WhatsApp <span class="seta">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 18. RODAPÉ ===== -->
+<footer>
+  <div class="wrap">
+    <div class="rod-grid">
+      <div>
+        <img class="up" src="img/logo-up-branco.png" alt="UP! Studios Smart Living" loading="lazy">
+        <p>Markup Incorporações<br>Av. Doutor Antônio Gouveia, 61, sala 307, Edf. Ocean Tower<br>Maceió/AL · CEP 57030-170</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a class="js-zap" href="#" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="tel:+5582982294001">Telefone (82) 98229-4001</a></li>
+          <li><a href="mailto:markupinc@markupinc.com">markupinc@markupinc.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <ul>
+          <li><a href="#" class="tbd">Instagram [link]</a></li>
+          <li><a href="#" class="tbd">Site [link]</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="creditos">
+      <div>Realização e incorporação<img src="img/logo-markup-branco.png" alt="Markup Incorporações" loading="lazy"></div>
+      <div>Gestão de hospitalidade<img src="img/logo-mme-branco.png" alt="MME Hospitalidade" loading="lazy"></div>
+      <div>Projeto arquitetônico<img src="img/logo-tacio-branco.png" alt="Tácio Rodrigues Arquitetos Associados" loading="lazy"></div>
+      <div>Construção<img src="img/logo-planoa-branco.png" alt="Plano A Construtora" loading="lazy"></div>
+    </div>
+    <p class="legal">Imagens meramente ilustrativas. Valores, condições e prazos sujeitos a alteração sem aviso prévio. As simulações de rentabilidade são estimativas e não representam garantia de retorno. Memorial de incorporação registrado sob nº <span class="tbd">[X]</span>. CNPJ <span class="tbd">[X]</span>.</p>
+  </div>
+</footer>
+
+<a class="zap js-zap" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.8-1.9-6C5 10 9.9 5.2 16 5.2S27 10 27 15.9s-4.9 10.5-11 10.5zm6-7.8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+/* ===== CONFIGURAÇÃO (dev preenche) ===== */
+const CONFIG = {
+  // WhatsApp comercial com DDI+DDD, só dígitos. Hoje está o telefone da tabela de vendas; confirmar se é o WhatsApp do comercial.
+  whatsapp: "5582982294001",
+  mensagemWhatsapp: "Olá! Vim pelo site do UP! Studios e quero receber a tabela e a simulação.",
+  // URL que recebe o lead (webhook do CRM/Kommo, Make etc.). Vazio = só mostra a tela de sucesso.
+  endpointLead: "",
+  // ID do vídeo no YouTube. Vazio = botão mostra "Vídeo em breve".
+  videoYoutubeId: ""
+};
+
+const zapUrl = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(CONFIG.mensagemWhatsapp);
+document.querySelectorAll(".js-zap").forEach(a => a.href = zapUrl);
+
+/* menu mobile */
+const menuBtn = document.querySelector(".menu-btn"), menu = document.getElementById("menu");
+menuBtn.addEventListener("click", () => { const aberto = menu.classList.toggle("aberto"); menuBtn.setAttribute("aria-expanded", aberto); });
+menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { menu.classList.remove("aberto"); menuBtn.setAttribute("aria-expanded", false); }));
+
+/* galeria */
+const trilho = document.getElementById("trilho");
+document.querySelectorAll(".gal-ctrl button").forEach(b => b.addEventListener("click", () => {
+  const passo = trilho.querySelector("figure").getBoundingClientRect().width + 16;
+  trilho.scrollBy({ left: passo * Number(b.dataset.dir), behavior: "smooth" });
+}));
+
+/* vídeo */
+const vbox = document.getElementById("videoBox");
+function abrirVideo(){
+  if(!CONFIG.videoYoutubeId){ vbox.querySelector(".play b").textContent = "Vídeo em breve"; return; }
+  vbox.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + CONFIG.videoYoutubeId + '?autoplay=1&rel=0" title="Tour pelo UP! Studios" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+}
+vbox.addEventListener("click", abrirVideo);
+vbox.addEventListener("keydown", e => { if(e.key === "Enter" || e.key === " "){ e.preventDefault(); abrirVideo(); } });
+
+/* filtros do lazer */
+const filtros = document.querySelectorAll(".filtros button"), itens = document.querySelectorAll("#itens .item");
+filtros.forEach(b => b.addEventListener("click", () => {
+  filtros.forEach(x => x.setAttribute("aria-pressed", x === b));
+  itens.forEach(i => i.hidden = !(b.dataset.f === "todos" || i.dataset.cat === b.dataset.f));
+}));
+
+/* UTMs e cliques de anúncio nos campos ocultos */
+const params = new URLSearchParams(location.search);
+const form = document.getElementById("leadForm");
+["utm_source","utm_medium","utm_campaign","utm_content","utm_term","fbclid","gclid"].forEach(k => {
+  let v = params.get(k);
+  try { if(v) sessionStorage.setItem(k, v); else v = sessionStorage.getItem(k); } catch(e){}
+  if(v) form.elements[k].value = v;
+});
+form.elements.pagina.value = location.href.split("?")[0];
+
+/* máscara do WhatsApp */
+const zapInput = document.getElementById("f-zap");
+zapInput.addEventListener("input", () => {
+  let d = zapInput.value.replace(/\D/g, "").slice(0, 11);
+  if(d.length > 6) zapInput.value = "(" + d.slice(0,2) + ") " + d.slice(2, d.length - 4) + "-" + d.slice(-4);
+  else if(d.length > 2) zapInput.value = "(" + d.slice(0,2) + ") " + d.slice(2);
+  else zapInput.value = d;
+});
+
+/* envio */
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const erro = document.getElementById("erro"); erro.textContent = "";
+  const fd = new FormData(form);
+  const digitos = (fd.get("whatsapp") || "").replace(/\D/g, "");
+  if(!fd.get("nome").trim()) return erro.textContent = "Preencha seu nome.";
+  if(digitos.length < 10) return erro.textContent = "Confira o WhatsApp com DDD.";
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(fd.get("email"))) return erro.textContent = "Confira o e-mail.";
+  if(!fd.get("objetivo") || !fd.get("ja_tem_imovel") || !fd.get("perfil_investimento")) return erro.textContent = "Responda as três perguntas.";
+  if(!fd.get("privacidade")) return erro.textContent = "Para continuar, aceite a Política de Privacidade.";
+  const btn = form.querySelector("button[type=submit]"); btn.disabled = true; btn.textContent = "Enviando...";
+  if(CONFIG.endpointLead){
+    try { await fetch(CONFIG.endpointLead, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.fromEntries(fd)) }); }
+    catch(err){ /* mesmo com falha de rede, o lead segue para o WhatsApp na tela de sucesso */ }
+  }
+  if(window.fbq) fbq("track", "Lead");
+  if(window.gtag) gtag("event", "generate_lead");
+  form.hidden = true;
+  const ok = document.getElementById("sucesso"); ok.hidden = false; ok.focus();
+});
+
+
+/* ===== PLANTAS: abas, pisos, zoom ===== */
+const abas = [...document.querySelectorAll('.aba')];
+function abrirAba(aba){
+  abas.forEach(a => { const sel = a === aba; a.setAttribute('aria-selected', sel); a.tabIndex = sel ? 0 : -1;
+    const pn = document.getElementById(a.getAttribute('aria-controls')); pn.hidden = !sel;
+    if(sel){ pn.classList.remove('entrando'); void pn.offsetWidth; pn.classList.add('entrando');
+      pn.querySelectorAll('.info>*').forEach((el,i) => el.style.setProperty('--i', i)); } });
+  aba.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+}
+abas.forEach((a, i) => {
+  a.addEventListener('click', () => abrirAba(a));
+  a.addEventListener('keydown', e => {
+    if(e.key === 'ArrowRight' || e.key === 'ArrowLeft'){ e.preventDefault();
+      const n = abas[(i + (e.key === 'ArrowRight' ? 1 : -1) + abas.length) % abas.length]; n.focus(); abrirAba(n); }
+  });
+});
+document.querySelectorAll('.pisos').forEach(g => g.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const img = g.closest('.planta-box').querySelector('.planta-img img');
+  img.style.opacity = 0;
+  setTimeout(() => { img.src = b.dataset.src; img.onload = () => img.style.opacity = 1; }, 200);
+  const pav = g.closest('.planta-box').querySelector('[data-pav]');
+  if(pav) pav.dataset.pav = b.textContent.includes('superior') ? 'img/plantas/pav-cobertura-superior.webp' : 'img/plantas/pav-cobertura-inferior.webp';
+})));
+const zoom = document.getElementById('zoom'), zoomImg = document.getElementById('zoom-img'), zoomTit = document.getElementById('zoom-titulo');
+function abrirZoom(src, titulo){ zoomImg.src = src; zoomImg.alt = titulo; zoomTit.textContent = titulo;
+  if(zoom.showModal) zoom.showModal(); else window.open(src, '_blank'); }
+document.querySelectorAll('[data-zoom]').forEach(z => z.addEventListener('click', () => {
+  const img = z.querySelector('img'); abrirZoom(img.src, img.alt); }));
+document.querySelectorAll('[data-pav]').forEach(b => b.addEventListener('click', () => abrirZoom(b.dataset.pav, b.dataset.pavNome)));
+document.getElementById('zoom-fechar').addEventListener('click', () => zoom.close());
+zoom.addEventListener('click', e => { if(e.target === zoom) zoom.close(); });
+document.querySelectorAll('[data-interesse]').forEach(a => a.addEventListener('click', () => { form.elements.tipologia_interesse.value = a.dataset.interesse; }));
+
+/* ===== ANIMAÇÕES ===== */
+const semMovimento = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// títulos do hero palavra por palavra
+const h1 = document.querySelector('.hero h1');
+let iPal = 0;
+(function quebra(no){
+  [...no.childNodes].forEach(n => {
+    if(n.nodeType === 3){
+      const frag = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(t => {
+        if(!t) return;
+        if(/^\s+$/.test(t)){ frag.appendChild(document.createTextNode(t)); return; }
+        const w = document.createElement('span'); w.className = 'palavra';
+        const i = document.createElement('span'); i.textContent = t; i.style.setProperty('--i', iPal++);
+        w.appendChild(i); frag.appendChild(w);
+      });
+      n.replaceWith(frag);
+    } else if(n.nodeType === 1){ quebra(n); }
+  });
+})(h1);
+setTimeout(() => document.querySelector('.hero').classList.add('on'), 60);
+
+// atribui animações por tipo de elemento
+function marca(sel, tipo, escalonar){
+  document.querySelectorAll(sel).forEach((el, i) => {
+    if(el.closest('.hero') || el.hasAttribute('data-anim')) return;
+    el.setAttribute('data-anim', tipo);
+    if(escalonar) el.style.setProperty('--i', Array.prototype.indexOf.call(el.parentNode.children, el) % 8);
+  });
+}
+marca('section h2, .lead, .frase-final, .disclaimer, .desc-sec, .nota, .ilustrativas, .tambem', 'up');
+marca('.numero-card, .meu-up, .ficha, .exemplo, form.lead-form, .abas, .painel', 'up');
+marca('.mme-foto, .local-mapa, .terreo-card, .int-grid figure, .rooftop-card, .inc-foto, .video-box, .trilho figure', 'clip', true);
+marca('.passos li, .servicos li, .numeros > div, .blocos4 > div, .perto li, .smart-grid > div, .pag4 > div, .etapas li, .portfolio li, .faq details, .itens .item, .chips span, .creditos > div', 'up', true);
+marca('.mme-logo, .logo-mk', 'left');
+document.querySelectorAll('.eyebrow, .fluxo').forEach(el => el.setAttribute('data-obs', ''));
+
+const obs = new IntersectionObserver(es => es.forEach(en => {
+  if(en.isIntersecting){ en.target.classList.add('on'); obs.unobserve(en.target); if(en.target.matches('[data-conta]')) conta(en.target); }
+}), { threshold: .14, rootMargin: '0px 0px -6% 0px' });
+document.querySelectorAll('[data-anim], [data-obs]').forEach(el => semMovimento ? el.classList.add('on') : obs.observe(el));
+
+// números que contam
+function conta(el){
+  const txt = el.dataset.alvo, m = txt.match(/[\d.]+/); if(!m) return;
+  const fim = parseInt(m[0].replace(/\./g, ''), 10), ini = performance.now(), dur = 1400;
+  const fmt = n => n.toLocaleString('pt-BR');
+  (function passo(t){
+    const p = Math.min(1, (t - ini) / dur), e = 1 - Math.pow(1 - p, 3);
+    el.textContent = txt.replace(m[0], fmt(Math.round(fim * e)));
+    if(p < 1) requestAnimationFrame(passo); else el.textContent = txt;
+  })(ini);
+}
+document.querySelectorAll('.numero-card .valor, .numeros b, .pag4 b, .blocos4 b').forEach(el => {
+  const no = el.firstChild; if(!no || no.nodeType !== 3 || !/\d/.test(no.textContent)) return;
+  const span = document.createElement('span'); span.dataset.alvo = no.textContent; span.textContent = no.textContent;
+  span.setAttribute('data-conta', ''); no.replaceWith(span);
+  if(semMovimento) return; span.textContent = no.textContent.replace(/[\d.]+/, '0'); obs.observe(span);
+});
+
+// barra de progresso, cabeçalho e parallax
+const barra = document.getElementById('progresso'), head = document.querySelector('header.nav');
+const parallax = [...document.querySelectorAll('.rooftop-card > img, .terreo-card > img')];
+parallax.forEach(i => { i.classList.add('parallax'); i.style.height = '118%'; i.style.top = '-9%'; });
+let pend = false;
+function aoRolar(){
+  pend = false;
+  const h = document.documentElement.scrollHeight - innerHeight;
+  barra.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
+  head.classList.toggle('rolou', scrollY > 40);
+  if(semMovimento) return;
+  parallax.forEach(img => { const r = img.parentNode.getBoundingClientRect();
+    if(r.bottom < 0 || r.top > innerHeight) return;
+    const prog = (r.top + r.height / 2 - innerHeight / 2) / innerHeight; img.style.transform = 'translateY(' + (prog * -8) + '%)'; });
+}
+addEventListener('scroll', () => { if(!pend){ pend = true; requestAnimationFrame(aoRolar); } }, { passive: true });
+aoRolar();
+</script>
+</body>
+</html>
