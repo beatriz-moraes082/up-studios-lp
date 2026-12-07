@@ -88,6 +88,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);back
 .nav ul a{text-decoration:none;font-size:14px;font-weight:400;color:var(--texto)}
 .nav ul a:not(.btn):hover{color:var(--tinta);text-decoration:underline;text-decoration-color:var(--amarelo);text-decoration-thickness:2px;text-underline-offset:6px}
 .nav ul a.btn{padding:11px 20px;font-size:14px;color:#fff}
+.nav-cta{padding:11px 20px;font-size:14px;color:#fff}
 .menu-btn{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;position:relative}
 .menu-btn span,.menu-btn span::before,.menu-btn span::after{position:absolute;left:11px;width:22px;height:1.5px;background:var(--tinta);content:""}
 .menu-btn span{top:21px}.menu-btn span::before{top:-7px;left:0}.menu-btn span::after{top:7px;left:0}
@@ -322,6 +323,8 @@ dialog.zoom[open]{animation:zoom-in .35s cubic-bezier(.2,.7,.2,1)}
 .item[data-cat="trabalho"] small::before{background:var(--amarelo)}
 .item[data-cat="servicos"] small::before{background:var(--tinta)}
 .item[hidden]{display:none}
+.chips-lazer{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips-lazer span{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:400;color:var(--tinta)}
 .marquee{overflow:hidden;white-space:nowrap;padding:26px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);background:#fff}
 .marquee .trilha{display:inline-block;animation:rolar 45s linear infinite;font-size:clamp(22px,3vw,38px);font-weight:500;letter-spacing:-.02em;color:var(--tinta)}
 .marquee .trilha span{margin:0 .55em}
@@ -395,6 +398,9 @@ dialog.zoom[open]{animation:zoom-in .35s cubic-bezier(.2,.7,.2,1)}
 
 /* ===== 17. FORMULÁRIO ===== */
 .form-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,88px);align-items:start}
+.garantias{list-style:none;margin-top:26px;display:grid;gap:12px}
+.garantias li{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--tinta)}
+.garantias li::before{content:"";flex:0 0 20px;height:20px;border-radius:50%;margin-top:2px;background:var(--amarelo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.2l2.6 2.6L14 7.4' fill='none' stroke='%23111' stroke-width='1.6'/%3E%3C/svg%3E") center/20px no-repeat}
 .form-lado .contato-rapido{margin-top:30px;padding-top:24px;border-top:1px solid var(--linha);font-size:14px;color:var(--suave)}
 .form-lado .contato-rapido a{display:inline-flex;margin-top:12px}
 form.lead-form{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:clamp(24px,3.5vw,40px);display:grid;gap:18px;box-shadow:0 24px 60px rgba(0,0,0,.05)}
@@ -429,6 +435,8 @@ footer{background:var(--escuro);color:rgba(255,255,255,.72);padding:72px 0 100px
 .rod-grid ul{list-style:none;display:grid;gap:8px}
 .rod-grid a{text-decoration:none}
 .rod-grid a:hover{color:#fff}
+.rod-contato{font-size:13px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.1)}
+.rod-contato a{text-decoration:none}
 .creditos{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:36px 0;border-bottom:1px solid rgba(255,255,255,.1)}
 .creditos div{display:flex;flex-direction:column;gap:14px;font-size:12px}
 .creditos img{height:38px;width:auto;object-fit:contain;object-position:left;opacity:.9}
@@ -487,21 +495,11 @@ header.nav.rolou .logo img{height:38px}
 <body>
 <div class="barra-progresso" id="progresso" aria-hidden="true"></div>
 
-<!-- ===== 1. HEADER ===== -->
-<div class="topo-apresenta"><b>Markup Incorporações</b> apresenta</div>
+<!-- ===== 1. HEADER (LP de conversão: sem menu, só o CTA) ===== -->
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="#topo" aria-label="UP! Studios Smart Living, início"><img src="img/logo-up.png" alt="UP! Studios Smart Living" width="100" height="93"></a>
-    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
-    <ul id="menu">
-      <li><a href="#rentabilidade">Rentabilidade</a></li>
-      <li><a href="#gestao">Gestão MME</a></li>
-      <li><a href="#localizacao">Localização</a></li>
-      <li><a href="#unidades">Unidades</a></li>
-      <li><a href="#lazer">Lazer</a></li>
-      <li><a href="#pagamento">Pagamento</a></li>
-      <li><a class="btn" href="#contato">Fale com a gente</a></li>
-    </ul>
+    <a class="btn nav-cta" href="#contato">Receber a tabela</a>
   </div>
 </header>
 
@@ -519,8 +517,7 @@ header.nav.rolou .logo img{height:38px}
       </ul>
       <p class="apoio">Desejado por quem aluga, valorizado por quem investe.</p>
       <div class="hero-acoes">
-        <a class="btn" href="#rentabilidade">Simule sua rentabilidade <span class="seta">→</span></a>
-        <a class="link" href="#unidades">Ver unidades</a>
+        <a class="btn" href="#contato">Quero receber a tabela <span class="seta">→</span></a>
       </div>
     </div>
     <div class="hero-foto">
@@ -559,25 +556,9 @@ header.nav.rolou .logo img{height:38px}
         <div class="fluxo-barra"><span class="f-obra" style="flex:48"></span><span class="f-chaves" style="flex:52"></span></div>
         <div class="fluxo-legenda"><span><b>48%</b> durante a obra</span><span><b>52%</b> nas chaves, financiáveis</span></div>
       </div>
-      <p class="pos-chaves">Depois da entrega, o aluguel ajuda a pagar a parcela do financiamento.</p>
+      <p class="pos-chaves">Depois da entrega, o aluguel ajuda a pagar a parcela do financiamento. Condição dos studios; as demais tipologias têm fluxo próprio.</p>
       <p class="frase-final">Você investe. A MME cuida do resto.</p>
-      <a class="btn" href="#contato">Quero ver a conta no meu caso <span class="seta">→</span></a>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="exemplo" style="margin-top:clamp(40px,5vw,64px)">
-      <h3>Exemplo: studio 1110 · 22,57 m²</h3>
-      <table>
-        <thead><tr><th>Etapa</th><th>Condição</th><th>Valor</th></tr></thead>
-        <tbody>
-          <tr><td>Sinal</td><td>12%, na assinatura</td><td>R$ 58.000,50</td></tr>
-          <tr><td>Mensais</td><td>22%, em 36 parcelas</td><td>36 × R$ 2.953,73</td></tr>
-          <tr><td>Semestrais</td><td>14%, em 6 parcelas</td><td>6 × R$ 11.277,88</td></tr>
-          <tr><td>Chaves</td><td>52%, financiável</td><td>R$ 251.335,52</td></tr>
-        </tbody>
-        <tfoot><tr><td colspan="2">Valor da unidade</td><td>R$ 483.337,53</td></tr></tfoot>
-      </table>
-      <p>Tabela de vendas consultada em 28/11/2026. Valores sujeitos à disponibilidade e alteração sem aviso prévio. O quarto e sala e as coberturas têm fluxo próprio.</p>
+      <a class="btn" href="#contato">Quero a simulação no meu caso <span class="seta">→</span></a>
     </div>
   </div>
 </section>
@@ -596,38 +577,14 @@ header.nav.rolou .logo img{height:38px}
     </div>
   </div>
   <div class="trilho" id="trilho" tabindex="0" aria-label="Galeria de imagens do projeto">
-    <figure><img src="img/fachada-2.webp" alt="Fachada do UP! Studios com brises" loading="lazy"><figcaption><span class="pill">Fachada com brises</span></figcaption></figure>
     <figure><img src="img/recepcao.webp" alt="Recepção colorida com arte pop" loading="lazy"><figcaption><span class="pill">Recepção</span></figcaption></figure>
-    <figure><img src="img/minimarket.webp" alt="Minimarket do térreo" loading="lazy"><figcaption><span class="pill">Minimarket</span></figcaption></figure>
-    <figure><img src="img/lavanderia.webp" alt="Lavanderia compartilhada" loading="lazy"><figcaption><span class="pill">Lavanderia</span></figcaption></figure>
-    <figure><img src="img/coworking.webp" alt="Coworking" loading="lazy"><figcaption><span class="pill">Coworking</span></figcaption></figure>
     <figure><img src="img/piscina-aquecida.webp" alt="Piscina coberta aquecida com prainha" loading="lazy"><figcaption><span class="pill">Piscina aquecida</span></figcaption></figure>
     <figure><img src="img/spa.webp" alt="Spa com banheiras e vista da cidade" loading="lazy"><figcaption><span class="pill">Spa</span></figcaption></figure>
     <figure><img src="img/sport-bar.webp" alt="Home Sport Bar" loading="lazy"><figcaption><span class="pill">Home Sport Bar</span></figcaption></figure>
     <figure><img src="img/game-room.webp" alt="Game Room com telão e pufes" loading="lazy"><figcaption><span class="pill">Game Room</span></figcaption></figure>
     <figure><img src="img/rooftop.webp" alt="Piscina rooftop com borda infinita e vista para o mar" loading="lazy"><figcaption><span class="pill">Piscina rooftop</span></figcaption></figure>
     <figure><img src="img/studio.webp" alt="Studio decorado com vista para o mar" loading="lazy"><figcaption><span class="pill">Studio</span></figcaption></figure>
-    <figure><img src="img/studio-2.webp" alt="Studio com cama, mesa e quadros pop art" loading="lazy"><figcaption><span class="pill">Studio</span></figcaption></figure>
     <figure><img src="img/quarto-sala.webp" alt="Sala do apartamento quarto e sala" loading="lazy"><figcaption><span class="pill">Quarto e sala</span></figcaption></figure>
-    <figure><img src="img/corredor.webp" alt="Corredor dos andares" loading="lazy"><figcaption><span class="pill">Corredor</span></figcaption></figure>
-  </div>
-</section>
-
-<!-- ===== 5. VÍDEO ===== -->
-<section class="pad bg2">
-  <div class="wrap">
-    <div class="video-head">
-      <div>
-        <span class="eyebrow">Vídeo</span>
-        <h2 style="margin-bottom:6px">Conheça o UP! Studios</h2>
-        <p class="lead">Um tour pelo projeto em <span class="tbd">[X] minutos</span></p>
-      </div>
-    </div>
-    <!-- NOTA DEV: preencher CONFIG.videoYoutubeId no script do fim da página -->
-    <div class="video-box" id="videoBox" role="button" tabindex="0" aria-label="Assistir ao vídeo do UP! Studios">
-      <img src="img/rooftop.webp" alt="" loading="lazy">
-      <div class="play"><span class="circ"></span><b>Assistir</b></div>
-    </div>
   </div>
 </section>
 
@@ -638,32 +595,13 @@ header.nav.rolou .logo img{height:38px}
     <div >
       <img class="mme-logo" src="img/logo-mme-preto.png" alt="MME Hospitalidade" loading="lazy">
       <h2>Gerencie sua unidade com quem entende de cuidar, servir e rentabilizar.</h2>
-      <p class="lead">A MME Hospitalidade é uma das maiores gestoras de apartamentos de temporada de Alagoas, com mais de 40 anos de experiência em hotelaria. Ela cuida da operação inteira, e você recebe o resultado no fim do mês, more você em Maceió, em São Paulo ou fora do país.</p>
+      <p class="lead">A MME Hospitalidade é uma das maiores gestoras de apartamentos de temporada de Alagoas, com mais de 40 anos de experiência em hotelaria. Ela cuida de anúncio, hóspede, limpeza e manutenção, e você recebe o resultado no fim do mês.</p>
       <div class="numeros">
         <div><b>+40 anos</b><span>em hotelaria, serviços e gestão de unidades</span></div>
         <div><b>200</b><span>canais de venda no digital</span></div>
         <div><b>300 mil</b><span>diárias vendidas só em 2024</span></div>
       </div>
-      <h3 style="margin-bottom:16px">O que a MME faz por você</h3>
-      <ol class="servicos">
-        <li><b>Adequação da unidade</b></li>
-        <li><b>Comercialização e marketing</b></li>
-        <li><b>Atendimento ao hóspede</b></li>
-        <li><b>Manutenção e operação</b></li>
-        <li><b>Repasse e transparência</b></li>
-      </ol>
       <div style="margin-top:30px"><a class="btn" href="#contato">Quero investir sem ter trabalho <span class="seta">→</span></a></div>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="meu-up">
-      <img src="img/meu-up.webp" alt="Arte do programa MEU UP!" loading="lazy">
-      <div class="txt">
-        <span class="eyebrow vermelho">Parcerias exclusivas</span>
-        <h3>Programa MEU UP!</h3>
-        <p>Condições especiais e desconto exclusivo com a Finger Móveis Planejados para mobiliar sua unidade, com assistência completa e garantia de qualidade.</p>
-        <small>Negociação direta com fornecedores sob responsabilidade do cliente.</small>
-      </div>
     </div>
   </div>
 </section>
@@ -687,14 +625,6 @@ header.nav.rolou .logo img{height:38px}
         <img src="img/mapa.webp" alt="Mapa aéreo da Jatiúca com o UP! Studios, a orla, o corredor Vera Arruda e estabelecimentos próximos" loading="lazy">
         <span class="pill azul">Por perto</span>
       </div>
-      <ul class="perto">
-        <li><b>Praia</b><span>Orla da Jatiúca</span></li>
-        <!-- Nomes tirados do mapa do folder (pág. 5). Confirmar se a Markup quer citar marcas. -->
-        <li><b>Gastronomia</b><span>Massarela, Maria Antonieta, Armazém Guimarães, Quitandaria e Maikai</span></li>
-        <li><b>Conveniência</b><span>Supermercado G Barbosa e <span class="tbd">farmácia [confirmar nome]</span></span></li>
-        <li><b>Convivência</b><span>Corredor Vera Arruda</span></li>
-      </ul>
-      <p style="margin-top:20px"><a class="link" href="https://www.google.com/maps/search/?api=1&query=Rua+Desportista+Cl%C3%A1udio+da+Rocha+Lima%2C+Jati%C3%BAca%2C+Macei%C3%B3+AL" target="_blank" rel="noopener">Ver no mapa</a></p>
     </div>
   </div>
 </section>
@@ -721,7 +651,6 @@ header.nav.rolou .logo img{height:38px}
       <div class="planta-box">
         <div class="planta-topo"><span class="pill">Planta do studio de 23 m²</span></div>
         <div class="planta-img" data-zoom><img src="img/plantas/studio-23.webp" alt="Planta do studio de 23 m²: estar/quarto, cozinha e banheiro" loading="lazy"><span class="lupa">⤢</span></div>
-        <div class="planta-rodape"><span>Pavimento tipo · finais 08, 10 e 11</span><button type="button" data-pav="img/plantas/pav-tipo.webp" data-pav-nome="Pavimento tipo">Ver pavimento completo</button></div>
       </div>
       <div class="info">
         <span class="tipo">Studio</span>
@@ -733,12 +662,6 @@ header.nav.rolou .logo img{height:38px}
         </ul>
         <div class="disp">
           <div class="disp-topo"><b><i></i>4 studios disponíveis</b><span>a partir de <strong>R$ 483.337</strong></span></div>
-          <div class="unid">
-            <div><b>Unid. 1110</b><span>22,57 m² · R$ 483.337</span></div>
-            <div><b>Unid. 1111</b><span>23,00 m² · R$ 492.546</span></div>
-            <div><b>Unid. 1208</b><span>23,00 m² · R$ 504.859</span></div>
-            <div><b>Unid. 1211</b><span>23,00 m² · R$ 504.859</span></div>
-          </div>
         </div>
         <a class="btn" href="#contato" data-interesse="Studio">Quero esta planta <span class="seta">→</span></a>
       </div>
@@ -749,7 +672,6 @@ header.nav.rolou .logo img{height:38px}
       <div class="planta-box">
         <div class="planta-topo"><span class="pill">Planta do quarto e sala</span></div>
         <div class="planta-img" data-zoom><img src="img/plantas/quarto-sala-44.webp" alt="Planta do quarto e sala de 44 m²" loading="lazy"><span class="lupa">⤢</span></div>
-        <div class="planta-rodape"><span>Pavimento tipo · final 01</span><button type="button" data-pav="img/plantas/pav-tipo.webp" data-pav-nome="Pavimento tipo">Ver pavimento completo</button></div>
       </div>
       <div class="info">
         <span class="tipo">Quarto e sala</span>
@@ -762,12 +684,6 @@ header.nav.rolou .logo img{height:38px}
         <div class="tags"><span>Vaga fixa</span></div>
         <div class="disp">
           <div class="disp-topo"><b><i></i>4 unidades disponíveis</b><span>a partir de <strong>R$ 749.000</strong></span></div>
-          <div class="unid">
-            <div><b>Unid. 501</b><span>44,93 m² · R$ 749.000</span></div>
-            <div><b>Unid. 601</b><span>44,93 m² · R$ 763.980</span></div>
-            <div><b>Unid. 701</b><span>44,93 m² · R$ 779.259</span></div>
-            <div><b>Unid. 1001</b><span>44,93 m² · R$ 826.956</span></div>
-          </div>
         </div>
         <a class="btn" href="#contato" data-interesse="Quarto e sala">Quero esta planta <span class="seta">→</span></a>
       </div>
@@ -779,7 +695,6 @@ header.nav.rolou .logo img{height:38px}
         <div class="planta-topo"><span class="pill">Cobertura duplex com jacuzzi</span>
           <div class="pisos" role="group" aria-label="Piso"><button type="button" aria-pressed="true" data-src="img/plantas/cob-jacuzzi-inferior.webp">Piso inferior</button><button type="button" aria-pressed="false" data-src="img/plantas/cob-jacuzzi-superior.webp">Piso superior</button></div></div>
         <div class="planta-img" data-zoom><img src="img/plantas/cob-jacuzzi-inferior.webp" alt="Planta da cobertura duplex com jacuzzi" loading="lazy"><span class="lupa">⤢</span></div>
-        <div class="planta-rodape"><span>Exemplo: final 03 · finais 02 a 06</span><button type="button" data-pav="img/plantas/pav-cobertura-inferior.webp" data-pav-nome="Pavimento cobertura">Ver pavimento completo</button></div>
       </div>
       <div class="info">
         <span class="tipo">Cobertura duplex quarto/sala com jacuzzi</span>
@@ -792,7 +707,7 @@ header.nav.rolou .logo img{height:38px}
           <li>Sala de estar<b>14 m²</b></li><li>Suíte<b>11 a 16 m²</b></li>
         </ul>
         <div class="tags"><span>Varanda gourmet</span><span>Jacuzzi</span><span>Vaga fixa</span></div>
-        <div class="disp"><p>Consulte a disponibilidade e os valores das coberturas com um especialista.</p></div>
+        <div class="disp"><p>Receba a disponibilidade e os valores das coberturas com um especialista.</p></div>
         <a class="btn" href="#contato" data-interesse="Cobertura com jacuzzi">Quero esta planta <span class="seta">→</span></a>
       </div>
     </div>
@@ -803,7 +718,6 @@ header.nav.rolou .logo img{height:38px}
         <div class="planta-topo"><span class="pill">Cobertura duplex de 57 m²</span>
           <div class="pisos" role="group" aria-label="Piso"><button type="button" aria-pressed="true" data-src="img/plantas/cob-57-inferior.webp">Piso inferior</button><button type="button" aria-pressed="false" data-src="img/plantas/cob-57-superior.webp">Piso superior</button></div></div>
         <div class="planta-img" data-zoom><img src="img/plantas/cob-57-inferior.webp" alt="Planta da cobertura duplex de 57 m²" loading="lazy"><span class="lupa">⤢</span></div>
-        <div class="planta-rodape"><span>Exemplo: final 07 · finais 07 e 08</span><button type="button" data-pav="img/plantas/pav-cobertura-inferior.webp" data-pav-nome="Pavimento cobertura">Ver pavimento completo</button></div>
       </div>
       <div class="info">
         <span class="tipo">Cobertura duplex quarto/sala</span>
@@ -818,7 +732,7 @@ header.nav.rolou .logo img{height:38px}
           <li>Banheiro<b>4 m²</b></li>
         </ul>
         <div class="tags"><span>Varanda gourmet</span><span>Closet</span><span>Vaga fixa</span></div>
-        <div class="disp"><p>Consulte a disponibilidade e os valores das coberturas com um especialista.</p></div>
+        <div class="disp"><p>Receba a disponibilidade e os valores das coberturas com um especialista.</p></div>
         <a class="btn" href="#contato" data-interesse="Cobertura duplex 57 m²">Quero esta planta <span class="seta">→</span></a>
       </div>
     </div>
@@ -829,7 +743,6 @@ header.nav.rolou .logo img{height:38px}
         <div class="planta-topo"><span class="pill">Cobertura duplex 2 quartos</span>
           <div class="pisos" role="group" aria-label="Piso"><button type="button" aria-pressed="true" data-src="img/plantas/cob-2q-inferior.webp">Piso inferior</button><button type="button" aria-pressed="false" data-src="img/plantas/cob-2q-superior.webp">Piso superior</button></div></div>
         <div class="planta-img" data-zoom><img src="img/plantas/cob-2q-inferior.webp" alt="Planta da cobertura duplex de 2 quartos" loading="lazy"><span class="lupa">⤢</span></div>
-        <div class="planta-rodape"><span>Final 01</span><button type="button" data-pav="img/plantas/pav-cobertura-inferior.webp" data-pav-nome="Pavimento cobertura">Ver pavimento completo</button></div>
       </div>
       <div class="info">
         <span class="tipo">Cobertura duplex 2 quartos</span>
@@ -844,25 +757,12 @@ header.nav.rolou .logo img{height:38px}
           <li>Banheiros<b>2 e 3 m²</b></li>
         </ul>
         <div class="tags"><span>Varanda gourmet</span><span>Vaga fixa</span></div>
-        <div class="disp"><p>Consulte a disponibilidade e os valores das coberturas com um especialista.</p></div>
+        <div class="disp"><p>Receba a disponibilidade e os valores das coberturas com um especialista.</p></div>
         <a class="btn" href="#contato" data-interesse="Cobertura 2 quartos">Quero esta planta <span class="seta">→</span></a>
       </div>
     </div>
-
-    <div class="ficha">
-      <h3>Ficha técnica</h3>
-      <dl>
-        <dt>Endereço</dt><dd>Rua Desportista Cláudio da Rocha Lima, Jatiúca, Maceió/AL · CEP 57035-620</dd>
-        <dt>Estrutura</dt><dd>2 subsolos e pavimento de garagem, com vestiários, gerador full, pranchário e bicicletário</dd>
-        <dt>Previsão de entrega</dt><dd>Dezembro de 2029</dd>
-        <dt>Realização e incorporação</dt><dd>Markup</dd>
-        <dt>Gestão</dt><dd>MME Hospitalidade</dd>
-        <dt>Projeto arquitetônico</dt><dd>Tácio Rodrigues Arquitetos Associados</dd>
-        <dt>Construção</dt><dd>Plano A Construtora</dd>
-      </dl>
-    </div>
-    <p class="nota">Plantas ilustrativas, com medidas aproximadas. Valores sujeitos à disponibilidade e alteração sem aviso prévio. Tabela consultada em 28/11/2026.</p>
-    <a class="btn" href="#contato">Ver unidades disponíveis <span class="seta">→</span></a>
+    <p class="nota">Plantas ilustrativas, com medidas aproximadas. Valores e disponibilidade da tabela de 28/11/2026, sujeitos a alteração.</p>
+    <a class="btn" href="#contato">Quero receber a tabela completa <span class="seta">→</span></a>
   </div>
 </section>
 
@@ -873,111 +773,13 @@ header.nav.rolou .logo img{height:38px}
   </div>
 </dialog>
 
-<!-- ===== 11. ROOFTOP ===== -->
-<section style="padding:clamp(80px,10vw,136px) 0">
-  <div class="wrap">
-    <div class="rooftop-card">
-      <img src="img/rooftop-mar.webp" alt="Piscina de borda infinita no rooftop com vista para o mar de Maceió" loading="lazy">
-      <div class="txt">
-        <span class="eyebrow">Piscina rooftop</span>
-        <h2>Piscina com vista infinita para o mar de Maceió.</h2>
-        <p>No topo do prédio, piscina com borda infinita, prainha e deck. É a foto que vende a diária.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 12. LAZER ===== -->
+<!-- ===== 12. LAZER (resumido) ===== -->
 <section class="pad bg2" id="lazer">
   <div class="wrap">
     <span class="eyebrow azul">Lazer e serviços</span>
     <h2>O prédio funciona como um hotel.</h2>
-    <p class="lead">Espaços compartilhados criativos, com um toque de design, do térreo à cobertura.</p>
-    <div class="filtros" role="group" aria-label="Filtrar espaços">
-      <button type="button" data-f="todos" aria-pressed="true">Todos</button>
-      <button type="button" data-f="lazer" aria-pressed="false">Lazer</button>
-      <button type="button" data-f="bem-estar" aria-pressed="false">Bem-estar</button>
-      <button type="button" data-f="trabalho" aria-pressed="false">Trabalho</button>
-      <button type="button" data-f="servicos" aria-pressed="false">Serviços</button>
-    </div>
-    <div class="itens" id="itens">
-      <div class="item" data-cat="lazer"><small>Lazer</small>Piscina rooftop com vista infinita</div>
-      <div class="item" data-cat="lazer"><small>Lazer</small>Piscina coberta aquecida com prainha e deck molhado</div>
-      <div class="item" data-cat="lazer"><small>Lazer</small>Home Sport Bar</div>
-      <div class="item" data-cat="lazer"><small>Lazer</small>Game Room</div>
-      <div class="item" data-cat="lazer"><small>Lazer</small>Brinquedoteca</div>
-      <div class="item" data-cat="lazer"><small>Lazer</small>2 espaços gourmet com adega</div>
-      <div class="item" data-cat="lazer"><small>Lazer</small>Lounge</div>
-      <div class="item" data-cat="bem-estar"><small>Bem-estar</small>Spa com sala de massagem e sauna</div>
-      <div class="item" data-cat="bem-estar"><small>Bem-estar</small>Academia com vista mar</div>
-      <div class="item" data-cat="trabalho"><small>Trabalho</small>Coworking</div>
-      <div class="item" data-cat="trabalho"><small>Trabalho</small>Sala de reunião</div>
-      <div class="item" data-cat="servicos"><small>Serviços</small>Recepção com videomonitoramento</div>
-      <div class="item" data-cat="servicos"><small>Serviços</small>Porte-cochère</div>
-      <div class="item" data-cat="servicos"><small>Serviços</small>Minimarket</div>
-      <div class="item" data-cat="servicos"><small>Serviços</small>Lavanderia</div>
-      <div class="item" data-cat="servicos"><small>Serviços</small>Maleiro</div>
-      <div class="item" data-cat="servicos"><small>Serviços</small>Espaço delivery</div>
-      <div class="item" data-cat="servicos"><small>Serviços</small>Depósito para equipamentos de praia</div>
-      <div class="item" data-cat="servicos"><small>Serviços</small>Pranchário</div>
-      <div class="item" data-cat="servicos"><small>Serviços</small>Bicicletário</div>
-    </div>
-    <div style="margin-top:34px"><a class="btn" href="#contato">Quero conhecer o projeto <span class="seta">→</span></a></div>
-  </div>
-</section>
-<div class="marquee" aria-hidden="true">
-  <div class="trilha">
-    <span>Rooftop</span><i></i><span>Spa</span><i></i><span>Sport Bar</span><i></i><span>Game Room</span><i></i><span>Coworking</span><i></i><span>Piscina aquecida</span><i></i><span>Minimarket</span><i></i><span>Lavanderia</span><i></i>
-    <span>Rooftop</span><i></i><span>Spa</span><i></i><span>Sport Bar</span><i></i><span>Game Room</span><i></i><span>Coworking</span><i></i><span>Piscina aquecida</span><i></i><span>Minimarket</span><i></i><span>Lavanderia</span><i></i>
-  </div>
-</div>
-
-<!-- ===== 13. SMART LIVING ===== -->
-<section class="smart pad">
-  <div class="wrap">
-    <span class="eyebrow">Smart Living</span>
-    <h2>Tecnologia que facilita a vida de quem hospeda e de quem se hospeda.</h2>
-    <p class="lead">O check-in não precisa de chave, os serviços são pedidos pelo celular e a operação é acompanhada em tempo real.</p>
-    <div class="smart-grid">
-      <div ><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="6" width="24" height="36" rx="4"/><circle cx="24" cy="19" r="5"/><path d="M24 24v6"/></svg><b>Fechadura eletrônica na porta das unidades</b></div>
-      <div ><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M21 38h6M19 14h10M19 20h10M19 26h6"/></svg><b>Concierge digital com serviços pay per use</b></div>
-      <div ><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40h36M11 34V24M19 34V16M27 34V20M35 34V10"/></svg><b>Sistema digital de gestão das unidades (MME)</b></div>
-    </div>
-    <p class="tambem"><b>Também tem:</b> portaria com segurança 24h, gerador full, posto de recarga para carro elétrico, iluminação LED e torneiras com aeradores nas áreas comuns.</p>
-  </div>
-</section>
-
-<!-- ===== 15. INCORPORADORA ===== -->
-<section class="pad bg2">
-  <div class="wrap inc-grid grid-min">
-    <div >
-      <img class="logo-mk" src="img/logo-markup-preto.png" alt="Markup Incorporações" loading="lazy">
-      <h2>Markup Incorporações</h2>
-      <p>A Markup é uma incorporadora de Maceió que faz produtos com propósito claro, do residencial pé na areia ao empresarial a preço de custo. O UP! Studios é a aposta da empresa em investimento com design e gestão profissional.</p>
-      <ul class="portfolio">
-        <li><div><b>Salsa Home Resort</b><span>Guaxuma</span></div><span class="st tbd">[status]</span></li>
-        <li><div><b>Horizon Trade Center</b><span>Praia da Avenida</span></div><span class="st">Em comercialização</span></li>
-        <li class="up"><div><b>UP! Studios</b><span>Jatiúca</span></div><span class="st">Em obras</span></li>
-      </ul>
-    </div>
-    <div class="inc-foto"><img src="img/fachada-2.webp" alt="Fachada do UP! Studios" loading="lazy"></div>
-  </div>
-</section>
-
-<!-- ===== 16. FAQ ===== -->
-<section class="pad faq" id="faq">
-  <div class="wrap faq-grid grid-min">
-    <div>
-      <span class="eyebrow">Dúvidas</span>
-      <h2>Perguntas frequentes</h2>
-      <p class="lead" style="margin-bottom:24px">Não achou o que procurava? Fale direto com um especialista do UP!.</p>
-      <a class="btn claro js-zap" href="#" target="_blank" rel="noopener">Chamar no WhatsApp <span class="seta">→</span></a>
-    </div>
-    <div>
-      <details><summary>Posso usar a unidade?</summary><p><span class="tbd">[confirmar regra de uso próprio com a MME]</span></p></details>
-      <details><summary>A unidade é entregue mobiliada?</summary><p>As áreas comuns são entregues decoradas e equipadas. Para a unidade, a MME oferece consultoria de montagem, e o programa MEU UP! dá desconto na Finger Móveis Planejados. <span class="tbd">[confirmar o que vem na unidade]</span></p></details>
-      <details><summary>As unidades têm vaga?</summary><p>O quarto e sala e as coberturas têm vaga fixa. <span class="tbd">[confirmar vagas dos studios]</span></p></details>
-      <details><summary>Moro fora de Alagoas. Consigo comprar?</summary><p>Sim. A documentação está regularizada, com memorial de incorporação registrado, e a negociação pode ser feita a distância.</p></details>
+    <div class="chips-lazer">
+      <span>Piscina rooftop com vista infinita</span><span>Piscina aquecida</span><span>Spa e sauna</span><span>Academia com vista mar</span><span>Home Sport Bar</span><span>Game Room</span><span>Coworking</span><span>Minimarket</span><span>Lavanderia</span><span>Recepção com videomonitoramento</span><span>Fechadura eletrônica</span><span>Portaria 24h</span>
     </div>
   </div>
 </section>
@@ -989,6 +791,11 @@ header.nav.rolou .logo img{height:38px}
       <span class="eyebrow">Fale com a gente</span>
       <h2>Fale com um especialista do UP!</h2>
       <p class="lead">Preencha os campos e receba a tabela e a simulação para o seu caso.</p>
+      <ul class="garantias">
+        <li>Tabela completa e simulação para o seu caso</li>
+        <li>Atendimento pelo WhatsApp</li>
+        <li>Negociação a distância, para quem mora fora de Alagoas</li>
+      </ul>
       <div class="contato-rapido">Prefere conversar agora?<br><a class="link js-zap" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
     </div>
     <div>
@@ -1037,28 +844,7 @@ header.nav.rolou .logo img{height:38px}
 
 <!-- ===== 18. RODAPÉ ===== -->
 <footer>
-  <div class="wrap">
-    <div class="rod-grid">
-      <div>
-        <img class="up" src="img/logo-up-branco.png" alt="UP! Studios Smart Living" loading="lazy">
-        <p>Markup Incorporações<br>Av. Doutor Antônio Gouveia, 61, sala 307, Edf. Ocean Tower<br>Maceió/AL · CEP 57030-170</p>
-      </div>
-      <div>
-        <h4>Contato</h4>
-        <ul>
-          <li><a class="js-zap" href="#" target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href="tel:+5582982294001">Telefone (82) 98229-4001</a></li>
-          <li><a href="mailto:markupinc@markupinc.com">markupinc@markupinc.com</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Redes</h4>
-        <ul>
-          <li><a href="#" class="tbd">Instagram [link]</a></li>
-          <li><a href="#" class="tbd">Site [link]</a></li>
-        </ul>
-      </div>
-    </div>
+  <div class="wrap"><p class="rod-contato">Markup Incorporações · Av. Doutor Antônio Gouveia, 61, sala 307, Maceió/AL · <a href="tel:+5582982294001">(82) 98229-4001</a></p>
     <div class="creditos">
       <div>Realização e incorporação<img src="img/logo-markup-branco.png" alt="Markup Incorporações" loading="lazy"></div>
       <div>Gestão de hospitalidade<img src="img/logo-mme-branco.png" alt="MME Hospitalidade" loading="lazy"></div>
@@ -1090,8 +876,8 @@ document.querySelectorAll(".js-zap").forEach(a => a.href = zapUrl);
 
 /* menu mobile */
 const menuBtn = document.querySelector(".menu-btn"), menu = document.getElementById("menu");
-menuBtn.addEventListener("click", () => { const aberto = menu.classList.toggle("aberto"); menuBtn.setAttribute("aria-expanded", aberto); });
-menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { menu.classList.remove("aberto"); menuBtn.setAttribute("aria-expanded", false); }));
+if(menuBtn) menuBtn.addEventListener("click", () => { const aberto = menu.classList.toggle("aberto"); menuBtn.setAttribute("aria-expanded", aberto); });
+if(menu) menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { menu.classList.remove("aberto"); menuBtn.setAttribute("aria-expanded", false); }));
 
 /* galeria */
 const trilho = document.getElementById("trilho");
@@ -1106,8 +892,8 @@ function abrirVideo(){
   if(!CONFIG.videoYoutubeId){ vbox.querySelector(".play b").textContent = "Vídeo em breve"; return; }
   vbox.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + CONFIG.videoYoutubeId + '?autoplay=1&rel=0" title="Tour pelo UP! Studios" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
 }
-vbox.addEventListener("click", abrirVideo);
-vbox.addEventListener("keydown", e => { if(e.key === "Enter" || e.key === " "){ e.preventDefault(); abrirVideo(); } });
+if(vbox) vbox.addEventListener("click", abrirVideo);
+if(vbox) vbox.addEventListener("keydown", e => { if(e.key === "Enter" || e.key === " "){ e.preventDefault(); abrirVideo(); } });
 
 /* filtros do lazer */
 const filtros = document.querySelectorAll(".filtros button"), itens = document.querySelectorAll("#itens .item");
