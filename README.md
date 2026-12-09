@@ -22,12 +22,14 @@ O formulário envia também UTMs, `fbclid`, `gclid`, a página e a tipologia esc
 
 - Imagens, plantas e logos: folder "Folder - 50x28cm - Up!.pdf" (46 págs).
 - Preços, unidades disponíveis, endereço e entrega: tabe.la/markup, consultado em 09/12/2026. A lista de unidades na seção de plantas precisa ser atualizada quando a tabela mudar.
-- Rentabilidade (R$ 5.500/mês, 55% de ocupação): estudo da MME, informado pela Trilha.
+- Rentabilidade: "UP! Studios Smart Living · Projeção de resultado" (Temporada MME, nov/2026), studio: R$ 4.807/mês, 62% de ocupação, diária R$ 369, R$ 57.678/ano. Os 12,5% a.a. do estudo ficam fora: são sobre R$ 460 mil, e o studio mais barato da tabela é R$ 483.337,53 (11,93%).
+- Números da MME (337 mil diárias em 2025, 200+ canais, 1.210 unidades, 30+ anos): mesmo estudo.
+- Foto do rooftop: última página do estudo.
 
 ## Fora da página até confirmar com a Markup
 
 - Coberturas: plantas na página desde 09/12 (pedido da Markup), com as áreas do folder; preço e disponibilidade fora porque as áreas da tabela (47–49 m² e 32–33 m²) não batem com as do folder.
-- Fotos que faltam: rooftop atualizado e varanda da cobertura com hidro. Estudo de rentabilidade novo da MME.
+- Foto que falta: varanda da cobertura com hidro.
 - Vídeo do tour, regra de uso próprio, o que vem mobiliado, vaga dos studios.
 - Nº do memorial de incorporação, CNPJ, link da Política de Privacidade, Instagram e site.
 - Número de WhatsApp do comercial (hoje o botão usa o telefone da tabela de vendas).

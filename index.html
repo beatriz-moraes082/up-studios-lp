@@ -129,6 +129,10 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);back
 .numero-card .valor{font-family:var(--corpo);font-weight:500;font-size:clamp(44px,6vw,72px);color:var(--tinta);letter-spacing:-.04em;line-height:1}
 .numero-card .valor small{font-size:.32em;font-weight:400;color:var(--suave);letter-spacing:0;margin-left:4px}
 .numero-card p{margin-top:10px;font-size:14px;color:var(--suave)}
+.sim-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}
+.sim-mini div{background:#fff;border:1px solid var(--linha);border-radius:var(--raio-p);padding:14px 16px}
+.sim-mini b{display:block;font-size:22px;font-weight:500;letter-spacing:-.03em;color:var(--tinta);white-space:nowrap}
+.sim-mini span{font-size:12.5px;color:var(--suave)}
 .disclaimer{font-size:12.5px;color:var(--suave);max-width:560px}
 .passos{list-style:none;counter-reset:p;border-top:1px solid var(--linha)}
 .passos li{counter-increment:p;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid var(--linha);font-size:15px;color:var(--suave)}
@@ -488,6 +492,7 @@ header.nav.rolou .logo img{height:38px}
   .barra-progresso{display:none}
 }
 
+@media (max-width:520px){.sim-mini{grid-template-columns:1fr 1fr}.sim-mini div:last-child{grid-column:1/-1}}
 .zap{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.18);transition:transform .2s}
 .zap:hover{transform:scale(1.06)}
 .zap svg{width:30px;height:30px;fill:#fff}
@@ -537,12 +542,18 @@ header.nav.rolou .logo img{height:38px}
     <div>
       <span class="eyebrow">Rentabilidade</span>
       <h2>Quanto rende um studio a 200 metros do mar?</h2>
-      <p class="lead">O estudo de rentabilidade da MME considera uma ocupação de 55%, uma premissa conservadora para a Jatiúca.</p>
+      <!-- Fonte: "UP! Studios Smart Living · Projeção de resultado" (Temporada MME, nov/2026), studio. Rentabilidade de 12,5% a.a. do estudo NÃO entra: é sobre valor de referência R$ 460 mil, e o studio mais barato da tabela é R$ 483.337,53. -->
+      <p class="lead">Projeção da MME com dados do mercado de aluguel por temporada da orla de Maceió.</p>
       <div class="numero-card">
-        <div class="valor">R$ 5.500<small>/mês</small></div>
-        <p>receita estimada por unidade, a partir da entrega das chaves</p>
+        <div class="valor">R$ 4.807<small>/mês</small></div>
+        <p>resultado médio estimado do proprietário por studio, já descontadas a comissão dos canais e a gestão da MME</p>
       </div>
-      <p class="disclaimer">Valores estimados pelo estudo de rentabilidade da MME Hospitalidade. Os resultados variam com ocupação, diária, sazonalidade e custos operacionais. Não há garantia de rentabilidade.</p>
+      <div class="sim-mini">
+        <div><b>62%</b><span>ocupação média no ano</span></div>
+        <div><b>R$ 369</b><span>diária média</span></div>
+        <div><b>R$ 57.678</b><span>resultado no ano</span></div>
+      </div>
+      <p class="disclaimer">Projeção da MME com parâmetros de novembro de 2026, antes de condomínio, IPTU e contas da unidade. Pode sofrer alterações e não é garantia de rentabilidade.</p>
     </div>
     <div id="pagamento">
       <h3 style="margin-bottom:6px">Uma condição pensada para o imóvel ajudar a se pagar.</h3>
@@ -585,7 +596,6 @@ header.nav.rolou .logo img{height:38px}
     <figure><img src="img/game-room.webp" alt="Game Room com telão e pufes" loading="lazy"><figcaption><span class="pill">Game Room</span></figcaption></figure>
     <figure><img src="img/rooftop.webp" alt="Piscina rooftop com borda infinita e vista para o mar" loading="lazy"><figcaption><span class="pill">Piscina rooftop</span></figcaption></figure>
     <figure><img src="img/studio.webp" alt="Studio decorado com vista para o mar" loading="lazy"><figcaption><span class="pill">Studio</span></figcaption></figure>
-    <figure><img src="img/quarto-sala.webp" alt="Sala do apartamento quarto e sala" loading="lazy"><figcaption><span class="pill">Quarto e sala</span></figcaption></figure>
   </div>
 </section>
 
@@ -596,11 +606,11 @@ header.nav.rolou .logo img{height:38px}
     <div >
       <img class="mme-logo" src="img/logo-mme-preto.png" alt="MME Hospitalidade" loading="lazy">
       <h2>Gerencie sua unidade com quem entende de cuidar, servir e rentabilizar.</h2>
-      <p class="lead">A MME Hospitalidade é uma das maiores gestoras de apartamentos de temporada de Alagoas, com mais de 40 anos de experiência em hotelaria. Ela cuida de anúncio, hóspede, limpeza e manutenção, e você recebe o resultado no fim do mês.</p>
+      <p class="lead">A MME é a maior administradora hoteleira de Alagoas, com mais de 30 anos em hotelaria e serviços. Ela cuida de anúncio, hóspede, limpeza e manutenção, e você recebe o resultado no fim do mês.</p>
       <div class="numeros">
-        <div><b>+40 anos</b><span>em hotelaria, serviços e gestão de unidades</span></div>
-        <div><b>200</b><span>canais de venda no digital</span></div>
-        <div><b>300 mil</b><span>diárias vendidas só em 2024</span></div>
+        <div><b>337 mil</b><span>diárias ocupadas em 2025</span></div>
+        <div><b>200+</b><span>canais de venda no Brasil e no exterior</span></div>
+        <div><b>1.210</b><span>unidades sob gestão</span></div>
       </div>
       <div style="margin-top:30px"><a class="btn" href="#contato">Quero investir sem ter trabalho <span class="seta">→</span></a></div>
     </div>
@@ -1009,7 +1019,7 @@ function conta(el){
     if(p < 1) requestAnimationFrame(passo); else el.textContent = txt;
   })(ini);
 }
-document.querySelectorAll('.numero-card .valor, .numeros b, .pag4 b, .blocos4 b').forEach(el => {
+document.querySelectorAll('.numero-card .valor, .numeros b, .pag4 b, .blocos4 b, .sim-mini b').forEach(el => {
   const no = el.firstChild; if(!no || no.nodeType !== 3 || !/\d/.test(no.textContent)) return;
   const span = document.createElement('span'); span.dataset.alvo = no.textContent; span.textContent = no.textContent;
   span.setAttribute('data-conta', ''); no.replaceWith(span);
