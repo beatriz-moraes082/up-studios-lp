@@ -21,12 +21,13 @@ O formulário envia também UTMs, `fbclid`, `gclid`, a página e a tipologia esc
 ## Fontes dos dados
 
 - Imagens, plantas e logos: folder "Folder - 50x28cm - Up!.pdf" (46 págs).
-- Preços, unidades disponíveis, endereço e entrega: tabe.la/markup, consultado em 07/12/2026. A lista de unidades na seção de plantas precisa ser atualizada quando a tabela mudar.
+- Preços, unidades disponíveis, endereço e entrega: tabe.la/markup, consultado em 09/12/2026. A lista de unidades na seção de plantas precisa ser atualizada quando a tabela mudar.
 - Rentabilidade (R$ 5.500/mês, 55% de ocupação): estudo da MME, informado pela Trilha.
 
 ## Fora da página até confirmar com a Markup
 
-- Coberturas: as áreas da tabela (47–49 m² e 32–33 m²) não batem com as do folder (57, 65–83 e 72 m²). As plantas já estão recortadas em `img/plantas/cob-*`.
+- Coberturas: plantas na página desde 09/12 (pedido da Markup), com as áreas do folder; preço e disponibilidade fora porque as áreas da tabela (47–49 m² e 32–33 m²) não batem com as do folder.
+- Fotos que faltam: rooftop atualizado e varanda da cobertura com hidro. Estudo de rentabilidade novo da MME.
 - Vídeo do tour, regra de uso próprio, o que vem mobiliado, vaga dos studios.
 - Nº do memorial de incorporação, CNPJ, link da Política de Privacidade, Instagram e site.
 - Número de WhatsApp do comercial (hoje o botão usa o telefone da tabela de vendas).
@@ -34,4 +35,4 @@ O formulário envia também UTMs, `fbclid`, `gclid`, a página e a tipologia esc
 
 ## Atualizar quando a tabela mudar
 
-Seção de plantas (quantidade de studios disponíveis e "a partir de"), hero, bloco de pagamento e a 3ª pergunta do formulário. Última conferência no tabe.la: 07/12/2026.
+Seção de plantas (quantidade de studios disponíveis e "a partir de"), hero, bloco de pagamento e a 3ª pergunta do formulário. Última conferência no tabe.la: 09/12/2026.

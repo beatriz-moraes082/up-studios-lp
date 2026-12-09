@@ -106,7 +106,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);back
 .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(32px,5vw,72px);align-items:center}
 .hero-local{display:inline-flex;align-items:center;gap:8px;background:var(--fundo-2);border:1px solid var(--linha);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:400;color:var(--tinta)}
 .hero h1{font-size:clamp(38px,5.2vw,68px);margin:24px 0 22px;letter-spacing:-.035em;line-height:1.03}
-.hero h1.h1-sub{font-size:clamp(28px,3.4vw,44px);line-height:1.12;letter-spacing:-.03em}
+.hero h1.h1-sub{font-size:clamp(32px,4.2vw,54px);line-height:1.08;letter-spacing:-.035em}
 .hero .sub{font-size:clamp(16px,1.4vw,18px);color:var(--suave);max-width:520px}
 .destaques{list-style:none;display:grid;gap:12px;margin:30px 0 26px;padding:22px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
 .destaques li{display:flex;gap:12px;align-items:flex-start;font-size:15px;font-weight:400;color:var(--tinta)}
@@ -509,9 +509,9 @@ header.nav.rolou .logo img{height:38px}
   <div class="wrap hero-grid grid-min">
     <div>
       <span class="hero-local">📍 Jatiúca, Maceió · 200 m da praia</span>
-      <h1 class="h1-sub">Studios e coberturas de design numa esquina da Jatiúca, <span class="marca-texto">a 200 metros do mar</span>, feitos para aluguel por temporada e com gestão da MME Hospitalidade.</h1>
+      <h1 class="h1-sub">Studios de design a 200 metros do mar, com <span class="marca-texto">alta taxa de ocupação</span> e gestão MME Hospitalidade.</h1>
       <ul class="destaques">
-        <!-- Fonte: tabe.la/markup, tabela dos studios consultada em 07/12/2026. Menor sinal e menor mensal entre os studios DISPONÍVEIS (unidade 1110). -->
+        <!-- Fonte: tabe.la/markup, tabela dos studios consultada em 09/12/2026. Menor sinal e menor mensal entre os studios DISPONÍVEIS (unidade 1110). -->
         <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F2E31A"/><path d="M6 10.2l2.6 2.6L14 7.4" fill="none" stroke="#111" stroke-width="1.6"/></svg>Sinal a partir de R$ 58 mil e mensais a partir de R$ 2.953</li>
         <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F2E31A"/><path d="M6 10.2l2.6 2.6L14 7.4" fill="none" stroke="#111" stroke-width="1.6"/></svg>Obra iniciada, memorial de incorporação registrado</li>
       </ul>
@@ -531,7 +531,7 @@ header.nav.rolou .logo img{height:38px}
 </section>
 
 <!-- ===== 3. RENTABILIDADE E PAGAMENTO (simulador + pagamento juntos) ===== -->
-<!-- Fonte da condição: tabe.la/markup (studios), 07/12/2026: sinal 12% + 36 mensais 22% + 6 semestrais 14% = 48% na obra; 52% nas chaves -->
+<!-- Fonte da condição: tabe.la/markup (studios), 09/12/2026: sinal 12% + 36 mensais 22% + 6 semestrais 14% = 48% na obra; 52% nas chaves -->
 <section class="pad bg2" id="rentabilidade">
   <div class="wrap sim-grid grid-min">
     <div>
@@ -580,6 +580,7 @@ header.nav.rolou .logo img{height:38px}
     <figure><img src="img/recepcao.webp" alt="Recepção colorida com arte pop" loading="lazy"><figcaption><span class="pill">Recepção</span></figcaption></figure>
     <figure><img src="img/piscina-aquecida.webp" alt="Piscina coberta aquecida com prainha" loading="lazy"><figcaption><span class="pill">Piscina aquecida</span></figcaption></figure>
     <figure><img src="img/spa.webp" alt="Spa com banheiras e vista da cidade" loading="lazy"><figcaption><span class="pill">Spa</span></figcaption></figure>
+    <figure><img src="img/academia.webp" alt="Academia com vista para a cidade" loading="lazy"><figcaption><span class="pill">Academia</span></figcaption></figure>
     <figure><img src="img/sport-bar.webp" alt="Home Sport Bar" loading="lazy"><figcaption><span class="pill">Home Sport Bar</span></figcaption></figure>
     <figure><img src="img/game-room.webp" alt="Game Room com telão e pufes" loading="lazy"><figcaption><span class="pill">Game Room</span></figcaption></figure>
     <figure><img src="img/rooftop.webp" alt="Piscina rooftop com borda infinita e vista para o mar" loading="lazy"><figcaption><span class="pill">Piscina rooftop</span></figcaption></figure>
@@ -630,7 +631,7 @@ header.nav.rolou .logo img{height:38px}
 </section>
 
 <!-- ===== 9. UNIDADES / PLANTAS ===== -->
-<!-- Fontes: plantas = folder (págs. 33 a 35); disponibilidade e preços = tabe.la/markup consultado em 07/12/2026.
+<!-- Fontes: plantas = folder (págs. 33 a 35); disponibilidade e preços = tabe.la/markup consultado em 09/12/2026.
      Coberturas sem disponibilidade/preço: as áreas da tabela (47–49 m² e 32–33 m²) não batem com as do folder. Confirmar com a Markup. -->
 <section class="pad bg2" id="unidades">
   <div class="wrap">
@@ -640,7 +641,9 @@ header.nav.rolou .logo img{height:38px}
 
     <div class="abas" role="tablist" aria-label="Tipologias">
       <button class="aba" role="tab" id="aba-studio" aria-controls="p-studio" aria-selected="true"><b>Studio</b><small>22 a 23 m²</small></button>
-      <button class="aba" role="tab" id="aba-qs" aria-controls="p-qs" aria-selected="false" tabindex="-1"><b>Quarto e sala</b><small>44 m²</small></button>
+      <button class="aba" role="tab" id="aba-jac" aria-controls="p-jac" aria-selected="false" tabindex="-1"><b>Cobertura com jacuzzi</b><small>65 a 83 m²</small></button>
+      <button class="aba" role="tab" id="aba-57" aria-controls="p-57" aria-selected="false" tabindex="-1"><b>Cobertura duplex</b><small>57 m²</small></button>
+      <button class="aba" role="tab" id="aba-2q" aria-controls="p-2q" aria-selected="false" tabindex="-1"><b>Cobertura 2 quartos</b><small>72 m²</small></button>
     </div>
 
     <!-- STUDIO -->
@@ -664,30 +667,79 @@ header.nav.rolou .logo img{height:38px}
       </div>
     </div>
 
-    <!-- QUARTO E SALA -->
-    <div class="painel" id="p-qs" role="tabpanel" aria-labelledby="aba-qs" hidden>
+    <!-- COBERTURA COM JACUZZI -->
+    <div class="painel" id="p-jac" role="tabpanel" aria-labelledby="aba-jac" hidden>
       <div class="planta-box">
-        <div class="planta-topo"><span class="pill">Planta do quarto e sala</span></div>
-        <div class="planta-img" data-zoom><img src="img/plantas/quarto-sala-44.webp" alt="Planta do quarto e sala de 44 m²" loading="lazy"><span class="lupa">⤢</span></div>
+        <div class="planta-topo"><span class="pill">Cobertura duplex com jacuzzi</span>
+          <div class="pisos" role="group" aria-label="Piso"><button type="button" aria-pressed="true" data-src="img/plantas/cob-jacuzzi-inferior.webp">Piso inferior</button><button type="button" aria-pressed="false" data-src="img/plantas/cob-jacuzzi-superior.webp">Piso superior</button></div></div>
+        <div class="planta-img" data-zoom><img src="img/plantas/cob-jacuzzi-inferior.webp" alt="Planta da cobertura duplex com jacuzzi" loading="lazy"><span class="lupa">⤢</span></div>
       </div>
       <div class="info">
-        <span class="tipo">Quarto e sala</span>
-        <div class="area">44 <small>m²</small></div>
-        <p class="desc">Mais espaço para famílias e estadias longas.</p>
+        <span class="tipo">Cobertura duplex quarto/sala com jacuzzi</span>
+        <div class="area">65 a 83 <small>m²</small></div>
+        <p class="desc">A diária mais alta do prédio.</p>
         <ul class="comodos">
-          <li>Quarto<b>12 m²</b></li><li>Estar/jantar<b>14 m²</b></li>
-          <li>Cozinha/serviço<b>7 m²</b></li><li>Banheiro<b>2 m²</b></li>
+          <li class="piso-titulo">Piso inferior</li>
+          <li>Varanda gourmet com jacuzzi<b>14 a 15 m²</b></li><li>Cozinha<b>4 a 5 m²</b></li>
+          <li class="piso-titulo">Piso superior</li>
+          <li>Sala de estar<b>14 m²</b></li><li>Suíte<b>11 a 16 m²</b></li>
         </ul>
-        <div class="tags"><span>Vaga fixa</span></div>
-        <div class="disp">
-          <p>Todas as unidades estão reservadas ou vendidas no momento. Fale com um especialista para saber se alguma reserva vai liberar.</p>
-        </div>
-        <a class="btn" href="#contato" data-interesse="Quarto e sala">Quero esta planta <span class="seta">→</span></a>
+        <div class="tags"><span>Varanda gourmet</span><span>Jacuzzi</span><span>Vaga fixa</span></div>
+        <div class="disp"><p>Receba a disponibilidade e os valores das coberturas com um especialista.</p></div>
+        <a class="btn" href="#contato" data-interesse="Cobertura com jacuzzi">Quero esta planta <span class="seta">→</span></a>
       </div>
     </div>
 
+    <!-- COBERTURA 57 -->
+    <div class="painel" id="p-57" role="tabpanel" aria-labelledby="aba-57" hidden>
+      <div class="planta-box">
+        <div class="planta-topo"><span class="pill">Cobertura duplex de 57 m²</span>
+          <div class="pisos" role="group" aria-label="Piso"><button type="button" aria-pressed="true" data-src="img/plantas/cob-57-inferior.webp">Piso inferior</button><button type="button" aria-pressed="false" data-src="img/plantas/cob-57-superior.webp">Piso superior</button></div></div>
+        <div class="planta-img" data-zoom><img src="img/plantas/cob-57-inferior.webp" alt="Planta da cobertura duplex de 57 m²" loading="lazy"><span class="lupa">⤢</span></div>
+      </div>
+      <div class="info">
+        <span class="tipo">Cobertura duplex quarto/sala</span>
+        <div class="area">57 <small>m²</small></div>
+        <p class="desc">Design autoral com varanda para receber.</p>
+        <ul class="comodos">
+          <li class="piso-titulo">Piso inferior</li>
+          <li>Sala de estar<b>10 m²</b></li><li>Varanda gourmet<b>8 a 9 m²</b></li>
+          <li>Cozinha<b>3 m²</b></li>
+          <li class="piso-titulo">Piso superior</li>
+          <li>Suíte<b>12 m²</b></li><li>Closet<b>9 m²</b></li>
+          <li>Banheiro<b>4 m²</b></li>
+        </ul>
+        <div class="tags"><span>Varanda gourmet</span><span>Closet</span><span>Vaga fixa</span></div>
+        <div class="disp"><p>Receba a disponibilidade e os valores das coberturas com um especialista.</p></div>
+        <a class="btn" href="#contato" data-interesse="Cobertura duplex 57 m²">Quero esta planta <span class="seta">→</span></a>
+      </div>
+    </div>
 
-    <p class="nota">Plantas ilustrativas, com medidas aproximadas. Valores e disponibilidade da tabela de 07/12/2026, sujeitos a alteração.</p>
+    <!-- COBERTURA 2 QUARTOS -->
+    <div class="painel" id="p-2q" role="tabpanel" aria-labelledby="aba-2q" hidden>
+      <div class="planta-box">
+        <div class="planta-topo"><span class="pill">Cobertura duplex 2 quartos</span>
+          <div class="pisos" role="group" aria-label="Piso"><button type="button" aria-pressed="true" data-src="img/plantas/cob-2q-inferior.webp">Piso inferior</button><button type="button" aria-pressed="false" data-src="img/plantas/cob-2q-superior.webp">Piso superior</button></div></div>
+        <div class="planta-img" data-zoom><img src="img/plantas/cob-2q-inferior.webp" alt="Planta da cobertura duplex de 2 quartos" loading="lazy"><span class="lupa">⤢</span></div>
+      </div>
+      <div class="info">
+        <span class="tipo">Cobertura duplex 2 quartos</span>
+        <div class="area">72 <small>m²</small></div>
+        <p class="desc">Para grupos e famílias.</p>
+        <ul class="comodos">
+          <li class="piso-titulo">Piso inferior</li>
+          <li>Sala de jantar<b>15 m²</b></li><li>Sala de estar<b>7 m²</b></li>
+          <li>Varanda gourmet<b>6 m²</b></li><li>Cozinha<b>4 m²</b></li>
+          <li class="piso-titulo">Piso superior</li>
+          <li>Quarto<b>9 m²</b></li><li>Quarto<b>7 m²</b></li>
+          <li>Banheiros<b>2 e 3 m²</b></li>
+        </ul>
+        <div class="tags"><span>Varanda gourmet</span><span>Vaga fixa</span></div>
+        <div class="disp"><p>Receba a disponibilidade e os valores das coberturas com um especialista.</p></div>
+        <a class="btn" href="#contato" data-interesse="Cobertura 2 quartos">Quero esta planta <span class="seta">→</span></a>
+      </div>
+    </div>
+    <p class="nota">Plantas ilustrativas, com medidas aproximadas. Valores e disponibilidade da tabela de 09/12/2026, sujeitos a alteração.</p>
     <a class="btn" href="#contato">Quero receber a tabela completa <span class="seta">→</span></a>
   </div>
 </section>
@@ -745,7 +797,7 @@ header.nav.rolou .logo img{height:38px}
           </div>
         </fieldset>
         <fieldset class="grupo">
-          <!-- R$ 483 mil = studio disponível mais barato na tabela de 07/12/2026 -->
+          <!-- R$ 483 mil = studio disponível mais barato na tabela de 09/12/2026 -->
           <legend>As unidades do UP! começam em R$ 483 mil. Esse investimento está no seu perfil?</legend>
           <div class="opcoes">
             <label><input type="radio" name="perfil_investimento" value="Sim" required><span>Sim</span></label>
