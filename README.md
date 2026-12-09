@@ -29,7 +29,7 @@ O formulário envia também UTMs, `fbclid`, `gclid`, a página e a tipologia esc
 ## Fora da página até confirmar com a Markup
 
 - Coberturas: plantas na página desde 09/12 (pedido da Markup), com as áreas do folder; preço e disponibilidade fora porque as áreas da tabela (47–49 m² e 32–33 m²) não batem com as do folder.
-- Foto que falta: varanda da cobertura com hidro.
+- Varanda da cobertura com hidro: na galeria vai um recorte da planta humanizada (folder, pág. 35, final 05) até a Markup mandar o render.
 - Vídeo do tour, regra de uso próprio, o que vem mobiliado, vaga dos studios.
 - Nº do memorial de incorporação, CNPJ, link da Política de Privacidade, Instagram e site.
 - Número de WhatsApp do comercial (hoje o botão usa o telefone da tabela de vendas).
