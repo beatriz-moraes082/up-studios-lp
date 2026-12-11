@@ -902,6 +902,15 @@ section#unidades .cp-lado .cp-btn{align-self:flex-end}
 body section#unidades>.wrap>a.btn{display:flex;width:max-content;max-width:100%;align-self:center;margin-inline:auto}
 section#unidades .cp-lado .cp-chip{white-space:nowrap}
 @media (max-width:860px){section#unidades .cp .cp-lado .cp-plantas{align-self:center;justify-content:center}}
+/* plantas: valor e botões na mesma coluna, mesma largura (11/12/2026) */
+section#unidades .cp .cp-lado{display:flex;flex-direction:column;align-items:stretch;width:256px;max-width:100%;gap:10px}
+section#unidades .cp .cp-lado .cp-chip{display:block;text-align:center;padding:13px 8px;font-size:11px;letter-spacing:.06em}
+section#unidades .cp .cp-lado .cp-plantas{flex-direction:column;align-items:stretch;align-self:stretch;margin:0;gap:10px}
+section#unidades .cp .cp-lado .cp-plantas button{display:flex;justify-content:center;align-items:center;width:100%;border-radius:2px;padding:11px 10px}
+body section#unidades .cp .cp-lado .cp-btn,body section#unidades .cp .cp-lado .cp-btn:hover{align-self:stretch;justify-self:stretch;justify-content:center;text-align:center;width:100%;padding:12px 0 8px;margin:0}
+/* destaque no link das unidades (11/12/2026) */
+body section#unidades>.wrap>a.btn,body section#unidades>.wrap>a.btn:hover{background:#2A295D!important;color:#fff;border:0;border-radius:2px;padding:19px 38px;margin-top:20px;font-size:16px;font-weight:500;text-align:center;justify-content:center;box-shadow:0 14px 34px rgba(42,41,93,.25)!important}
+body section#unidades>.wrap>a.btn:hover{background:#17163A!important}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
 <script type="application/ld+json">
