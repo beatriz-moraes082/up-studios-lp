@@ -753,6 +753,32 @@ body .hero .hero-foto::after{background:linear-gradient(0deg,rgba(8,12,22,.9) 0%
 body .hero .hero-foto img{object-position:center 30%}
 @media (min-width:981px){body .hero .hero-texto{padding-right:clamp(20px,5vw,80px)}body .hero .apoio,body .hero .hero-acoes{margin-right:420px}body .hero .hero-foto .card-flutua{right:clamp(20px,5vw,80px);bottom:24px;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-top:1px solid rgba(255,255,255,.24);border-radius:0;padding:14px 0 0;width:340px}body .hero .hero-foto .card-flutua{right:104px}}
 @media (max-width:560px){body .hero h1.h1-sub{font-size:40px;max-width:9em}body .hero .destaques li{font-size:14px}body .hero .destaques li.nums{gap:12px 26px}body .hero .destaques li.nums strong{font-size:40px}}
+
+/* topo centralizado: uma coluna só, linhas da mesma largura (11/12/2026) */
+body .hero{--col:min(100% - 40px,960px)}
+body .hero .hero-texto{align-items:center;text-align:center;padding-left:0;padding-right:0}
+body .hero .hero-local{align-self:center}
+body .hero h1.h1-sub{max-width:none;width:var(--col);text-align:center}
+body .hero .destaques{width:var(--col);margin-left:auto;margin-right:auto}
+body .hero .destaques li.nums{display:grid;grid-template-columns:1fr 1fr;gap:0}
+body .hero .destaques li.nums>span{padding:0 12px}
+body .hero .destaques li.nums>span+span{border-left:1px solid rgba(255,255,255,.24)}
+body .hero .destaques li.nums strong{font-size:clamp(34px,min(6.6vw,11vh),108px)}
+body .hero .apoio,body .hero .hero-acoes{width:var(--col);margin:0;text-align:center}
+body .hero .hero-acoes{justify-content:center;border:0}
+body .hero .btn{align-self:center}
+@media (min-width:981px){
+body .hero{--col:min(100% - 200px,960px)}
+body .hero .apoio,body .hero .hero-acoes{margin-right:0}
+body .hero .hero-acoes{padding-bottom:108px}
+body .hero .hero-foto .card-flutua{display:grid;grid-template-columns:1fr 1fr;left:0;right:0;margin:0 auto;width:var(--col);bottom:20px;padding:14px 0 0;gap:0}
+body .hero .hero-foto .card-flutua>div{text-align:center!important;padding:0 12px}
+body .hero .hero-foto .card-flutua>div+div{border-left:1px solid rgba(255,255,255,.24)}
+}
+@media (max-width:560px){body .hero h1.h1-sub{max-width:9em}body .hero .destaques li.nums strong{font-size:32px}}
+body .hero h1.h1-sub{text-wrap:balance}
+@media (min-width:981px){body .hero h1.h1-sub{font-size:clamp(40px,min(5.4vw,9vh),78px)}}
+@media (max-width:980px){body .hero .hero-acoes{padding-bottom:92px}}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
 <script type="application/ld+json">
