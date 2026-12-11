@@ -875,6 +875,33 @@ section#unidades .cp-corpo{padding-top:clamp(84px,12vh,104px)}
 .js section#unidades .cp.on .cp-plantas{transition-delay:.63s}
 .js section#unidades .cp.on .cp-corpo>.cp-btn{transition-delay:.75s}
 @media (prefers-reduced-motion:reduce){.js section#unidades .cp .cp-foto img,.js section#unidades .cp .cp-chip,.js section#unidades .cp .cp-corpo>*{opacity:1;translate:0 0;transform:none;transition:none}}
+/* menos espaço entre as dobras (11/12/2026, pedido da Ana) */
+body section.pad{padding-block:clamp(24px,3vw,40px)}
+body section#rentabilidade.pad{padding-block:0}
+body section.proj .sim-grid>.vidro:not([id]){min-height:0;padding-block:clamp(32px,4vw,52px)}
+body section.proj #pagamento.vidro{padding-block:clamp(32px,4vw,52px)}
+body section#gestao.pad{min-height:0;padding-block:clamp(20px,2.6vw,36px)}
+body section#localizacao.pad{min-height:0;padding-block:0}
+body section#localizacao.pad>.wrap{padding-block:clamp(24px,3vw,40px)}
+body section#unidades .cards-plantas{margin-top:clamp(20px,2.4vw,32px)}
+body footer{padding-top:32px}
+/* plantas: título no centro, valor e botões à direita (11/12/2026) */
+section#unidades .cp-foto img,section#unidades .cp:hover .cp-foto img{filter:brightness(.55)}
+section#unidades .cp-foto::after{background:radial-gradient(ellipse 60% 80% at 50% 55%,rgba(12,12,14,.45) 0%,rgba(12,12,14,.15) 70%,rgba(12,12,14,0) 100%)}
+section#unidades .cp-corpo{grid-template-columns:minmax(190px,1fr) minmax(0,520px) minmax(190px,1fr);grid-template-rows:repeat(4,auto);align-content:center;justify-items:center;column-gap:24px;padding:clamp(32px,5vh,52px) clamp(22px,4vw,72px)}
+section#unidades .cp h3{grid-column:2;grid-row:1;justify-self:center;text-align:center}
+section#unidades .cp-corpo>p{grid-column:2;grid-row:2;text-align:center}
+section#unidades .cp-tags{grid-column:2;grid-row:3;justify-content:center}
+section#unidades .cp-medidas{grid-column:2;grid-row:4;width:min(100%,380px);text-align:center}
+section#unidades .cp-medidas li{text-align:left}
+section#unidades .cp-lado{grid-column:3;grid-row:1/5;justify-self:end;align-self:center;display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+section#unidades .cp-lado .cp-chip{position:static}
+section#unidades .cp-lado .cp-plantas{flex-direction:column;align-items:flex-end;margin:0;gap:8px}
+section#unidades .cp-lado .cp-btn{align-self:flex-end}
+@media (max-width:860px){section#unidades .cp-corpo{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:32px 22px}section#unidades .cp h3,section#unidades .cp-corpo>p,section#unidades .cp .cp-corpo h3{align-self:center;text-align:center}section#unidades .cp-lado{display:flex;align-self:center;align-items:center;margin-top:8px}section#unidades .cp-lado .cp-plantas{flex-direction:row;flex-wrap:wrap;justify-content:center}section#unidades .cp-lado .cp-btn{align-self:center}}
+body section#unidades>.wrap>a.btn{display:flex;width:max-content;max-width:100%;align-self:center;margin-inline:auto}
+section#unidades .cp-lado .cp-chip{white-space:nowrap}
+@media (max-width:860px){section#unidades .cp .cp-lado .cp-plantas{align-self:center;justify-content:center}}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
 <script type="application/ld+json">
@@ -1118,25 +1145,23 @@ fbq('track','PageView');
     <!-- 11/12/2026: plantas em cards com foto (ref. da Ana). Números iguais aos da tabela de 10/12/2026. -->
     <div class="cards-plantas">
       <article class="cp" style="--tom:#2A295D">
-        <div class="cp-foto"><img src="img/studio-2.webp" alt="Studio decorado com cama, mesa e cozinha" loading="lazy"><span class="cp-chip">A partir de R$ 492.546</span></div>
+        <div class="cp-foto"><img src="img/studio-2.webp" alt="Studio decorado com cama, mesa e cozinha" loading="lazy"></div>
         <div class="cp-corpo">
           <h3>Studio</h3>
           <p>O mais procurado para temporada. Últimas unidades disponíveis.</p>
           <div class="cp-tags"><span>22 a 23 m²</span><span><i class="cp-ok"></i>4 disponíveis</span></div>
           <details class="cp-medidas" open><summary>Ver ambientes</summary><ul><li>Estar/quarto<b>10 m²</b></li><li>Cozinha<b>3 m²</b></li><li>Banheiro<b>2 m²</b></li><li>Laje técnica<b>5 m²</b></li></ul></details>
-          <div class="cp-plantas"><button type="button" data-pav="img/plantas/studio-23.webp" data-pav-nome="Planta do studio de 23 m²">Ver planta</button></div>
-          <a class="cp-btn" href="#contato" data-interesse="Studio">Quero esta planta</a>
+          <div class="cp-lado"><span class="cp-chip">A partir de R$ 492.546</span><div class="cp-plantas"><button type="button" data-pav="img/plantas/studio-23.webp" data-pav-nome="Planta do studio de 23 m²">Ver planta</button></div><a class="cp-btn" href="#contato" data-interesse="Studio">Quero esta planta</a></div>
         </div>
       </article>
       <article class="cp" style="--tom:#3B2122">
-        <div class="cp-foto"><img src="img/varanda-hidro.webp" alt="Varanda gourmet da cobertura com jacuzzi e vista para o mar" loading="lazy"><span class="cp-chip">A partir de R$ 1.044.470</span></div>
+        <div class="cp-foto"><img src="img/varanda-hidro.webp" alt="Varanda gourmet da cobertura com jacuzzi e vista para o mar" loading="lazy"></div>
         <div class="cp-corpo">
           <h3>Cobertura com jacuzzi</h3>
           <p>Duplex com varanda gourmet e jacuzzi a céu aberto.</p>
           <div class="cp-tags"><span>47 a 54 m²</span><span><i class="cp-ok"></i>5 disponíveis</span><span>Vaga fixa</span></div>
           <details class="cp-medidas" open><summary>Ver ambientes</summary><ul><li class="cp-piso">Piso da varanda</li><li>Varanda gourmet com jacuzzi<b>7,8 m²</b></li><li>Cozinha<b>7,2 m²</b></li><li>Lavabo<b>1,9 m²</b></li><li class="cp-piso">Piso do quarto</li><li>Estar/quarto<b>20,9 m²</b></li><li>Banheiro<b>3,7 m²</b></li></ul></details>
-          <div class="cp-plantas"><button type="button" data-pav="img/plantas/cob-jacuzzi-varanda.webp" data-pav-nome="Coberturas 04 e 05: piso da varanda e cozinha">Planta da varanda</button><button type="button" data-pav="img/plantas/cob-jacuzzi-quarto.webp" data-pav-nome="Coberturas 04 e 05: piso do estar e quarto">Planta do quarto</button></div>
-          <a class="cp-btn" href="#contato" data-interesse="Cobertura com jacuzzi">Quero esta planta</a>
+          <div class="cp-lado"><span class="cp-chip">A partir de R$ 1.044.470</span><div class="cp-plantas"><button type="button" data-pav="img/plantas/cob-jacuzzi-varanda.webp" data-pav-nome="Coberturas 04 e 05: piso da varanda e cozinha">Planta da varanda</button><button type="button" data-pav="img/plantas/cob-jacuzzi-quarto.webp" data-pav-nome="Coberturas 04 e 05: piso do estar e quarto">Planta do quarto</button></div><a class="cp-btn" href="#contato" data-interesse="Cobertura com jacuzzi">Quero esta planta</a></div>
         </div>
       </article>
       <article class="cp" style="--tom:#282649">
@@ -1146,8 +1171,7 @@ fbq('track','PageView');
           <p>Duplex compacto, com sala integrada à cozinha e suíte no outro piso.</p>
           <div class="cp-tags"><span>32 a 33 m²</span><span>Duplex</span><span>Suíte</span></div>
           <details class="cp-medidas" open><summary>Ver ambientes</summary><ul><li class="cp-piso">Piso da sala</li><li>Sala de estar e jantar<b>10,5 a 10,8 m²</b></li><li>Cozinha<b>4,8 m²</b></li><li class="cp-piso">Piso da suíte</li><li>Suíte<b>12 m²</b></li><li>Banheiro<b>3,5 m²</b></li></ul></details>
-          <div class="cp-plantas"><button type="button" data-pav="img/plantas/cob-compacta-sala.webp" data-pav-nome="Coberturas 11 e 12: piso da sala e cozinha">Planta da sala</button><button type="button" data-pav="img/plantas/cob-compacta-suite.webp" data-pav-nome="Coberturas 11 e 12: piso da suíte">Planta da suíte</button></div>
-          
+          <div class="cp-lado"><div class="cp-plantas"><button type="button" data-pav="img/plantas/cob-compacta-sala.webp" data-pav-nome="Coberturas 11 e 12: piso da sala e cozinha">Planta da sala</button><button type="button" data-pav="img/plantas/cob-compacta-suite.webp" data-pav-nome="Coberturas 11 e 12: piso da suíte">Planta da suíte</button></div></div>
         </div>
       </article>
     </div>
