@@ -686,6 +686,25 @@ header.nav .wrap,header.nav.rolou .wrap{height:48px;padding-top:0}
 .zap-pop a{display:block;padding:14px 38px 14px 16px;text-decoration:none;color:inherit}
 .zap-pop strong{display:block;font-weight:700}
 .zap-x{position:absolute;top:4px;right:4px;width:30px;height:30px;border:0;background:none;color:#6b6f7d;font-size:18px;line-height:1;cursor:pointer}
+
+/* sinal e obra em destaque (11/12/2026) */
+.hero .destaques{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;padding:0;border:0;max-width:560px}
+.hero .destaques li{display:flex;flex-direction:column;gap:4px;margin:0;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;line-height:1.3}
+.hero .destaques small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.hero .destaques b{font-size:26px;font-weight:600;line-height:1.15}
+.hero .destaques li+li b{font-size:19px}
+.hero .destaques span{font-size:13px;opacity:.9}
+.hero .destaques b,.hero .destaques strong,.hero .destaques small,.hero .destaques span{color:#fff}
+.hero .destaques strong{font-weight:600}
+@media (max-width:560px){.hero .destaques{gap:8px}.hero .destaques li{padding:13px 12px}.hero .destaques b{font-size:21px}.hero .destaques li+li b{font-size:15px}.hero .destaques small{font-size:9.5px}.hero .destaques span{font-size:11.5px}}
+/* todos os botões no estilo do "Falar com um especialista" (11/12/2026) */
+body .btn,body .btn:hover,body .cp-btn,body .cp-btn:hover{background:none!important;color:var(--suave);border:0;border-bottom:1.5px solid currentColor;border-radius:0;box-shadow:none;transform:none;padding:6px 0 5px;font-weight:500;width:auto;align-self:flex-start}
+body .btn:hover,body .cp-btn:hover{border-bottom-color:var(--amarelo)}
+body .btn .seta{display:none}
+body .hero .btn,body .hero .btn:hover,body .proj .btn,body .proj .btn:hover,body .janela .btn,body .janela .btn:hover{color:#fff}
+body form .btn,body .sucesso .btn,body .nav .nav-cta{align-self:center}
+body .cp-btn{align-self:center}
+body .cp .cp-btn,body .cp .cp-btn:hover{color:#fff}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
 <script type="application/ld+json">
@@ -815,8 +834,8 @@ fbq('track','PageView');
       <h1 class="h1-sub">Studios a 200&nbsp;metros do&nbsp;mar</h1>
       <ul class="destaques">
         <!-- Fonte: tabe.la/markup, tabela dos studios consultada em 10/12/2026. Menor sinal e menor mensal entre os studios DISPONÍVEIS (unidade 1111; a 1109 e a 1110 viraram reservadas). -->
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F2E31A"/><path d="M6 10.2l2.6 2.6L14 7.4" fill="none" stroke="#111" stroke-width="1.6"/></svg>Sinal a partir de R$ 59 mil e mensais a partir de R$ 3.010</li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F2E31A"/><path d="M6 10.2l2.6 2.6L14 7.4" fill="none" stroke="#111" stroke-width="1.6"/></svg>Obra iniciada, memorial de incorporação registrado</li>
+        <li><small>Sinal a partir de</small><b>R$ 59 mil</b><span>mensais a partir de <strong style="white-space:nowrap">R$ 3.010</strong></span></li>
+        <li><small>Obra iniciada</small><b>Memorial de incorporação</b><span>registrado</span></li>
       </ul>
       <p class="apoio">Desejado por quem aluga, valorizado por quem investe.</p>
       <div class="hero-acoes">
