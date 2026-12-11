@@ -712,6 +712,27 @@ header.nav .wrap,header.nav.rolou .wrap,body header.nav .wrap{height:44px}
 .hero .destaques li{display:block;justify-content:center;font-size:16px;line-height:1.45}
 .hero .destaques li strong{color:#fff;font-weight:600;font-size:1.25em}
 @media (max-width:560px){.hero .destaques li{font-size:13px}}
+
+/* rentabilidade em tela dividida (11/12/2026, ref. Pinterest) */
+section.proj{background:#2A295D;padding:0}
+section.proj::before{display:none}
+section.proj .sim-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:none;width:100%;margin:0;padding:0}
+section.proj .sim-grid>.vidro{background:none;border:0;border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;min-width:0}
+section.proj .sim-grid>.vidro:first-child{padding:clamp(56px,8vw,120px) clamp(24px,5.5vw,96px)}
+section.proj h2{font-size:clamp(34px,4.4vw,64px);line-height:1.06;letter-spacing:-.035em;margin:20px 0 22px}
+section.proj .numero-card{background:none;border:0;border-top:1px solid rgba(255,255,255,.22);border-radius:0;padding:30px 0 0;margin:48px 0 0}
+section.proj .numero-card::before{display:none}
+section.proj .numero-card .valor{font-size:clamp(44px,5.4vw,76px)}
+section.proj .sim-mini{margin:30px 0 40px;gap:0;border-bottom:1px solid rgba(255,255,255,.22)}
+section.proj .sim-mini div{background:none;border:0;border-radius:0;padding:0 8px 26px 0}
+section.proj .proj-foto{background:url(img/rooftop-mar.webp) 86% 100%/cover no-repeat;min-height:420px}
+section.proj #pagamento{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(32px,8vw,140px);align-content:start;background:#3B2122;padding:clamp(56px,8vw,120px) clamp(24px,5.5vw,96px)}
+section.proj #pagamento>*{grid-column:2}
+body section.proj #pagamento>.btn{justify-self:start}
+section.proj #pagamento>h3{grid-column:1;grid-row:1/span 6;font-size:clamp(30px,3.6vw,52px);line-height:1.1;letter-spacing:-.03em;margin:0}
+section.proj #pagamento .pag4{margin-top:0}
+section.proj .pag4 div{background:none;border:0;border-top:1px solid rgba(255,255,255,.22);border-radius:0;padding:18px 0 10px}
+@media (max-width:860px){section.proj .sim-grid,section.proj #pagamento{grid-template-columns:1fr}section.proj .proj-foto{min-height:300px}section.proj #pagamento>*,section.proj #pagamento>h3{grid-column:1;grid-row:auto}section.proj #pagamento>h3{margin-bottom:32px}}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
 <script type="application/ld+json">
@@ -904,6 +925,7 @@ fbq('track','PageView');
       </div>
       <p class="disclaimer">Projeção da MME com parâmetros de novembro de 2026, antes de condomínio, IPTU e contas da unidade. Pode sofrer alterações e não é garantia de rentabilidade.</p>
     </div>
+    <div class="proj-foto" aria-hidden="true"></div>
     <div class="vidro" id="pagamento">
       <h3 style="margin-bottom:6px">Uma condição pensada para o imóvel ajudar a se pagar.</h3>
       <div class="pag4 duas">
