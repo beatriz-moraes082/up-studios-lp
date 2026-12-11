@@ -911,37 +911,37 @@ body section#unidades .cp .cp-lado .cp-btn,body section#unidades .cp .cp-lado .c
 /* destaque no link das unidades (11/12/2026) */
 body section#unidades>.wrap>a.btn,body section#unidades>.wrap>a.btn:hover{background:#2A295D!important;color:#fff;border:0;border-radius:2px;padding:19px 38px;margin-top:20px;font-size:16px;font-weight:500;text-align:center;justify-content:center;box-shadow:0 14px 34px rgba(42,41,93,.25)!important}
 body section#unidades>.wrap>a.btn:hover{background:#17163A!important}
-/* contato igual ao do Horizon: foto de um lado, formulário em painel escuro do outro (11/12/2026) */
-body section#contato.pad{position:relative;padding:0;background:#17163A;color:#fff}
+/* contato igual ao do Horizon: foto de um lado, formulário em fundo claro do outro (11/12/2026) */
+body section#contato.pad{position:relative;padding:0;background:#F6F5F1;color:var(--tinta)}
 section#contato::before{content:"";position:absolute;left:0;top:0;bottom:0;width:45%;background:url(img/fachada-2.webp) 46% center/cover no-repeat}
 section#contato>.wrap.form-grid{display:flex;flex-direction:column;width:auto;max-width:none;margin:0 0 0 45%;padding:clamp(44px,5.5vw,80px) clamp(22px,4vw,72px);gap:0}
 section#contato>.wrap.form-grid>*{max-width:600px;width:100%}
 section#contato .form-lado{display:contents}
-section#contato .eyebrow{color:rgba(255,255,255,.6);margin:0}
+section#contato .eyebrow{color:var(--suave);margin:0}
 section#contato .eyebrow::before{background:var(--amarelo)}
-section#contato h2{color:#fff;font-weight:300;font-size:clamp(26px,2.8vw,40px);line-height:1.2;margin:14px 0 0;max-width:600px}
-section#contato .lead{color:rgba(255,255,255,.82);font-weight:300;font-size:16px;line-height:1.7;margin:16px 0 0;max-width:600px}
+section#contato h2{color:var(--tinta);font-weight:300;font-size:clamp(26px,2.8vw,40px);line-height:1.2;margin:14px 0 0;max-width:600px}
+section#contato .lead{color:var(--texto);font-weight:300;font-size:16px;line-height:1.7;margin:16px 0 0;max-width:600px}
 section#contato .lead+.lead{margin-top:10px}
 section#contato .form-lado+div{margin-top:28px}
 section#contato .lead-form{background:none;border:0;border-radius:0;box-shadow:none;padding:0}
 section#contato .campo{margin:0 0 18px}
-section#contato .campo label{color:var(--amarelo);font-size:12px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;margin-bottom:2px}
-section#contato .campo input{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.32);border-radius:0;color:#fff;padding:10px 0 12px;box-shadow:none}
-section#contato .campo input:focus{background:transparent;border-bottom-color:var(--amarelo)}
-section#contato .campo input::placeholder{color:rgba(255,255,255,.4)}
-section#contato .campo input:-webkit-autofill{-webkit-text-fill-color:#fff;-webkit-box-shadow:0 0 0 60px #17163A inset}
-section#contato .grupo legend{color:#fff;font-size:14px;font-weight:300}
-section#contato .opcoes span{background:transparent;border-color:rgba(255,255,255,.32);border-radius:0;color:#fff;font-weight:300}
-section#contato .opcoes label:hover span{border-color:#fff}
-section#contato .opcoes input:checked+span{background:#fff;border-color:#fff;color:#17163A}
-section#contato .aceite,section#contato .aceite span{color:rgba(255,255,255,.75)}
-section#contato .erro{color:#ffb4a8}
-body section#contato form .btn,body section#contato form .btn:hover,body section#contato .sucesso .btn,body section#contato .sucesso .btn:hover{background:var(--amarelo)!important;color:#17163A;border:0;border-radius:0;align-self:flex-start;width:auto;padding:17px 34px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
-section#contato .sucesso{background:transparent;border-color:rgba(255,255,255,.25);border-radius:0;color:#fff}
-section#contato .sucesso h3{color:#fff}
-section#contato .sucesso p{color:rgba(255,255,255,.8)}
-section#contato .contato-rapido{order:2;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.65)}
-section#contato .contato-rapido a{color:#fff;border-bottom-color:#fff;text-decoration-color:#fff}
+section#contato .campo label{color:var(--tinta);font-size:12px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;margin-bottom:2px}
+section#contato .campo input{background:transparent;border:0;border-bottom:1px solid rgba(17,17,17,.28);border-radius:0;color:var(--tinta);padding:10px 0 12px;box-shadow:none}
+section#contato .campo input:focus{background:transparent;border-bottom-color:var(--tinta)}
+section#contato .campo input::placeholder{color:rgba(17,17,17,.38)}
+section#contato .campo input:-webkit-autofill{-webkit-text-fill-color:#111;-webkit-box-shadow:0 0 0 60px #F6F5F1 inset}
+section#contato .grupo legend{color:var(--tinta);font-size:14px;font-weight:300}
+section#contato .opcoes span{background:transparent;border-color:rgba(17,17,17,.22);border-radius:0;color:var(--tinta);font-weight:300}
+section#contato .opcoes label:hover span{border-color:var(--tinta)}
+section#contato .opcoes input:checked+span{background:var(--tinta);border-color:var(--tinta);color:#fff}
+section#contato .aceite,section#contato .aceite span{color:var(--suave)}
+section#contato .erro{color:#b3261e}
+body section#contato form .btn,body section#contato form .btn:hover,body section#contato .sucesso .btn,body section#contato .sucesso .btn:hover{background:var(--amarelo)!important;color:var(--tinta);border:0;border-radius:0;align-self:flex-start;width:auto;padding:17px 34px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+section#contato .sucesso{background:transparent;border-color:rgba(17,17,17,.18);border-radius:0;color:var(--tinta)}
+section#contato .sucesso h3{color:var(--tinta)}
+section#contato .sucesso p{color:var(--suave)}
+section#contato .contato-rapido{order:2;margin-top:28px;padding-top:20px;border-top:1px solid var(--linha);color:var(--suave)}
+section#contato .contato-rapido a{color:var(--tinta);border-bottom-color:var(--tinta);text-decoration-color:var(--tinta)}
 @media (max-width:860px){section#contato::before{position:static;display:block;width:100%;height:380px;background-size:108% auto;background-position:0 45%}section#contato>.wrap.form-grid{margin:0;padding:36px 22px 44px}}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
