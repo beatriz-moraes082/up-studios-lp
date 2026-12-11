@@ -758,6 +758,32 @@ body .hero .hero-foto::after{background:linear-gradient(90deg,rgba(9,11,20,.82) 
 body .hero .hero-foto img{object-position:center 40%}
 @media (max-width:1200px){body .hero .hero-grid{padding-left:clamp(22px,7vw,90px);padding-right:22px}}
 @media (max-width:560px){body .hero h1.h1-sub{font-size:40px;max-width:8em}body .hero .destaques li.nums>span{padding:0 14px}body .hero .destaques li.nums strong{font-size:28px}body .hero .destaques li.nums small{font-size:9.5px;letter-spacing:.1em}body .hero .destaques li:not(.nums){font-size:15px}body .hero .hero-local{font-size:10px}}
+
+/* rentabilidade clara em colunas, como o Horizon (11/12/2026) */
+section.proj{background:#F6F5F1}
+section.proj .sim-grid{display:block}
+section.proj .proj-foto{display:none}
+section.proj .sim-grid>.vidro:first-child{display:grid;grid-template-columns:repeat(4,1fr);align-content:center;column-gap:0;min-height:calc(100svh - 45px);width:min(100% - 44px,1100px);margin:0 auto;padding:clamp(28px,6vh,80px) 0;color:var(--tinta)}
+section.proj .vidro>*{grid-column:1/-1}
+section.proj .vidro .eyebrow{display:block;justify-self:start;margin:0;font-family:inherit;font-size:11.5px;font-weight:500;letter-spacing:.22em;color:#6a6a76}
+section.proj .vidro .eyebrow::before{display:none}
+section.proj .vidro h2{color:#2A295D;font-weight:300;font-size:clamp(30px,min(4vw,6.4vh),54px);line-height:1.16;letter-spacing:-.02em;max-width:15em;margin:14px 0 0;text-wrap:balance}
+section.proj .vidro .lead{color:var(--suave);font-weight:300;font-size:16px;max-width:560px;margin:14px 0 0}
+section.proj .vidro .sim-mini{display:contents}
+section.proj .vidro .numero-card,section.proj .vidro .sim-mini div{display:block;background:none;border:0;border-radius:0;box-shadow:none;margin:clamp(28px,6vh,60px) 0 0;padding:18px 26px;text-align:left;max-width:none}
+section.proj .vidro .numero-card{grid-column:1;padding-left:0}
+section.proj .vidro .sim-mini div{grid-column:auto;border-left:1px solid #DCD9D0}
+section.proj .vidro .numero-card::before,section.proj .vidro .sim-mini div::before{content:"";display:block;position:static;width:34px;height:34px;margin:0 0 28px;background:#2A295D;-webkit-mask:var(--ico) center/contain no-repeat;mask:var(--ico) center/contain no-repeat}
+section.proj .vidro .numero-card{--ico:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%273%27%20y%3D%278%27%20width%3D%2726%27%20height%3D%2716%27%20rx%3D%272%27/%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%274%27/%3E%3Cpath%20d%3D%27M7%2012v.01M25%2020v.01%27/%3E%3C/svg%3E")}
+section.proj .vidro .sim-mini div:nth-child(1){--ico:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%275%27%20y%3D%277%27%20width%3D%2722%27%20height%3D%2720%27%20rx%3D%271.5%27/%3E%3Cpath%20d%3D%27M5%2013h22M11%204v6M21%204v6M11%2020l3.5%203.5L21%2017%27/%3E%3C/svg%3E")}
+section.proj .vidro .sim-mini div:nth-child(2){--ico:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M4%2025V8M4%2020h24v5M28%2020v-4a3%203%200%200%200-3-3H14v7%27/%3E%3Ccircle%20cx%3D%279%27%20cy%3D%2715%27%20r%3D%272.5%27/%3E%3C/svg%3E")}
+section.proj .vidro .sim-mini div:nth-child(3){--ico:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M5%2027h22M8%2027v-8M16%2027V13M24%2027V7%27/%3E%3C/svg%3E")}
+section.proj .vidro .numero-card .valor,section.proj .vidro .sim-mini b{display:block;color:#2A295D;font-weight:300;font-size:clamp(24px,2.7vw,34px);line-height:1.1;letter-spacing:-.02em;white-space:nowrap}
+section.proj .vidro .numero-card .valor small{color:var(--suave);font-size:.5em;line-height:0}
+section.proj .vidro .numero-card p,section.proj .vidro .sim-mini span{display:block;font-family:inherit;text-transform:none;letter-spacing:0;font-size:14px;font-weight:300;line-height:1.6;color:var(--suave);margin:10px 0 0}
+section.proj .vidro .disclaimer{color:#7a7a84;font-size:12px;max-width:620px;margin:clamp(22px,5vh,48px) 0 0}
+@media (max-width:860px){section.proj .sim-grid>.vidro:first-child{grid-template-columns:1fr 1fr}section.proj .vidro .numero-card,section.proj .vidro .sim-mini div{margin-top:24px;padding:6px 14px}section.proj .vidro .numero-card{padding-left:0}section.proj .vidro .sim-mini div:nth-child(2){border-left:0;padding-left:0}section.proj .vidro .numero-card::before,section.proj .vidro .sim-mini div::before{width:26px;height:26px;margin-bottom:12px}section.proj .vidro .numero-card p,section.proj .vidro .sim-mini span{font-size:12.5px;margin-top:6px}}
+section.proj .vidro .numero-card .valor,section.proj .vidro .sim-mini b{height:44px;line-height:44px;overflow:visible}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
 <script type="application/ld+json">
