@@ -805,6 +805,43 @@ body section#gestao .janela .btn,body section#gestao .janela .btn:hover{align-se
 body section#gestao .janela .btn:hover{background:rgba(255,255,255,.14)!important;border-color:#fff}
 @media (max-width:860px){section#gestao>.wrap{width:calc(100% - 32px)}section#gestao .janela{grid-template-columns:1fr;min-height:0}section#gestao .janela-foto{grid-column:1;height:300px;min-height:0}section#gestao .janela-conteudo{grid-column:1;grid-row:2;padding:30px 24px}}
 @media (max-width:560px){body section#gestao .janela .btn,body section#gestao .janela .btn:hover{align-self:stretch;justify-content:center;text-align:center;font-size:10.5px;letter-spacing:.08em;padding:12px 8px}}
+
+/* localização no padrão do Horizon: título e texto, foto larga, três destaques (11/12/2026) */
+section#localizacao{background:#F6F5F1;padding:0;min-height:calc(100svh - 45px);display:flex;align-items:center}
+section#localizacao>.wrap{width:min(100% - 44px,1100px);max-width:none;margin:0 auto;padding:clamp(24px,5vh,64px) 0}
+section#localizacao .floc{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(24px,6vw,96px);background:none;border-radius:0;box-shadow:none;overflow:visible}
+section#localizacao .floc-lado{display:none}
+section#localizacao .floc-painel,section#localizacao .floc-texto{display:contents}
+section#localizacao .floc-rotulo{grid-column:1;grid-row:1;letter-spacing:.22em}
+section#localizacao .floc h2{grid-column:1;grid-row:2;font-weight:300;font-size:clamp(40px,min(5vw,8vh),68px);margin:10px 0 0}
+section#localizacao .floc-sub{grid-column:2;grid-row:1/3;align-self:end;margin:0;font-size:16px;font-weight:300;line-height:1.7;max-width:460px}
+section#localizacao .floc-mapa{grid-column:1/-1;grid-row:3;aspect-ratio:auto;height:clamp(240px,50svh,560px);margin-top:clamp(16px,3.4vh,40px);border-radius:0}
+section#localizacao .floc-mapa img{object-position:center 90%}
+section#localizacao .floc-dados{grid-column:1/-1;grid-row:4;display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(16px,3.4vh,36px);border-top:1px solid #DCD9D0}
+section#localizacao .floc-dados div{display:flex;flex-direction:column;gap:8px;border:0;padding:clamp(12px,2.4vh,24px) 24px 0}
+section#localizacao .floc-dados div:first-child{padding-left:0}
+section#localizacao .floc-dados div+div{border-left:1px solid #DCD9D0}
+section#localizacao .floc-dados dd{order:-1;color:#2A295D;font-weight:300;font-size:clamp(19px,2.2vw,30px);line-height:1.25}
+section#localizacao .floc-dados dd small{font-size:12.5px;font-style:normal;margin-top:6px}
+section#localizacao .floc-dados dt{padding:0;font-family:inherit}
+@media (max-width:860px){section#localizacao .floc{grid-template-columns:1fr}section#localizacao .floc h2,section#localizacao .floc-rotulo,section#localizacao .floc-sub{grid-column:1}section#localizacao .floc-sub{grid-row:3;margin-top:10px;font-size:14px}section#localizacao .floc-mapa{grid-row:4;height:300px}section#localizacao .floc-dados{grid-row:5;grid-template-columns:1fr 1fr 1fr}section#localizacao .floc-dados div{padding-inline:10px}section#localizacao .floc-dados dd{font-size:17px}section#localizacao .floc-dados dd small{font-size:11px}section#localizacao .floc-dados dt{font-size:9.5px}}
+
+/* plantas: uma dobra por tipo, foto cheia (ref. da Ana, 11/12/2026) */
+section#unidades .cards-plantas{display:block;width:auto;margin:clamp(28px,6vh,64px) calc(50% - 50vw) 0;padding:0;overflow:visible}
+section#unidades .cp{display:block;min-height:calc(100svh - 45px);border-radius:0;box-shadow:none;transform:none;flex:none;scroll-margin-top:45px}
+section#unidades .cp-foto{position:absolute;inset:0;aspect-ratio:auto;z-index:0}
+section#unidades .cp-foto img,section#unidades .cp:hover .cp-foto img{transform:none}
+section#unidades .cp-foto::after{background:linear-gradient(0deg,color-mix(in srgb,var(--tom) 92%,transparent) 0%,color-mix(in srgb,var(--tom) 55%,transparent) 38%,color-mix(in srgb,var(--tom) 12%,transparent) 68%,color-mix(in srgb,var(--tom) 55%,transparent) 100%)}
+section#unidades .cp-chip{left:auto;right:clamp(22px,6vw,96px);top:clamp(24px,5vh,56px);background:none;border:0;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;letter-spacing:.18em}
+section#unidades .cp-corpo{position:relative;z-index:1;min-height:calc(100svh - 45px);margin:0;padding:clamp(24px,5vh,56px) clamp(22px,6vw,96px);display:grid;grid-template-columns:minmax(0,380px) 1fr;grid-template-rows:auto 1fr auto auto auto auto;column-gap:32px;row-gap:14px;align-content:stretch;pointer-events:auto}
+section#unidades .cp-corpo>p{grid-column:1;grid-row:1;color:#fff;font-weight:300;max-width:320px}
+section#unidades .cp-tags{grid-column:1;grid-row:3}
+section#unidades .cp-medidas{grid-column:1;grid-row:4}
+section#unidades .cp-plantas{grid-column:1;grid-row:5;margin:0}
+section#unidades .cp .cp-btn{grid-column:1;grid-row:6;justify-self:start;align-self:start}
+section#unidades .cp h3{grid-column:2;grid-row:3/7;align-self:end;justify-self:end;text-align:right;font-weight:300;font-size:clamp(40px,6.4vw,104px);line-height:1.02;letter-spacing:-.04em;max-width:7.5em;text-wrap:balance}
+@media (max-width:860px){section#unidades .cp-corpo{display:flex;flex-direction:column;justify-content:flex-end;padding:20px 22px 28px;gap:12px}section#unidades .cp-corpo>p{order:-1;max-width:none}section#unidades .cp h3{order:-2;text-align:left;align-self:flex-start;font-size:42px}section#unidades .cp .cp-btn{align-self:flex-start}section#unidades .cp-chip{left:22px;right:auto;top:20px}}
+@media (min-width:861px){section#unidades .cp h3{margin-bottom:56px}}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
 <script type="application/ld+json">
@@ -1119,19 +1156,7 @@ fbq('track','PageView');
 </dialog>
 
 <!-- ===== 12. LAZER (resumido) ===== -->
-<section class="lazer-cheio" id="lazer">
-  <!-- 11/12/2026: faixas na dobra toda, sem filtro azul (pedido da Ana) -->
-  <div class="faixas">
-    <figure class="faixa"><img src="img/rooftop.webp" alt="Piscina rooftop do UP! com vista para o mar" loading="lazy"><figcaption><b>Lazer</b><ul><li>Piscina rooftop com vista infinita</li><li>Piscina aquecida</li><li>Home Sport Bar</li><li>Game Room</li></ul></figcaption></figure>
-    <figure class="faixa"><img src="img/spa.webp" alt="Spa do UP!" loading="lazy"><figcaption><b>Bem-estar</b><ul><li>Spa e sauna</li><li>Academia com vista mar</li></ul></figcaption></figure>
-    <figure class="faixa"><img src="img/coworking.webp" alt="Coworking do UP!" loading="lazy"><figcaption><b>Trabalho</b><ul><li>Coworking</li></ul></figcaption></figure>
-    <figure class="faixa"><img src="img/recepcao.webp" alt="Recepção do UP!" loading="lazy"><figcaption><b>Serviços</b><ul><li>Recepção com videomonitoramento</li><li>Portaria 24h</li><li>Fechadura eletrônica</li><li>Minimarket</li><li>Lavanderia</li></ul></figcaption></figure>
-  </div>
-  <div class="lazer-titulo">
-    <span class="eyebrow">Lazer e serviços</span>
-    <h2>O prédio funciona como um hotel.</h2>
-  </div>
-</section>
+<!-- dobra de lazer retirada em 11/12/2026 (pedido da Ana); está no histórico do git -->
 
 <!-- ===== 17. FORMULÁRIO ===== -->
 <section class="pad bg2" id="contato">
