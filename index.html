@@ -705,6 +705,13 @@ body .hero .btn,body .hero .btn:hover,body .proj .btn,body .proj .btn:hover,body
 body form .btn,body .sucesso .btn,body .nav .nav-cta{align-self:center}
 body .cp-btn{align-self:center}
 body .cp .cp-btn,body .cp .cp-btn:hover{color:#fff}
+/* cabeçalho só com a assinatura (11/12/2026) */
+header.nav .wrap,header.nav.rolou .wrap,body header.nav .wrap{height:44px}
+@media (min-width:561px){header.nav .logo{grid-column:2}}
+/* frases originais nos cards (11/12/2026) */
+.hero .destaques li{display:block;justify-content:center;font-size:16px;line-height:1.45}
+.hero .destaques li strong{color:#fff;font-weight:600;font-size:1.25em}
+@media (max-width:560px){.hero .destaques li{font-size:13px}}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
 <script type="application/ld+json">
@@ -822,7 +829,6 @@ fbq('track','PageView');
   <div class="wrap">
     <span class="nav-vazio" aria-hidden="true"></span>
     <a class="logo" href="#topo" aria-label="UP! Studios Smart Living, início"><small class="apresenta">Markup Incorporações apresenta</small></a>
-    <a class="btn nav-cta" href="#contato">Falar com um especialista</a>
   </div>
 </header>
 
@@ -834,8 +840,8 @@ fbq('track','PageView');
       <h1 class="h1-sub">Studios a 200&nbsp;metros do&nbsp;mar</h1>
       <ul class="destaques">
         <!-- Fonte: tabe.la/markup, tabela dos studios consultada em 10/12/2026. Menor sinal e menor mensal entre os studios DISPONÍVEIS (unidade 1111; a 1109 e a 1110 viraram reservadas). -->
-        <li><small>Sinal a partir de</small><b>R$ 59 mil</b><span>mensais a partir de <strong style="white-space:nowrap">R$ 3.010</strong></span></li>
-        <li><small>Obra iniciada</small><b>Memorial de incorporação</b><span>registrado</span></li>
+        <li>Sinal a partir de <strong>R$&nbsp;59&nbsp;mil</strong> e mensais a partir de <strong>R$&nbsp;3.010</strong></li>
+        <li><strong>Obra iniciada</strong>, memorial de incorporação registrado</li>
       </ul>
       <p class="apoio">Desejado por quem aluga, valorizado por quem investe.</p>
       <div class="hero-acoes">
