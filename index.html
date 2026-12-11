@@ -726,7 +726,7 @@ section.proj .numero-card .valor{font-size:clamp(44px,5.4vw,76px)}
 section.proj .sim-mini{margin:30px 0 40px;gap:0;border-bottom:1px solid rgba(255,255,255,.22)}
 section.proj .sim-mini div{background:none;border:0;border-radius:0;padding:0 8px 26px 0}
 section.proj .proj-foto{background:url(img/rooftop-mar.webp) 86% 100%/cover no-repeat;min-height:420px}
-section.proj #pagamento{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(32px,8vw,140px);align-content:start;background:#17163A;padding:clamp(56px,8vw,120px) clamp(24px,5.5vw,96px)}
+section.proj #pagamento{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(32px,8vw,140px);align-content:start;background:linear-gradient(135deg,#0C0B22 0%,#17163A 45%,#34336E 100%);padding:clamp(56px,8vw,120px) clamp(24px,5.5vw,96px)}
 section.proj #pagamento>*{grid-column:2}
 body section.proj #pagamento>.btn{justify-self:start}
 section.proj #pagamento>h3{grid-column:1;grid-row:1/span 6;font-size:clamp(30px,3.6vw,52px);line-height:1.1;letter-spacing:-.03em;margin:0}
@@ -784,6 +784,27 @@ section.proj .vidro .numero-card p,section.proj .vidro .sim-mini span{display:bl
 section.proj .vidro .disclaimer{color:#7a7a84;font-size:12px;max-width:620px;margin:clamp(22px,5vh,48px) 0 0}
 @media (max-width:860px){section.proj .sim-grid>.vidro:first-child{grid-template-columns:1fr 1fr}section.proj .vidro .numero-card,section.proj .vidro .sim-mini div{margin-top:24px;padding:6px 14px}section.proj .vidro .numero-card{padding-left:0}section.proj .vidro .sim-mini div:nth-child(2){border-left:0;padding-left:0}section.proj .vidro .numero-card::before,section.proj .vidro .sim-mini div::before{width:26px;height:26px;margin-bottom:12px}section.proj .vidro .numero-card p,section.proj .vidro .sim-mini span{font-size:12.5px;margin-top:6px}}
 section.proj .vidro .numero-card .valor,section.proj .vidro .sim-mini b{height:44px;line-height:44px;overflow:visible}
+
+/* dobra da MME: moldura clara, foto de um lado e texto sobre desfoque do outro (11/12/2026) */
+section#gestao{display:flex;align-items:center;justify-content:center;min-height:calc(100svh - 45px);padding:clamp(28px,7vh,80px) 0;background:#F4F3EF}
+section#gestao>.wrap{width:min(100% - 8%,1200px);max-width:none;margin:0 auto;padding:0}
+section#gestao .janela{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;gap:0;padding:0;margin:0;min-height:min(78svh,660px);border-radius:0;box-shadow:none;background:#6d6657;overflow:hidden;position:relative}
+section#gestao .janela::after{display:none}
+section#gestao .janela-foto{position:relative;inset:auto;width:100%;height:100%;min-height:100%;object-fit:cover;border-radius:0;transform:none;grid-column:1;grid-row:1}
+section#gestao .janela-conteudo{grid-column:2;grid-row:1;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;max-width:none;width:auto;margin:0;padding:clamp(28px,5vw,76px);background:none;border:0;border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;color:#fff;text-align:left}
+section#gestao .janela-conteudo::before{content:"";position:absolute;inset:-90px;z-index:-2;background:url(img/studio.webp) center/cover;filter:blur(55px) saturate(.8)}
+section#gestao .janela-conteudo::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(45,38,28,.52)}
+section#gestao .mme-logo{height:auto;width:96px;margin:0 0 clamp(16px,3vh,30px);opacity:.92}
+section#gestao h2{color:#fff;font-weight:300;font-size:clamp(24px,min(2.7vw,4.6vh),40px);line-height:1.18;letter-spacing:-.01em;max-width:15em;margin:0}
+section#gestao .lead{color:rgba(255,255,255,.86);font-weight:300;font-size:13.5px;line-height:1.75;max-width:440px;margin:clamp(12px,2vh,20px) 0 0}
+section#gestao .numeros{display:flex;gap:0;width:100%;max-width:440px;margin:clamp(16px,3vh,30px) 0 0;padding:clamp(12px,2vh,18px) 0 0;border:0;border-top:1px solid rgba(255,255,255,.3);background:none}
+section#gestao .numeros>div{flex:1;background:none;border:0;border-radius:0;padding:0 12px 0 0;text-align:left;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+section#gestao .numeros b{display:block;color:#fff;font-weight:300;font-size:clamp(20px,2.1vw,28px);line-height:1.2;white-space:nowrap}
+section#gestao .numeros span{display:block;color:rgba(255,255,255,.75);font-size:11px;line-height:1.45;margin-top:4px}
+body section#gestao .janela .btn,body section#gestao .janela .btn:hover{align-self:flex-start;color:#fff;border:1px solid rgba(255,255,255,.7);border-radius:0;padding:12px 22px;margin-top:clamp(18px,3.4vh,34px);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+body section#gestao .janela .btn:hover{background:rgba(255,255,255,.14)!important;border-color:#fff}
+@media (max-width:860px){section#gestao>.wrap{width:calc(100% - 32px)}section#gestao .janela{grid-template-columns:1fr;min-height:0}section#gestao .janela-foto{grid-column:1;height:300px;min-height:0}section#gestao .janela-conteudo{grid-column:1;grid-row:2;padding:30px 24px}}
+@media (max-width:560px){body section#gestao .janela .btn,body section#gestao .janela .btn:hover{align-self:stretch;justify-content:center;text-align:center;font-size:10.5px;letter-spacing:.08em;padding:12px 8px}}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
 <script type="application/ld+json">
