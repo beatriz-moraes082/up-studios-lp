@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- NOTA DEV: rótulos e números usam Timun (fonte do folder, licenciada). Coloque os .woff2 em /fonts e acrescente
      url("fonts/Timun-SemiBold.woff2") no @font-face abaixo. Sem o arquivo, cai na Michroma (Google Fonts). -->
-<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=Michroma&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:"Timun";src:local("Timun SemiBold"),local("Timun-SemiBold");font-weight:600;font-display:swap}
 
@@ -465,8 +465,12 @@ dialog.zoom[open]{animation:zoom-in .35s cubic-bezier(.2,.7,.2,1)}
 /* ===== 17. FORMULÁRIO ===== */
 .form-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,88px);align-items:start}
 .garantias{list-style:none;margin-top:26px;display:grid;gap:12px}
+#contato .eyebrow::before{background:var(--tinta)}
 .garantias li{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--tinta)}
 .garantias li::before{content:"";flex:0 0 20px;height:20px;border-radius:50%;margin-top:2px;background:var(--amarelo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.2l2.6 2.6L14 7.4' fill='none' stroke='%23111' stroke-width='1.6'/%3E%3C/svg%3E") center/20px no-repeat}
+/* contato sem amarelo (11/12/2026) */
+.garantias li::before{background-color:rgba(17,17,17,.06);box-shadow:inset 0 0 0 1px rgba(17,17,17,.14)}
+#contato .link{border-bottom-color:var(--tinta);text-decoration-color:var(--tinta)}
 .form-lado .contato-rapido{margin-top:30px;padding-top:24px;border-top:1px solid var(--linha);font-size:14px;color:var(--suave)}
 .form-lado .contato-rapido a{display:inline-flex;margin-top:12px}
 form.lead-form{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:clamp(24px,3.5vw,40px);display:grid;gap:18px;box-shadow:0 24px 60px rgba(0,0,0,.05)}
@@ -618,34 +622,25 @@ header.nav.rolou .logo img{height:38px}
   .cards-plantas::-webkit-scrollbar{display:none}
   .cp{flex:0 0 min(82vw,360px);scroll-snap-align:center;border-radius:26px}
 }
-/* lazer em faixas verticais (11/12/2026) */
+/* lazer em faixas verticais (11/12/2026): cópia da ref da Ana, 4 faixas na dobra toda, 1 palavra serifada por faixa */
 .faixa b,.hero .card-flutua b,.proj .fluxo-legenda b,.janela b{color:#fff}
-.faixas{display:flex;height:clamp(520px,46vw,680px);border-radius:28px;overflow:hidden;margin-top:30px;background:#2A295D}
-.faixa{position:relative;flex:1 1 0;min-width:0;margin:0;overflow:hidden;transition:flex-grow .7s cubic-bezier(.2,.7,.2,1)}
-.faixa+.faixa{border-left:1px solid rgba(255,255,255,.22)}
-.faixa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.faixa::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(26,25,64,.85) 0%,rgba(26,25,64,.42) 45%,rgba(26,25,64,.42) 100%);transition:background .5s}
-.faixa figcaption{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;padding:24px 18px}
-.faixa b{font-family:var(--marca);font-weight:400;font-size:clamp(14px,1.45vw,21px);letter-spacing:.12em;white-space:nowrap;text-transform:uppercase;text-align:center;text-shadow:0 2px 18px rgba(0,0,0,.35)}
-.faixa ul{list-style:none;padding:0;margin:0;position:absolute;left:22px;right:22px;bottom:24px;display:grid;gap:6px;font-size:13.5px;line-height:1.35;color:rgba(255,255,255,.9);opacity:0;transform:translateY(12px);transition:opacity .45s ease,transform .45s ease}
-.faixa li::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--amarelo);margin:0 9px 2px 0;vertical-align:middle}
+.lazer-cheio{position:relative;padding:0;background:#111}
+.lazer-titulo{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.faixas{display:flex;height:calc(100svh - 73px);min-height:520px;max-height:1000px;overflow:hidden}
+.faixa{position:relative;flex:1 1 0;min-width:0;margin:0;overflow:hidden}
+.faixa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.faixa::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.14)}
+.faixa figcaption{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;color:#fff}
+.faixa b{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(24px,3.3vw,54px);letter-spacing:.03em;text-transform:uppercase;line-height:1;white-space:nowrap;text-shadow:0 2px 22px rgba(0,0,0,.35)}
+.faixa ul{list-style:none;padding:0;margin:0;position:absolute;left:24px;right:24px;bottom:28px;display:grid;gap:6px;font-size:13.5px;line-height:1.35;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.6);opacity:0;transform:translateY(10px);transition:opacity .45s ease,transform .45s ease}
 @media (hover:hover) and (min-width:861px){
-  .faixas:hover .faixa{flex-grow:.9}
-  .faixas .faixa:hover{flex-grow:1.8}
   .faixa:hover img{transform:scale(1.05)}
-  .faixa:hover ul{opacity:1;transform:none;transition-delay:.15s}
+  .faixa:hover ul{opacity:1;transform:none}
 }
-@media (hover:none),(max-width:860px){.faixa ul{opacity:1;transform:none}}
 @media (max-width:860px){
-  .faixas{display:grid;grid-template-columns:1fr 1fr;height:auto;border-radius:22px}
-  .faixa{aspect-ratio:3/4.4}
-  .faixa+.faixa{border-left:0}
-  .faixa:nth-child(even){border-left:1px solid rgba(255,255,255,.22)}
-  .faixa:nth-child(n+3){border-top:1px solid rgba(255,255,255,.22)}
-  .faixa figcaption{justify-content:flex-start;padding-top:22px}
-  .faixa ul{left:14px;right:14px;bottom:14px;font-size:12px;gap:4px}
-  .faixa b{font-size:14px;letter-spacing:.08em;white-space:nowrap}
-  .faixa ul{font-size:11.5px;line-height:1.3}
+  .faixas{height:calc(100svh - 73px);min-height:480px}
+  .faixa b{font-size:clamp(12px,3.7vw,18px);letter-spacing:0}
+  .faixa ul{display:none}
 }
 /* MME em "janela" (11/12/2026): foto grande com moldura azul-marinho do Book e texto centralizado */
 .janela{position:relative;isolation:isolate;border-radius:40px;padding:14px;background:#2A295D;box-shadow:0 40px 90px rgba(42,41,93,.28)}
@@ -1000,19 +995,17 @@ fbq('track','PageView');
 </dialog>
 
 <!-- ===== 12. LAZER (resumido) ===== -->
-<section class="pad" id="lazer">
-  <div class="wrap">
-    <span class="eyebrow azul">Lazer e serviços</span>
-    <h2>O prédio funciona como um hotel.</h2>
+<section class="lazer-cheio" id="lazer">
+  <!-- 11/12/2026: faixas na dobra toda, sem filtro azul (pedido da Ana) -->
+  <div class="faixas">
+    <figure class="faixa"><img src="img/rooftop.webp" alt="Piscina rooftop do UP! com vista para o mar" loading="lazy"><figcaption><b>Lazer</b><ul><li>Piscina rooftop com vista infinita</li><li>Piscina aquecida</li><li>Home Sport Bar</li><li>Game Room</li></ul></figcaption></figure>
+    <figure class="faixa"><img src="img/spa.webp" alt="Spa do UP!" loading="lazy"><figcaption><b>Bem-estar</b><ul><li>Spa e sauna</li><li>Academia com vista mar</li></ul></figcaption></figure>
+    <figure class="faixa"><img src="img/coworking.webp" alt="Coworking do UP!" loading="lazy"><figcaption><b>Trabalho</b><ul><li>Coworking</li></ul></figcaption></figure>
+    <figure class="faixa"><img src="img/recepcao.webp" alt="Recepção do UP!" loading="lazy"><figcaption><b>Serviços</b><ul><li>Recepção com videomonitoramento</li><li>Portaria 24h</li><li>Fechadura eletrônica</li><li>Minimarket</li><li>Lavanderia</li></ul></figcaption></figure>
   </div>
-  <!-- 11/12/2026: faixas verticais (ref. da Ana). Os 12 itens da lista antiga continuam, divididos pelas categorias do site. -->
-  <div class="wrap">
-    <div class="faixas">
-      <figure class="faixa"><img src="img/rooftop.webp" alt="Piscina rooftop do UP! com vista para o mar" loading="lazy"><figcaption><b>Lazer</b><ul><li>Piscina rooftop com vista infinita</li><li>Piscina aquecida</li><li>Home Sport Bar</li><li>Game Room</li></ul></figcaption></figure>
-      <figure class="faixa"><img src="img/spa.webp" alt="Spa do UP!" loading="lazy"><figcaption><b>Bem-estar</b><ul><li>Spa e sauna</li><li>Academia com vista mar</li></ul></figcaption></figure>
-      <figure class="faixa"><img src="img/coworking.webp" alt="Coworking do UP!" loading="lazy"><figcaption><b>Trabalho</b><ul><li>Coworking</li></ul></figcaption></figure>
-      <figure class="faixa"><img src="img/recepcao.webp" alt="Recepção do UP!" loading="lazy"><figcaption><b>Serviços</b><ul><li>Recepção com videomonitoramento</li><li>Portaria 24h</li><li>Fechadura eletrônica</li><li>Minimarket</li><li>Lavanderia</li></ul></figcaption></figure>
-    </div>
+  <div class="lazer-titulo">
+    <span class="eyebrow">Lazer e serviços</span>
+    <h2>O prédio funciona como um hotel.</h2>
   </div>
 </section>
 
