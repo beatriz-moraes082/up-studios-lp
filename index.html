@@ -115,7 +115,8 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);back
 /* ===== 2. HERO ===== */
 .hero{padding:clamp(24px,3.5vw,44px) 0 clamp(40px,5vw,60px)}
 .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(32px,5vw,72px);align-items:center}
-.hero-local{display:inline-flex;align-items:center;gap:8px;background:var(--fundo-2);border:1px solid var(--linha);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:400;color:var(--tinta)}
+.hero-local{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--linha);border-radius:999px;padding:5px 16px 5px 5px;font-size:13px;font-weight:500;letter-spacing:.01em;color:var(--tinta);box-shadow:0 1px 2px rgba(17,17,17,.04),0 4px 14px rgba(17,17,17,.05)}
+.hero-local-ico{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--azul);color:var(--amarelo);flex:none}
 .hero h1{font-size:clamp(38px,5.2vw,68px);margin:24px 0 22px;letter-spacing:-.035em;line-height:1.03}
 .hero h1.h1-sub{font-size:clamp(32px,4.2vw,54px);line-height:1.08;letter-spacing:-.035em}
 .hero .sub{font-size:clamp(16px,1.4vw,18px);color:var(--suave);max-width:520px}
@@ -631,8 +632,8 @@ fbq('track','PageView');
 <section class="hero" id="topo">
   <div class="wrap hero-grid grid-min">
     <div>
-      <span class="hero-local">📍 Jatiúca, Maceió · 200 m da praia</span>
-      <h1 class="h1-sub">Studios de design a 200 metros do mar, com <span class="marca-texto">alta taxa de ocupação</span> e gestão MME Hospitalidade.</h1>
+      <span class="hero-local"><span class="hero-local-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>Jatiúca, Maceió - AL</span>
+      <h1 class="h1-sub">Studios de design a 200 metros do mar</h1>
       <ul class="destaques">
         <!-- Fonte: tabe.la/markup, tabela dos studios consultada em 10/12/2026. Menor sinal e menor mensal entre os studios DISPONÍVEIS (unidade 1111; a 1109 e a 1110 viraram reservadas). -->
         <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F2E31A"/><path d="M6 10.2l2.6 2.6L14 7.4" fill="none" stroke="#111" stroke-width="1.6"/></svg>Sinal a partir de R$ 59 mil e mensais a partir de R$ 3.010</li>
