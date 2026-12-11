@@ -734,22 +734,20 @@ section.proj #pagamento .pag4{margin-top:0}
 section.proj .pag4 div{background:none;border:0;border-top:1px solid rgba(255,255,255,.22);border-radius:0;padding:18px 0 10px}
 @media (max-width:860px){section.proj .sim-grid,section.proj #pagamento{grid-template-columns:1fr}section.proj .proj-foto{min-height:300px}section.proj #pagamento>*,section.proj #pagamento>h3{grid-column:1;grid-row:auto}section.proj #pagamento>h3{margin-bottom:32px}}
 
-/* topo editorial (11/12/2026, ref. Pinterest Studio D) */
-body section.hero{background:#EFF0EA;color:var(--tinta);padding:0;display:grid;align-items:stretch;min-height:calc(100svh - 45px);overflow:visible}
-body .hero .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;justify-content:stretch;max-width:none;width:100%;margin:0;padding:0}
-body .hero .hero-texto{max-width:none;min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(24px,6vh,72px) clamp(24px,5.5vw,96px) clamp(24px,5vh,56px)}
-body .hero .hero-local{background:none;border:0;padding:0;gap:8px;color:var(--tinta);-webkit-backdrop-filter:none;backdrop-filter:none;font:italic 400 17px Georgia,"Times New Roman",serif}
+/* topo: foto em tela cheia, título no céu e informações embaixo (11/12/2026, ref. Pinterest) */
+body section.hero{min-height:calc(100svh - 45px);padding:0;display:flex;align-items:stretch}
+body .hero .hero-grid{align-items:stretch;max-width:none;width:100%;margin:0;padding:clamp(32px,8vh,88px) clamp(24px,6.5vw,110px) clamp(24px,5vh,56px)}
+body .hero .hero-texto{display:flex;flex-direction:column;align-items:flex-start;max-width:520px}
+body .hero .hero-local{background:none;border:0;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none;font-weight:400;font-size:14px}
 body .hero .hero-local-ico{display:none}
-body .hero h1.h1-sub{color:var(--tinta);font-weight:400;font-size:clamp(34px,min(5vw,9vh),82px);line-height:1.04;letter-spacing:-.035em;margin:14px 0 0;max-width:11ch}
-body .hero .destaques{display:block;max-width:440px;width:100%;margin:auto 0 0;padding:clamp(20px,4vh,40px) 0 0;border:0}
-body .hero .destaques li{display:block;background:none;border:0;border-top:1px solid rgba(17,17,17,.18);border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none;color:var(--tinta);padding:clamp(10px,1.8vh,16px) 0;margin:0;font-size:15px;line-height:1.45}
-body .hero .destaques li strong{color:var(--tinta);font-weight:500;font-size:1.25em}
-body .hero .apoio{color:var(--suave);font:italic 400 16px/1.5 Georgia,"Times New Roman",serif;margin:clamp(10px,2vh,20px) 0 clamp(14px,2.4vh,24px)}
-html body .hero .btn.btn-hero,html body .hero .btn.btn-hero:hover{color:var(--tinta)}
-body .hero .hero-foto{position:relative;inset:auto;z-index:0;margin:14px 14px 14px 0;border-radius:10px;overflow:hidden;min-height:420px;aspect-ratio:auto}
-body .hero .hero-foto img{position:absolute;inset:0;object-position:center 40%}
-body .hero .hero-foto::after{display:none}
-@media (max-width:860px){body .hero .hero-grid{grid-template-columns:1fr;grid-template-rows:auto 1fr}body .hero .hero-foto{order:-1;margin:10px 10px 0;min-height:0;height:34svh}body .hero .hero-texto{padding:18px 22px 24px}body .hero h1.h1-sub{max-width:none;font-size:34px;margin-top:8px}body .hero .destaques{margin:0;padding-top:14px}body .hero .destaques li{font-size:13.5px;padding:9px 0}body .hero .apoio{font-size:14px;margin:6px 0 12px}}
+body .hero h1.h1-sub{font-weight:400;font-size:clamp(34px,min(4.6vw,8.4vh),72px);line-height:1.05;letter-spacing:-.03em;margin:16px 0 0;max-width:11ch;text-shadow:0 1px 24px rgba(9,25,45,.25)}
+body .hero .hero-acoes{order:2;margin-top:clamp(18px,3vh,30px)}
+body .hero .destaques{order:3;display:block;margin:auto 0 0;padding:20px 0 0;border:0;max-width:430px}
+body .hero .destaques li{background:none;border:0;border-top:1px solid rgba(255,255,255,.35);border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none;padding:12px 0;margin:0;font-size:15px}
+body .hero .apoio{order:4;margin:6px 0 0}
+body .hero .hero-foto::after{background:linear-gradient(115deg,rgba(14,34,58,.55) 0%,rgba(14,34,58,.18) 38%,rgba(14,34,58,0) 58%),linear-gradient(0deg,rgba(9,11,20,.78) 0%,rgba(9,11,20,.4) 28%,rgba(9,11,20,0) 52%)}
+body .hero .hero-foto img{object-position:center 30%}
+@media (max-width:560px){body .hero .hero-grid{padding:28px 22px 22px}body .hero h1.h1-sub{font-size:38px}body .hero .destaques li{font-size:13.5px;padding:9px 0}}
 </style>
 <!-- Dados estruturados: preços = tabe.la/markup conferido em 11/12/2026 11h05 (iguais a 10/12). Endereço do prédio fora até a Ana confirmar. -->
 <script type="application/ld+json">
