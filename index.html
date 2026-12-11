@@ -645,7 +645,7 @@ fbq('track','PageView');
       </ul>
       <p class="apoio">Desejado por quem aluga, valorizado por quem investe.</p>
       <div class="hero-acoes">
-        <a class="btn btn-hero" href="#contato">Conhecer os studios disponíveis <span class="seta">→</span></a>
+        <a class="btn btn-hero" href="#unidades">Conhecer os studios disponíveis <span class="seta">→</span></a>
       </div>
     </div>
     <div class="hero-foto">
@@ -1040,6 +1040,8 @@ function abrirAba(aba){
       pn.querySelectorAll('.info>*').forEach((el,i) => el.style.setProperty('--i', i)); } });
   aba.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
 }
+/* botão do topo leva às plantas já na aba Studio */
+document.querySelector('.btn-hero').addEventListener('click', () => { const st = document.getElementById('aba-studio'); if(st.getAttribute('aria-selected') !== 'true') abrirAba(st); });
 abas.forEach((a, i) => {
   a.addEventListener('click', () => abrirAba(a));
   a.addEventListener('keydown', e => {
